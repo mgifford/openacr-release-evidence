@@ -7,9 +7,9 @@
   "disclaimer": "External reproduction evidence only. It does not verify the selected target and does not establish conformance.",
   "summary": {
     "records": 11,
-    "in_active_collection": 11,
+    "in_active_collection": 10,
     "target_verified": 0,
-    "external_only": 11
+    "external_only": 10
   },
   "entries": [
     {
@@ -71,9 +71,9 @@
     },
     {
       "issue_id": "drupal:3615469",
-      "in_active_collection": true,
-      "issue_url": "https://www.drupal.org/project/drupal/issues/3615469",
-      "issue_title": "Change link text on Maintenance mode form to 'user login page'",
+      "in_active_collection": false,
+      "issue_url": null,
+      "issue_title": null,
       "source": "Drupal Core Lab",
       "source_url": "https://github.com/mgifford/drupal-core-lab/blob/main/reports/issues/3615469/REPRODUCE.md",
       "source_core_commit": "21bbeeb1",

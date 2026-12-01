@@ -9,12 +9,12 @@ product:
 author:
   name: Unassigned reviewer (draft)
   email: reviewer@example.invalid
-report_date: '2026-11-24'
-last_modified_date: '2026-11-24'
+report_date: '2026-12-01'
+last_modified_date: '2026-12-01'
 version: 1
 notes: 'DRAFT OpenACR skeleton for Drupal Core 12.0.0-alpha1 (tag 12.0.0-alpha1).
   Evidence report: index.html. Machine-readable evidence: evidence.json. Evidence
-  digest: 23668eb5bf16ade0d54692a7139c7320c9f84b4b4bd6d699ca25945643601500. Component
+  digest: 2fa1efe530e89e91a2c522ac4f685dbbc675cdb1079250ce9bc864c639262087. Component
   scope: Web and Authoring Tool use the declared Drupal surface assessment and known-barrier
   register; Electronic Documents and Software are Not Applicable from documented product
   scope. No Does Not Support value is recorded. Evidence scope: active/review-relevant
@@ -1659,7 +1659,7 @@ target:
   release_line: 12.0.x
   parent_project: null
   assessment_id: drupal-core-12.0.0-alpha1
-  evidence_digest: 23668eb5bf16ade0d54692a7139c7320c9f84b4b4bd6d699ca25945643601500
+  evidence_digest: 2fa1efe530e89e91a2c522ac4f685dbbc675cdb1079250ce9bc864c639262087
   evidence_report: index.html
 standard_source:
   repository: https://github.com/Civicactions/openacr
