@@ -121,24 +121,24 @@
     }
   },
   "summary": {
-    "findings": 440,
+    "findings": 441,
     "by_applicability": {
-      "likely-affected": 42,
-      "unknown": 398
+      "likely-affected": 47,
+      "unknown": 394
     },
     "by_workflow": {
-      "needs-review": 13,
-      "needs-work": 180,
-      "open": 242,
-      "rtbc": 5
+      "needs-review": 24,
+      "needs-work": 175,
+      "open": 238,
+      "rtbc": 4
     },
     "by_evidence_status": {
-      "full": 59,
+      "full": 60,
       "inventory": 381
     },
     "fix_included_in_target": 0,
     "fix_included_in_release": 0,
-    "needs_verification": 440,
+    "needs_verification": 441,
     "unmapped_criteria": 241,
     "criteria": [
       "1.1.1",
@@ -190,11 +190,11 @@
         "main"
       ],
       "since": "2026-05-10T16:05:10-06:00",
-      "commits": 1941,
-      "retrieved_at": "2026-11-24T00:34:35Z"
+      "commits": 2115,
+      "retrieved_at": "2026-12-01T03:32:02Z"
     }
   },
-  "generated_at": "2026-11-24T00:34:35Z",
-  "evidence_digest": "dc8dd9056a65e7a20f1ff7e5cb3f03167bcf1b1339ca57e6dd343dbba994e56d",
+  "generated_at": "2026-12-01T03:32:02Z",
+  "evidence_digest": "0393c0cf80e17d700d9bad17efb96b7def8e4d6afb1da3e5385278a98f0f0ac1",
   "manifest_digest": "dbdbc5ce3b8692256685553857444ff501419c9518b1556ce3326196943e5641"
 }
