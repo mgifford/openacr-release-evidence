@@ -8,9 +8,9 @@
     "ref_label": "branch main",
     "tag": null,
     "branch": "main",
-    "tag_commit": "f1f01d7a31c749449aa958f75c84136fe49ff067",
-    "tag_commit_short": "f1f01d7a",
-    "tag_date": "2026-11-30T23:44:51.000+00:00",
+    "tag_commit": "bb7ec01312c5efed03c7a04e9fa9ebab79b1fb57",
+    "tag_commit_short": "bb7ec013",
+    "tag_date": "2026-12-07T19:06:22.000+00:00",
     "support_status": "development",
     "release_line": "main",
     "parent_project": null,
@@ -106,24 +106,24 @@
     }
   },
   "summary": {
-    "findings": 441,
+    "findings": 440,
     "by_applicability": {
-      "likely-affected": 60,
-      "unknown": 381
+      "likely-affected": 67,
+      "unknown": 373
     },
     "by_workflow": {
-      "needs-review": 24,
-      "needs-work": 175,
-      "open": 238,
+      "needs-review": 20,
+      "needs-work": 180,
+      "open": 236,
       "rtbc": 4
     },
     "by_evidence_status": {
-      "full": 60,
-      "inventory": 381
+      "full": 67,
+      "inventory": 373
     },
     "fix_included_in_target": 0,
     "fix_included_in_release": 0,
-    "needs_verification": 441,
+    "needs_verification": 440,
     "unmapped_criteria": 241,
     "criteria": [
       "1.1.1",
@@ -171,12 +171,12 @@
       "branches": [
         "main"
       ],
-      "since": "2026-06-03T23:44:51Z",
-      "commits": 829,
-      "retrieved_at": "2026-12-01T03:32:47Z"
+      "since": "2026-06-10T19:06:22Z",
+      "commits": 860,
+      "retrieved_at": "2026-12-08T02:52:17Z"
     }
   },
-  "generated_at": "2026-12-01T03:32:47Z",
-  "evidence_digest": "70605010767b069b2f6892ffefc1dfde20c18aacf4f84d9b31cb7013afba6d38",
+  "generated_at": "2026-12-08T02:52:17Z",
+  "evidence_digest": "e3abe351dec5baefa39a0c860105189e29985b75edb85957fcada0bdcab35c29",
   "manifest_digest": "8b29349cd220d8aef660f667fade5a117e90f398386f114e3f52ddcc01818d05"
 }
