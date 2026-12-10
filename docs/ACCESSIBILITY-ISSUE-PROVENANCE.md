@@ -126,12 +126,12 @@ merge request already recorded in the collection. It stores only public `core/`
 file paths, not diffs or file contents, and writes
 `reports/<target>/issue-provenance.json`.
 
-The 2026-11-10 snapshot produced:
+The 2026-12-08 snapshot produced:
 
-- 33 issues with merge requests;
-- 46 merge requests;
-- 33 issues with at least one changed core path;
-- 29 `verified-source-code` associations and 4 `strong-candidate`
+- 52 issues with merge requests;
+- 73 merge requests;
+- 52 issues with at least one changed core path;
+- 47 `verified-source-code` associations and 5 `strong-candidate`
   associations.
 
 Test-only paths are excluded from association: a change under

@@ -440,3 +440,34 @@ rests on the declared assessment, not an automated pass.
   that an adopted component does not inherit predecessor issues.
 - Regression tests cover `needs-work + unknown`, empty queues, all-unknown
   releases and unset OpenACR adherence.
+
+## Component history, pictograms and provenance (2026-11-13)
+
+- Added exact-tag component inventories for 10.6.21, 11.4.12, 12.0.0-alpha1 and
+  12.0.0-beta2, plus a comparison artifact. Bundled, standard-profile installed
+  and default themes are separate fields.
+- Added curated Olivero/Claro/Gin/Default Admin lineage records. All are
+  `unreviewed`; removal is not a fix and adoption does not inherit issues.
+- Added WCAG 2.2 pictograms from the supplied 86-criterion/13-guideline mapping.
+  Icons are decorative and hidden from AT; the criterion text remains the label.
+  The external SVG `<use>` fallback is not verified in Safari.
+- Added changed-path provenance from public merge-request file paths. Test-only
+  paths are excluded from association. The 2026-11-10 sample produced 33 issues,
+  46 merge requests and 29 `verified-source-code` associations.
+- No issue applicability, ACR result or conformance term is derived from these
+  associations.
+
+## Weekly and provenance consistency (2026-12-09)
+
+- The weekly workflow now derives issue provenance before regenerating targets,
+  so the published association artifact does not lag the collection.
+- README snapshot counts were reconciled with the 2026-12-08 collection: 440
+  active issues, 67 detailed, 373 inventory-only.
+- The current provenance artifact covers 52 issues and 73 merge requests, with
+  47 verified-source-code and 5 strong-candidate associations.
+- Known limitation: the README still contains a manually updated snapshot table.
+  The generated reports remain authoritative and the table can drift after a
+  weekly run.
+- Known limitation: no representative disabled readers, real screen-reader
+  session, Windows forced-colors run or physical 400% zoom session has been
+  recorded.
