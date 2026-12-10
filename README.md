@@ -77,7 +77,7 @@ shared collection is target-independent; the applicability analysis is not.
 
 This writes:
 
-- `reports/collection.json` — normalized active-issue collection (432 issues in the 2026-11-10 snapshot; 38 with full comments/MRs, 394 inventory-only, provenance). It also acts as the committed issue cache: the weekly run reuses unchanged issues and fetches only issues changed since the previous high-water mark.
+- `reports/collection.json` — normalized active-issue collection (440 issues in the 2026-12-08 snapshot; 67 with full comments/MRs, 373 inventory-only, provenance). It also acts as the committed issue cache: the weekly run reuses unchanged issues and fetches only issues changed since the previous high-water mark.
 - `reports/<target>/index.html` — static, no-JavaScript overview and plain-language summary.
 - `reports/<target>/issues.html` — issue index and canonical issue records.
 - `reports/<target>/criteria.html` — WCAG criterion evidence.
@@ -93,7 +93,7 @@ This writes:
 - `reports/weekly/` — weekly ACR digest archive (created by the weekly workflow).
 - `private-evidence/raw/` — raw upstream snapshots (gitignored, mode `0600`).
 
-The split report set is about **25 MB**. The full per-target `analysis.json` is
+The split report set is about **30 MB**. The full per-target `analysis.json` is
 no longer committed; the published `evidence.json` is compact, and the detailed
 comments remain in the HTML report and the private collection. The issue page is
 the largest artifact because it contains every canonical issue record.
@@ -113,27 +113,29 @@ recorded and does not invalidate the run.
 
 ## What the current collection shows
 
-The same **432 active, review-relevant** Drupal Core accessibility issues from
-the 2026-11-10 snapshot are analyzed against every declared target. Fixed and
+The same **440 active, review-relevant** Drupal Core accessibility issues from
+the 2026-12-08 snapshot are analyzed against every declared target. Fixed and
 closed issues are excluded by policy; RTBC issues stay in until closed. The
-collection covers statuses 1, 8, 13, 14 and 15; 38 review-priority issues have
-full comments/MRs, while 394 are metadata-only inventory records. Counts change
+collection covers statuses 1, 8, 13, 14 and 15; 67 review-priority issues have
+full comments/MRs, while 373 are metadata-only inventory records. Counts change
 as the queue changes; the generated report is authoritative for its snapshot.
 
 | Target | Support | Fix included | Verified problem | Probably affects | Not yet determined |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 10.6.21 | Supported | 0 | 0 | 32 | 400 |
-| 11.4.12 | Supported | 0 | 0 | 32 | 400 |
-| 12.0.0-alpha1 | Pre-release | 0 | 0 | 28 | 404 |
-| 12.0.0-beta2 | Pre-release | 0 | 0 | 30 | 402 |
-| `main` / 12.0.x-dev | Development | 0 | 0 | 38 | 394 |
+| 10.6.21 | Supported | 0 | 0 | 52 | 388 |
+| 11.4.12 | Supported | 0 | 0 | 52 | 388 |
+| 12.0.0-alpha1 | Pre-release | 0 | 0 | 46 | 394 |
+| 12.0.0-beta2 | Pre-release | 0 | 0 | 48 | 392 |
+| `main` / 12.0.x-dev | Development | 0 | 0 | 67 | 373 |
 
 No active issue has a fix commit contained in a target. Closed-fixed issues are
 not used as evidence, so there is no `confirmed-fixed` count in this active-only
 pass. Most “not yet determined” results are metadata-only inventory records; the
-38 detailed issues carry commit/MR evidence. **This is not an accessibility
-score.** See the [matrix](reports/index.html) and the per-target reports for
-source links, reasons and next steps.
+67 detailed issues carry commit/MR evidence. Of 52 issues with merge requests,
+47 have verified-source-code changed-path associations and 5 have strong
+candidates. **This is not an accessibility score.** See the
+[matrix](reports/index.html) and the per-target reports for source links,
+reasons and next steps.
 
 ## Applicability states
 

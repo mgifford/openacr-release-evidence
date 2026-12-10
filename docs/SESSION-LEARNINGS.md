@@ -102,3 +102,64 @@ See [`TODO.md`](../TODO.md), especially:
 - Drupal CMS and LocalGov pilots;
 - AI provider evaluation and human judge;
 - reconciliation of historical audit language.
+
+## 2026-12-09 reflection
+
+The November work delivered the report split, issue grouping, component history,
+WCAG pictograms and changed-path provenance. The following lessons are worth
+keeping.
+
+### Correctness
+
+- **A queue-derived result is not a conformance result.** The project briefly
+  produced `Supports` from an empty assessed surface and `Partially Supports`
+  from an active report. Both were removed. Every non-`Not Applicable` criterion
+  must remain `Not Evaluated` until a reviewer records reviewed evidence.
+- **Component movement is scope evidence.** Removing Claro or Olivero does not
+  fix their issues; adopting Gin or Claro code does not inherit predecessor
+  issues. The report now states this beside the component history.
+- **Changed paths are strong but not sufficient.** They identify code that
+  changed, not whether a barrier exists in a release. Test-only paths
+  over-attributed issues to every module a test touched; they are now excluded
+  from association while remaining in the public path audit.
+- **Weak signals must stay labelled.** Tracker components are a separate
+  vocabulary; title and description mentions are candidates, not verified code.
+
+### Reproducibility
+
+- **Generated reports must rebuild without local, ignored artifacts.** The first
+  provenance PR failed CI because the report read a local
+  `issue-provenance.json` that the clean rebuild did not have. The generator now
+  falls back to the committed target artifact. Any new report input needs the
+  same test.
+- **Generated data must be wired into the scheduled workflow.** Weekly snapshots
+  regenerated reports but not changed-path provenance, leaving the artifact
+  stale. The weekly workflow now runs `issue-provenance` before `multi`.
+- **Hardcoded snapshot counts drift.** README counts were several weekly runs
+  behind. The generated report is authoritative; update or remove manual counts
+  whenever the collection changes.
+
+### Accessibility and presentation
+
+- **Automated checks are necessary, not sufficient.** axe-core returned 0
+  violations, but manual screen-reader, Windows forced-colors and representative
+  reader sessions remain outstanding.
+- **Decorative SVG must be hidden.** The WCAG pictograms are `aria-hidden` and
+  `focusable="false"` beside visible criterion text. The external `<use>`
+  fallback is text-only and was not tested in Safari.
+- **A jump list can be a keyboard burden.** Eighty component links before a
+  table became 80 tab stops. A native `<details>` disclosure reduced that to one.
+- **Validation should produce fixes, not only a report.** The Phase 6 tasks found
+  a misleading summary link and the tab-stop problem; both were fixed in the
+  same PR.
+
+### Git and review
+
+- **Base every PR on `main` or explicitly stack and retarget it.** Two PRs were
+  merged into the feature branch because GitHub retained the original base after
+  the parent merged. Follow-up PRs were needed to bring the work into `main`.
+- **Check branch ancestry before cleanup.** Only delete remote branches whose
+  tips are merged into `main`; unmerged branches may contain work not represented
+  by a PR.
+- **Keep generated artifacts in the same commit as their generator.** Splitting
+  code and regenerated reports across PRs makes CI and review inconsistent.

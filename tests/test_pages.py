@@ -190,6 +190,7 @@ class PagesTests(unittest.TestCase):
         self.assertIn("workflow_dispatch:", weekly)
         self.assertIn("acr-evidence multi", weekly)
         self.assertIn("acr-evidence atag-report", weekly)
+        self.assertIn("acr-evidence issue-provenance", weekly)
         self.assertIn("acr-evidence weekly-summary", weekly)
         self.assertIn("HF_TOKEN", weekly)
         self.assertIn("reports/weekly", weekly)
