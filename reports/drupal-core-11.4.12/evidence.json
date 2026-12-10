@@ -123,7 +123,7 @@
     "parent_project": null,
     "scope_note": "Default Admin is enabled as the administration theme; the stock 11.4.12 standard profile uses Claro and Olivero. Claro and Olivero are still core themes at this tag."
   },
-  "generated_at": "2026-12-01T03:32:02Z",
+  "generated_at": "2026-12-08T02:51:32Z",
   "collection": {
     "query": {
       "project": "drupal",
@@ -144,20 +144,20 @@
       "component": null,
       "since": null
     },
-    "collection_digest": "34584e5c46216cd67dbc96f1ad45c17d2ad73d0a382bc7c30307d179facc5a0e",
+    "collection_digest": "5e55ae212730bbda7eae48cd5a628d949c1e11ba074573b5bdd32495692dfd6b",
     "summary": {
-      "requested": 441,
-      "retrieved_at": "2026-12-01T03:27:38Z",
-      "collected": 441,
+      "requested": 440,
+      "retrieved_at": "2026-12-08T02:46:13Z",
+      "collected": 440,
       "cached": 0,
-      "reused": 393,
-      "fetched": 30,
+      "reused": 413,
+      "fetched": 27,
       "failed": 0,
-      "with_merge_requests": 46,
-      "with_wcag_tags": 200,
-      "detailed": 60,
-      "inventory": 381,
-      "excluded_by_status": 52,
+      "with_merge_requests": 52,
+      "with_wcag_tags": 199,
+      "detailed": 67,
+      "inventory": 373,
+      "excluded_by_status": 23,
       "statuses": [
         1,
         8,
@@ -165,17 +165,17 @@
         14,
         15
       ],
-      "comments": 2407,
+      "comments": 2492,
       "by_workflow": {
-        "needs-review": 24,
-        "needs-work": 175,
-        "open": 238,
+        "needs-review": 20,
+        "needs-work": 180,
+        "open": 236,
         "rtbc": 4
       },
       "by_status": {
-        "Active": 238,
-        "Needs review": 24,
-        "Needs work": 175,
+        "Active": 236,
+        "Needs review": 20,
+        "Needs work": 180,
         "Reviewed & tested by the community": 4
       },
       "errors": []
@@ -183,24 +183,24 @@
     "cli_version": "Drupal.org CLI 0.16.3"
   },
   "summary": {
-    "findings": 441,
+    "findings": 440,
     "by_applicability": {
-      "likely-affected": 47,
-      "unknown": 394
+      "likely-affected": 52,
+      "unknown": 388
     },
     "by_workflow": {
-      "needs-review": 24,
-      "needs-work": 175,
-      "open": 238,
+      "needs-review": 20,
+      "needs-work": 180,
+      "open": 236,
       "rtbc": 4
     },
     "by_evidence_status": {
-      "full": 60,
-      "inventory": 381
+      "full": 67,
+      "inventory": 373
     },
     "fix_included_in_target": 0,
     "fix_included_in_release": 0,
-    "needs_verification": 441,
+    "needs_verification": 440,
     "unmapped_criteria": 241,
     "criteria": [
       "1.1.1",
@@ -252,14 +252,14 @@
         "main"
       ],
       "since": "2026-05-10T16:05:10-06:00",
-      "commits": 2115,
-      "retrieved_at": "2026-12-01T03:32:02Z"
+      "commits": 2243,
+      "retrieved_at": "2026-12-08T02:51:32Z"
     }
   },
   "sources": {
     "gitlab_project": "https://git.drupalcode.org/project/drupal",
     "target": "https://git.drupalcode.org/project/drupal/-/tags/11.4.12",
-    "commit_index": "2026-12-01T03:32:02Z"
+    "commit_index": "2026-12-08T02:51:32Z"
   },
   "manifest_digest": "dbdbc5ce3b8692256685553857444ff501419c9518b1556ce3326196943e5641",
   "digest_scope": "sha256 over the published compact evidence artifact excluding generated_at and evidence_digest",
@@ -519,10 +519,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:24:35Z",
+        "retrieved_at": "2026-12-08T02:46:13Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/1402250",
         "content_hash": "0e8e6fc1f29f3647db5c22d10d9e11190f53b0e09bbdca97c2ca5bde314457e4",
-        "raw_ref": "private-evidence/raw/1402250-20261201T032435Z.json"
+        "raw_ref": "private-evidence/raw/1402250-20261208T024613Z.json"
       }
     },
     {
@@ -2036,7 +2036,9 @@
       "labels": [
         "Accessibility",
         "label",
-        "Bug Smash Initiative"
+        "Bug Smash Initiative",
+        "Needs change record",
+        "Needs followup"
       ],
       "status": {
         "code": 13,
@@ -2045,7 +2047,7 @@
         "raw_label": "Needs Work"
       },
       "created_at": "2014-06-03T15:48:29+00:00",
-      "updated_at": "2026-11-29T04:02:19+00:00",
+      "updated_at": "2026-12-05T21:53:37+00:00",
       "component": "forms system",
       "version": "main",
       "priority": "Normal",
@@ -2066,10 +2068,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:25:46Z",
+        "retrieved_at": "2026-12-08T02:43:46Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2279111",
-        "content_hash": "121bd0ef4d2aac040ad710589523ccf401f99d8ae1f806f33369bfc92c20852e",
-        "raw_ref": "private-evidence/raw/2279111-20261201T032546Z.json"
+        "content_hash": "5c064d9a4628fccecf1c4435e9fadc0d339fc48530be98dd64fdd23ae416e1b1",
+        "raw_ref": "private-evidence/raw/2279111-20261208T024346Z.json"
       }
     },
     {
@@ -3244,7 +3246,6 @@
       "title": "Provide access to action links in the modules page on small screens",
       "labels": [
         "Usability",
-        "Needs subsystem maintainer review",
         "drupaldevdays",
         "wcag1410",
         "DevDaysSeville",
@@ -3252,7 +3253,9 @@
         "drupalbusinessdays17",
         "Bug Smash Initiative",
         "Accessibility",
-        "ddd2022"
+        "ddd2022",
+        "Needs issue summary update",
+        "Needs change record"
       ],
       "status": {
         "code": 8,
@@ -3261,7 +3264,7 @@
         "raw_label": "Needs Review"
       },
       "created_at": "2015-09-25T11:09:55+00:00",
-      "updated_at": "2026-11-27T13:46:20+00:00",
+      "updated_at": "2026-12-01T16:08:04+00:00",
       "component": "extension system",
       "version": "main",
       "priority": "Major",
@@ -3284,10 +3287,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:27:11Z",
+        "retrieved_at": "2026-12-08T02:45:44Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2574721",
-        "content_hash": "6335db1093d2aa88c8bbf15b2ff9fbbeafde55387aad48f29b5b78edcb776071",
-        "raw_ref": "private-evidence/raw/2574721-20261201T032711Z.json"
+        "content_hash": "c9de9bc61c6a1ea6c0de9dc981f91a9c50241ebfacf9ae11d5db7dcf6926f38f",
+        "raw_ref": "private-evidence/raw/2574721-20261208T024544Z.json"
       }
     },
     {
@@ -4108,13 +4111,13 @@
         "Needs issue summary update"
       ],
       "status": {
-        "code": 8,
-        "label": "Needs review",
-        "workflow_state": "needs-review",
-        "raw_label": "Needs Review"
+        "code": 13,
+        "label": "Needs work",
+        "workflow_state": "needs-work",
+        "raw_label": "Needs Work"
       },
       "created_at": "2017-01-31T08:34:37+00:00",
-      "updated_at": "2026-11-26T20:40:09+00:00",
+      "updated_at": "2026-12-06T00:00:12+00:00",
       "component": "inline_form_errors.module",
       "version": "main",
       "priority": "Normal",
@@ -4137,10 +4140,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:27:23Z",
+        "retrieved_at": "2026-12-08T02:43:35Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2848307",
-        "content_hash": "27e5071389e717b208133db3afb78930209ca14dab849026f2f081de5e2735fc",
-        "raw_ref": "private-evidence/raw/2848307-20261201T032723Z.json"
+        "content_hash": "bdc2debc1eb557751ae4684a6dc053317433782fc34821c2cae7f0a8d7cb123d",
+        "raw_ref": "private-evidence/raw/2848307-20261208T024335Z.json"
       }
     },
     {
@@ -6057,7 +6060,6 @@
         "aria",
         "Global2020",
         "Bug Smash Initiative",
-        "Needs issue summary update",
         "wcag131"
       ],
       "status": {
@@ -6067,7 +6069,7 @@
         "raw_label": "Needs Work"
       },
       "created_at": "2018-02-06T08:29:46+00:00",
-      "updated_at": "2026-11-29T21:02:04+00:00",
+      "updated_at": "2026-12-02T09:01:25+00:00",
       "component": "markup",
       "version": "main",
       "priority": "Normal",
@@ -6090,10 +6092,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:25:27Z",
+        "retrieved_at": "2026-12-08T02:45:20Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2942404",
-        "content_hash": "2c1822532233af0c833dcd94ec63ab7c50c33f771468fe6a8107230b8dca78f1",
-        "raw_ref": "private-evidence/raw/2942404-20261201T032527Z.json"
+        "content_hash": "1b32c47f825ee0a5daeb28871890f91b63f4ee7433de725ee98d42c29d26011a",
+        "raw_ref": "private-evidence/raw/2942404-20261208T024520Z.json"
       }
     },
     {
@@ -7184,13 +7186,13 @@
         "wcag1411"
       ],
       "status": {
-        "code": 8,
-        "label": "Needs review",
-        "workflow_state": "needs-review",
-        "raw_label": "Needs Review"
+        "code": 13,
+        "label": "Needs work",
+        "workflow_state": "needs-work",
+        "raw_label": "Needs Work"
       },
       "created_at": "2018-07-03T22:30:09+00:00",
-      "updated_at": "2026-11-03T18:23:33+00:00",
+      "updated_at": "2026-12-04T15:32:18+00:00",
       "component": "media system",
       "version": "main",
       "priority": "Major",
@@ -7212,11 +7214,11 @@
         "source_system": "drupal.org",
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
-        "adapter_version": "Drupal.org CLI 0.15.0",
-        "retrieved_at": "2026-11-07T20:00:41Z",
+        "adapter_version": "Drupal.org CLI 0.16.3",
+        "retrieved_at": "2026-12-08T02:44:21Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2983456",
-        "content_hash": "29a6b40b4b4de135fe75ffe81937cbf7385d1d2140da189994c5d5cd73d7e597",
-        "raw_ref": "private-evidence/raw/2983456-20261107T200041Z.json"
+        "content_hash": "9b3da78bcd71ab745916d94be17239234db94a48c28c1e8567ceda9288a84fcc",
+        "raw_ref": "private-evidence/raw/2983456-20261208T024421Z.json"
       }
     },
     {
@@ -12000,15 +12002,15 @@
         "code": 13,
         "label": "Needs work",
         "workflow_state": "needs-work",
-        "raw_label": null
+        "raw_label": "Needs Work"
       },
-      "created_at": "2020-06-26T15:06:44Z",
-      "updated_at": "2026-03-10T18:40:30Z",
+      "created_at": "2020-06-26T15:06:44+00:00",
+      "updated_at": "2026-12-01T06:07:18+00:00",
       "component": "markup",
       "version": "main",
-      "priority": null,
-      "category": null,
-      "evidence_status": "inventory",
+      "priority": "Normal",
+      "category": "Bug report",
+      "evidence_status": "full",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -12022,12 +12024,12 @@
       "provenance": {
         "source_system": "drupal.org",
         "source_project": "drupal",
-        "adapter": "drupal.org-api",
-        "adapter_version": "Drupal.org CLI 0.15.0",
-        "retrieved_at": "2026-11-07T20:09:16Z",
+        "adapter": "drupalorg-cli",
+        "adapter_version": "Drupal.org CLI 0.16.3",
+        "retrieved_at": "2026-12-08T02:46:03Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3155130",
-        "content_hash": "e2fd4693d4a96fdbb80e354b2bc61a1564a392dd6653adf28b2b7a64b6b4d07c",
-        "raw_ref": "private-evidence/raw/3155130-20261107T200916Z.json"
+        "content_hash": "21d9d65f37abb15929a40d9c1fd2ca678783650f077bc91a7d7b62c2e25087f2",
+        "raw_ref": "private-evidence/raw/3155130-20261208T024603Z.json"
       }
     },
     {
@@ -14094,13 +14096,13 @@
         "Needs Review Queue Initiative"
       ],
       "status": {
-        "code": 13,
-        "label": "Needs work",
-        "workflow_state": "needs-work",
-        "raw_label": "Needs Work"
+        "code": 8,
+        "label": "Needs review",
+        "workflow_state": "needs-review",
+        "raw_label": "Needs Review"
       },
       "created_at": "2023-02-02T16:19:18+00:00",
-      "updated_at": "2026-11-12T11:28:42+00:00",
+      "updated_at": "2026-12-01T18:49:36+00:00",
       "component": "other",
       "version": "main",
       "priority": "Major",
@@ -14120,11 +14122,11 @@
         "source_system": "drupal.org",
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
-        "adapter_version": "Drupal.org CLI 0.15.1",
-        "retrieved_at": "2026-11-16T22:42:26Z",
+        "adapter_version": "Drupal.org CLI 0.16.3",
+        "retrieved_at": "2026-12-08T02:45:32Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3338664",
-        "content_hash": "7f7bd1c60f1b7c20e19da9ca8f903f1e02f308cf6ff0f6e20f070caadd7ba156",
-        "raw_ref": "private-evidence/raw/3338664-20261116T224226Z.json"
+        "content_hash": "ccc2aca92e5d50cf6d6004b06317e15e43e383d3738e8bfda0be317707cb9af8",
+        "raw_ref": "private-evidence/raw/3338664-20261208T024532Z.json"
       }
     },
     {
@@ -14291,13 +14293,13 @@
         "Needs issue summary update"
       ],
       "status": {
-        "code": 14,
-        "label": "Reviewed & tested by the community",
-        "workflow_state": "rtbc",
-        "raw_label": "RTBC"
+        "code": 13,
+        "label": "Needs work",
+        "workflow_state": "needs-work",
+        "raw_label": "Needs Work"
       },
       "created_at": "2023-03-16T18:09:09+00:00",
-      "updated_at": "2026-11-12T14:40:08+00:00",
+      "updated_at": "2026-12-04T13:45:26+00:00",
       "component": "theme system",
       "version": "main",
       "priority": "Normal",
@@ -14320,11 +14322,11 @@
         "source_system": "drupal.org",
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
-        "adapter_version": "Drupal.org CLI 0.15.1",
-        "retrieved_at": "2026-11-16T22:42:15Z",
+        "adapter_version": "Drupal.org CLI 0.16.3",
+        "retrieved_at": "2026-12-08T02:44:39Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3348552",
-        "content_hash": "273a1018f67b29757ebf8ccc7652b79bdd8fe7c7352fa02950146743db2f1431",
-        "raw_ref": "private-evidence/raw/3348552-20261116T224215Z.json"
+        "content_hash": "4c44b7d17abfc4bf1aea510557c20e7cc3d6a87aeffbb0dfde933df5f0736b2a",
+        "raw_ref": "private-evidence/raw/3348552-20261208T024439Z.json"
       }
     },
     {
@@ -14346,15 +14348,15 @@
         "code": 13,
         "label": "Needs work",
         "workflow_state": "needs-work",
-        "raw_label": null
+        "raw_label": "Needs Work"
       },
-      "created_at": "2023-04-18T11:10:07Z",
-      "updated_at": "2026-08-07T01:26:20Z",
+      "created_at": "2023-04-18T11:10:07+00:00",
+      "updated_at": "2026-12-03T17:32:27+00:00",
       "component": "media system",
       "version": "main",
-      "priority": null,
-      "category": null,
-      "evidence_status": "inventory",
+      "priority": "Major",
+      "category": "Bug report",
+      "evidence_status": "full",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -14368,12 +14370,12 @@
       "provenance": {
         "source_system": "drupal.org",
         "source_project": "drupal",
-        "adapter": "drupal.org-api",
-        "adapter_version": "Drupal.org CLI 0.15.0",
-        "retrieved_at": "2026-11-07T20:09:16Z",
+        "adapter": "drupalorg-cli",
+        "adapter_version": "Drupal.org CLI 0.16.3",
+        "retrieved_at": "2026-12-08T02:44:50Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3354876",
-        "content_hash": "d651b86b9ac0822ef97d2540749db97624907fb5ae75f71f9ace502b0ff65cbe",
-        "raw_ref": "private-evidence/raw/3354876-20261107T200916Z.json"
+        "content_hash": "789012141306c9b2aa37df9b6d5e521ed0e16add6f61533b7708a8afffe08db1",
+        "raw_ref": "private-evidence/raw/3354876-20261208T024450Z.json"
       }
     },
     {
@@ -17406,16 +17408,16 @@
       "labels": [
         "Accessibility",
         "wcag412",
-        "Needs manual testing"
+        "Needs Review Queue Initiative"
       ],
       "status": {
-        "code": 8,
-        "label": "Needs review",
-        "workflow_state": "needs-review",
-        "raw_label": "Needs Review"
+        "code": 14,
+        "label": "Reviewed & tested by the community",
+        "workflow_state": "rtbc",
+        "raw_label": "RTBC"
       },
       "created_at": "2025-09-09T21:42:59+00:00",
-      "updated_at": "2026-11-27T21:24:02+00:00",
+      "updated_at": "2026-12-06T00:17:01+00:00",
       "component": "views.module",
       "version": "main",
       "priority": "Normal",
@@ -17438,10 +17440,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:26:42Z",
+        "retrieved_at": "2026-12-08T02:43:28Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3545814",
-        "content_hash": "829a0829a8156bc45de608c379165e9780c546986e89bbc8db2e1c58e5213f1a",
-        "raw_ref": "private-evidence/raw/3545814-20261201T032642Z.json"
+        "content_hash": "f96b63c10254a3bd204fee568dc417488ef2dc0e768eb9efc6d11563d3804278",
+        "raw_ref": "private-evidence/raw/3545814-20261208T024328Z.json"
       }
     },
     {
@@ -18510,13 +18512,13 @@
         "Accessibility"
       ],
       "status": {
-        "code": 8,
-        "label": "Needs review",
-        "workflow_state": "needs-review",
-        "raw_label": "Needs Review"
+        "code": 13,
+        "label": "Needs work",
+        "workflow_state": "needs-work",
+        "raw_label": "Needs Work"
       },
       "created_at": "2026-05-17T13:53:16+00:00",
-      "updated_at": "2026-11-16T15:14:05+00:00",
+      "updated_at": "2026-12-01T13:49:08+00:00",
       "component": "navigation.module",
       "version": "main",
       "priority": "Normal",
@@ -18536,11 +18538,11 @@
         "source_system": "drupal.org",
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
-        "adapter_version": "Drupal.org CLI 0.15.1",
-        "retrieved_at": "2026-11-16T22:41:35Z",
+        "adapter_version": "Drupal.org CLI 0.16.3",
+        "retrieved_at": "2026-12-08T02:45:56Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3590502",
-        "content_hash": "8ef3eda597dca25c1176f4475c26051501fd9b41af86caced6ea2b2bb80663b0",
-        "raw_ref": "private-evidence/raw/3590502-20261116T224135Z.json"
+        "content_hash": "70d700bf49824c6917bc8c42fe554e175e7b00428965b7f510e5d2321d9ba01d",
+        "raw_ref": "private-evidence/raw/3590502-20261208T024556Z.json"
       }
     },
     {
@@ -18796,13 +18798,13 @@
         "wcag131"
       ],
       "status": {
-        "code": 8,
-        "label": "Needs review",
-        "workflow_state": "needs-review",
-        "raw_label": "Needs Review"
+        "code": 13,
+        "label": "Needs work",
+        "workflow_state": "needs-work",
+        "raw_label": "Needs Work"
       },
       "created_at": "2026-06-09T16:57:36+00:00",
-      "updated_at": "2026-11-27T15:27:31+00:00",
+      "updated_at": "2026-12-03T12:40:17+00:00",
       "component": "Admin theme",
       "version": "main",
       "priority": "Normal",
@@ -18825,10 +18827,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:26:56Z",
+        "retrieved_at": "2026-12-08T02:44:56Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3594809",
-        "content_hash": "508f497d1223231d7440f9dcb189053591c118c19d2d39eb7c85b8d9ca601777",
-        "raw_ref": "private-evidence/raw/3594809-20261201T032656Z.json"
+        "content_hash": "723d5cddfaa570ef17c800f228cc0a70286ac36eb1be4ace86cafcd8d6a02ef2",
+        "raw_ref": "private-evidence/raw/3594809-20261208T024456Z.json"
       }
     },
     {
@@ -19096,7 +19098,7 @@
         "raw_label": "Needs Review"
       },
       "created_at": "2026-07-16T14:24:35+00:00",
-      "updated_at": "2026-11-30T07:42:56+00:00",
+      "updated_at": "2026-12-01T15:51:35+00:00",
       "component": "media system",
       "version": "main",
       "priority": "Normal",
@@ -19117,10 +19119,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:25:17Z",
+        "retrieved_at": "2026-12-08T02:45:49Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3611419",
-        "content_hash": "1576441fab1bdb516d4a4b2b7bb7d554a44327651de181f6f47d3c05fea24d8b",
-        "raw_ref": "private-evidence/raw/3611419-20261201T032517Z.json"
+        "content_hash": "70941e290c4dd81e14e42a6ae779b7efac39888c1149a45bfa0a7968dce380c4",
+        "raw_ref": "private-evidence/raw/3611419-20261208T024549Z.json"
       }
     },
     {
@@ -19189,15 +19191,15 @@
         "code": 13,
         "label": "Needs work",
         "workflow_state": "needs-work",
-        "raw_label": null
+        "raw_label": "Needs Work"
       },
-      "created_at": "2026-07-16T14:38:04Z",
-      "updated_at": "2026-11-27T19:17:17Z",
+      "created_at": "2026-07-16T14:38:04+00:00",
+      "updated_at": "2026-12-01T22:05:01+00:00",
       "component": "navigation.module",
       "version": "main",
-      "priority": null,
-      "category": null,
-      "evidence_status": "inventory",
+      "priority": "Normal",
+      "category": "Bug report",
+      "evidence_status": "full",
       "wcag_candidates": [
         "2.5.3"
       ],
@@ -19213,12 +19215,12 @@
       "provenance": {
         "source_system": "drupal.org",
         "source_project": "drupal",
-        "adapter": "drupal.org-api",
+        "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:23:45Z",
+        "retrieved_at": "2026-12-08T02:45:23Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3611425",
-        "content_hash": "ce6d5ba8f507df4405d50da79c599649d3e8c2d7e96bcb9bde12c01d37d6cfb0",
-        "raw_ref": "private-evidence/raw/3611425-20261201T032345Z.json"
+        "content_hash": "756d4bc6ceb65a6281c5208f43e5bbe798b209cd27716cb77a7e0843d858865f",
+        "raw_ref": "private-evidence/raw/3611425-20261208T024523Z.json"
       }
     },
     {
@@ -19665,18 +19667,18 @@
         "Accessibility"
       ],
       "status": {
-        "code": 13,
-        "label": "Needs work",
-        "workflow_state": "needs-work",
-        "raw_label": null
+        "code": 8,
+        "label": "Needs review",
+        "workflow_state": "needs-review",
+        "raw_label": "Needs Review"
       },
-      "created_at": "2026-08-03T23:48:11Z",
-      "updated_at": "2026-11-27T03:26:17Z",
+      "created_at": "2026-08-03T23:48:11+00:00",
+      "updated_at": "2026-12-08T00:13:14+00:00",
       "component": "inline_form_errors.module",
       "version": "main",
-      "priority": null,
-      "category": null,
-      "evidence_status": "inventory",
+      "priority": "Normal",
+      "category": "Bug report",
+      "evidence_status": "full",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -19690,12 +19692,12 @@
       "provenance": {
         "source_system": "drupal.org",
         "source_project": "drupal",
-        "adapter": "drupal.org-api",
+        "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:23:45Z",
+        "retrieved_at": "2026-12-08T02:43:17Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3614747",
-        "content_hash": "379b75bf24cf31910eb5707d6fc9b325927a371d4d9ab62010501b4a853643cf",
-        "raw_ref": "private-evidence/raw/3614747-20261201T032345Z.json"
+        "content_hash": "8e9f7e3ca53aeae86083c69ec5d74f0682a531d6abae3ea93434de914eeb25b7",
+        "raw_ref": "private-evidence/raw/3614747-20261208T024317Z.json"
       }
     },
     {
@@ -19956,7 +19958,7 @@
         "raw_label": "RTBC"
       },
       "created_at": "2026-08-26T00:03:31+00:00",
-      "updated_at": "2026-11-27T12:16:50+00:00",
+      "updated_at": "2026-12-02T20:20:06+00:00",
       "component": "Admin theme",
       "version": "main",
       "priority": "Normal",
@@ -19977,10 +19979,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:27:17Z",
+        "retrieved_at": "2026-12-08T02:45:04Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3619154",
-        "content_hash": "0dbc3f28aef4433813c7418428a53d713c10d895f7581f102aaf3d6ea45c6d5c",
-        "raw_ref": "private-evidence/raw/3619154-20261201T032717Z.json"
+        "content_hash": "2f1f27f23aa29c5a31ffd5a158dcc80c97daf1450541d11baeb6cc95580bee38",
+        "raw_ref": "private-evidence/raw/3619154-20261208T024504Z.json"
       }
     },
     {
@@ -20000,13 +20002,13 @@
         "Needs UX manager review"
       ],
       "status": {
-        "code": 8,
-        "label": "Needs review",
-        "workflow_state": "needs-review",
-        "raw_label": "Needs Review"
+        "code": 13,
+        "label": "Needs work",
+        "workflow_state": "needs-work",
+        "raw_label": "Needs Work"
       },
       "created_at": "2026-08-27T00:02:53+00:00",
-      "updated_at": "2026-11-30T21:00:55+00:00",
+      "updated_at": "2026-12-04T15:51:15+00:00",
       "component": "Admin theme",
       "version": "main",
       "priority": "Major",
@@ -20027,10 +20029,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:24:41Z",
+        "retrieved_at": "2026-12-08T02:43:54Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3619387",
-        "content_hash": "396a55585b1be3bf1299ad1768453f719da2c826da035a9695c4ebc206d9b894",
-        "raw_ref": "private-evidence/raw/3619387-20261201T032441Z.json"
+        "content_hash": "f4cbe7190f317626a2d1892732d44e7845bdb71b85c7a7c77e2ff4593bbdb487",
+        "raw_ref": "private-evidence/raw/3619387-20261208T024354Z.json"
       }
     },
     {
@@ -20334,7 +20336,7 @@
         "raw_label": "Needs Review"
       },
       "created_at": "2026-10-12T00:40:18+00:00",
-      "updated_at": "2026-10-30T16:29:58+00:00",
+      "updated_at": "2026-12-04T11:09:31+00:00",
       "component": "Admin theme",
       "version": "main",
       "priority": "Normal",
@@ -20354,11 +20356,11 @@
         "source_system": "drupal.org",
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
-        "adapter_version": "Drupal.org CLI 0.15.0",
-        "retrieved_at": "2026-11-07T20:01:29Z",
+        "adapter_version": "Drupal.org CLI 0.16.3",
+        "retrieved_at": "2026-12-08T02:44:44Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3630208",
-        "content_hash": "26c08d05783be5a506b7e96dc9351ac94ad1e860443540a9b80b0bbdc0200e95",
-        "raw_ref": "private-evidence/raw/3630208-20261107T200129Z.json"
+        "content_hash": "b459943cf90b231ccd556a05b3827c11d9817acf79d45ed745f79f9e1f5da2ae",
+        "raw_ref": "private-evidence/raw/3630208-20261208T024444Z.json"
       }
     },
     {
@@ -20662,18 +20664,18 @@
         "Accessibility"
       ],
       "status": {
-        "code": 1,
-        "label": "Active",
-        "workflow_state": "open",
-        "raw_label": null
+        "code": 8,
+        "label": "Needs review",
+        "workflow_state": "needs-review",
+        "raw_label": "Needs Review"
       },
-      "created_at": "2026-10-30T07:49:13Z",
-      "updated_at": "2026-10-30T07:49:13Z",
+      "created_at": "2026-10-30T07:49:13+00:00",
+      "updated_at": "2026-12-08T01:30:13+00:00",
       "component": "base system",
       "version": "main",
-      "priority": null,
-      "category": null,
-      "evidence_status": "inventory",
+      "priority": "Normal",
+      "category": "Bug report",
+      "evidence_status": "full",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -20687,12 +20689,12 @@
       "provenance": {
         "source_system": "drupal.org",
         "source_project": "drupal",
-        "adapter": "drupal.org-api",
-        "adapter_version": "Drupal.org CLI 0.15.0",
-        "retrieved_at": "2026-11-07T20:09:16Z",
+        "adapter": "drupalorg-cli",
+        "adapter_version": "Drupal.org CLI 0.16.3",
+        "retrieved_at": "2026-12-08T02:43:14Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3634270",
-        "content_hash": "61a0df691fe9508f580549a297abba0ad8e56946053125c3578d96d516dd104c",
-        "raw_ref": "private-evidence/raw/3634270-20261107T200916Z.json"
+        "content_hash": "29add09801883193c5975a7c94766348142e38b4f97b3a3353ff69af53273987",
+        "raw_ref": "private-evidence/raw/3634270-20261208T024314Z.json"
       }
     },
     {
@@ -20716,7 +20718,7 @@
         "raw_label": "Active"
       },
       "created_at": "2026-10-31T18:21:28+00:00",
-      "updated_at": "2026-11-12T06:13:30+00:00",
+      "updated_at": "2026-12-02T16:52:08+00:00",
       "component": "Admin theme",
       "version": "main",
       "priority": "Major",
@@ -20738,11 +20740,11 @@
         "source_system": "drupal.org",
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
-        "adapter_version": "Drupal.org CLI 0.15.1",
-        "retrieved_at": "2026-11-16T22:42:31Z",
+        "adapter_version": "Drupal.org CLI 0.16.3",
+        "retrieved_at": "2026-12-08T02:45:05Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3634547",
-        "content_hash": "d44ee68e425c0cae709b6a15041f2a46450b8d18ef0726f447a45b6a1b37640c",
-        "raw_ref": "private-evidence/raw/3634547-20261116T224231Z.json"
+        "content_hash": "8f02e533e4afdc1903ec746ca47d26abef2446874ad10fbdce595d4845dbf349",
+        "raw_ref": "private-evidence/raw/3634547-20261208T024505Z.json"
       }
     },
     {
@@ -20995,56 +20997,6 @@
     },
     {
       "schema_version": "0.2.0",
-      "id": "drupal:3636143",
-      "project_scoped_id": "drupal:drupal:3636143",
-      "source_system": "drupal.org",
-      "source_project": "drupal",
-      "source_id": "3636143",
-      "url": "https://www.drupal.org/project/drupal/issues/3636143",
-      "title": "[regression] The toggle button border in the navigation sidebar has a too low color contrast in light mode",
-      "labels": [
-        "Accessibility",
-        "wcag1411",
-        "Usability"
-      ],
-      "status": {
-        "code": 14,
-        "label": "Reviewed & tested by the community",
-        "workflow_state": "rtbc",
-        "raw_label": "RTBC"
-      },
-      "created_at": "2026-11-08T01:31:11+00:00",
-      "updated_at": "2026-11-28T08:19:53+00:00",
-      "component": "Admin theme",
-      "version": "main",
-      "priority": "Normal",
-      "category": "Bug report",
-      "evidence_status": "full",
-      "wcag_candidates": [
-        "1.4.11"
-      ],
-      "atag": {
-        "is_atag": false,
-        "parts": [],
-        "candidate_parts": [],
-        "criteria": [],
-        "basis": "none",
-        "review_status": "not-authoring",
-        "tag_basis": []
-      },
-      "provenance": {
-        "source_system": "drupal.org",
-        "source_project": "drupal",
-        "adapter": "drupalorg-cli",
-        "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:25:51Z",
-        "source_url": "https://www.drupal.org/project/drupal/issues/3636143",
-        "content_hash": "1d3a14dd71965e7b2bd73e8847935cc5c7a5e46298b9e7848eaa9fad334f9fda",
-        "raw_ref": "private-evidence/raw/3636143-20261201T032551Z.json"
-      }
-    },
-    {
-      "schema_version": "0.2.0",
       "id": "drupal:3636640",
       "project_scoped_id": "drupal:drupal:3636640",
       "source_system": "drupal.org",
@@ -21156,18 +21108,18 @@
         "high contrast"
       ],
       "status": {
-        "code": 1,
-        "label": "Active",
-        "workflow_state": "open",
-        "raw_label": null
+        "code": 14,
+        "label": "Reviewed & tested by the community",
+        "workflow_state": "rtbc",
+        "raw_label": "RTBC"
       },
-      "created_at": "2026-11-10T22:54:32Z",
-      "updated_at": "2026-11-24T13:27:27Z",
+      "created_at": "2026-11-10T22:54:32+00:00",
+      "updated_at": "2026-12-04T15:32:08+00:00",
       "component": "Admin theme",
       "version": "main",
-      "priority": null,
-      "category": null,
-      "evidence_status": "inventory",
+      "priority": "Normal",
+      "category": "Bug report",
+      "evidence_status": "full",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -21181,12 +21133,12 @@
       "provenance": {
         "source_system": "drupal.org",
         "source_project": "drupal",
-        "adapter": "drupal.org-api",
+        "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:23:45Z",
+        "retrieved_at": "2026-12-08T02:44:25Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3636986",
-        "content_hash": "507deb29f347ebfc89678388c2cd6ea67431f8629588942fcc121871a04a1149",
-        "raw_ref": "private-evidence/raw/3636986-20261201T032345Z.json"
+        "content_hash": "1886f6b555560757c9b7b5365c2c697638717ab9f58f6dd0ee2d4517e657e3ac",
+        "raw_ref": "private-evidence/raw/3636986-20261208T024425Z.json"
       }
     },
     {
@@ -21207,15 +21159,15 @@
         "code": 1,
         "label": "Active",
         "workflow_state": "open",
-        "raw_label": null
+        "raw_label": "Active"
       },
-      "created_at": "2026-11-10T23:02:00Z",
-      "updated_at": "2026-11-30T19:31:10Z",
+      "created_at": "2026-11-10T23:02:00+00:00",
+      "updated_at": "2026-12-01T08:21:48+00:00",
       "component": "Admin theme",
       "version": "main",
-      "priority": null,
-      "category": null,
-      "evidence_status": "inventory",
+      "priority": "Normal",
+      "category": "Bug report",
+      "evidence_status": "full",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -21229,12 +21181,12 @@
       "provenance": {
         "source_system": "drupal.org",
         "source_project": "drupal",
-        "adapter": "drupal.org-api",
+        "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:23:45Z",
+        "retrieved_at": "2026-12-08T02:45:58Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3636987",
-        "content_hash": "51d78c2f12c68aa434a03255ce949f5b9493b5799c8e33d25c587d02087bcdce",
-        "raw_ref": "private-evidence/raw/3636987-20261201T032345Z.json"
+        "content_hash": "87cb5ba3a27890816ace045e392eac9e3ecad6486f88820a82a52425b4108826",
+        "raw_ref": "private-evidence/raw/3636987-20261208T024558Z.json"
       }
     },
     {
@@ -21300,13 +21252,13 @@
         "wcag1411"
       ],
       "status": {
-        "code": 8,
-        "label": "Needs review",
-        "workflow_state": "needs-review",
-        "raw_label": "Needs Review"
+        "code": 13,
+        "label": "Needs work",
+        "workflow_state": "needs-work",
+        "raw_label": "Needs Work"
       },
       "created_at": "2026-11-11T13:20:29+00:00",
-      "updated_at": "2026-11-26T04:00:14+00:00",
+      "updated_at": "2026-12-01T15:15:06+00:00",
       "component": "Admin theme",
       "version": "main",
       "priority": "Normal",
@@ -21330,10 +21282,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:27:35Z",
+        "retrieved_at": "2026-12-08T02:45:52Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3637163",
-        "content_hash": "86d3a6d7155537ed7431a10e46eb6c552d1065cdf7d5abe3abf5b2fd5e464d4e",
-        "raw_ref": "private-evidence/raw/3637163-20261201T032735Z.json"
+        "content_hash": "cfe6d5a9d2ad5437952487cabbd3e22988da00422b0d314a1c0cfc95b4de5e24",
+        "raw_ref": "private-evidence/raw/3637163-20261208T024552Z.json"
       }
     },
     {
@@ -21455,15 +21407,15 @@
         "code": 13,
         "label": "Needs work",
         "workflow_state": "needs-work",
-        "raw_label": null
+        "raw_label": "Needs Work"
       },
-      "created_at": "2026-11-11T14:52:28Z",
-      "updated_at": "2026-11-24T09:32:36Z",
+      "created_at": "2026-11-11T14:52:28+00:00",
+      "updated_at": "2026-12-02T23:39:53+00:00",
       "component": "ckeditor5.module",
       "version": "main",
-      "priority": null,
-      "category": null,
-      "evidence_status": "inventory",
+      "priority": "Normal",
+      "category": "Bug report",
+      "evidence_status": "full",
       "wcag_candidates": [
         "1.4.11"
       ],
@@ -21479,62 +21431,12 @@
       "provenance": {
         "source_system": "drupal.org",
         "source_project": "drupal",
-        "adapter": "drupal.org-api",
-        "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:23:45Z",
-        "source_url": "https://www.drupal.org/project/drupal/issues/3637246",
-        "content_hash": "16c152b9587590ebf9d5d6a3f29a5b37fa2ce63033d2f65e1e148f6161d4133b",
-        "raw_ref": "private-evidence/raw/3637246-20261201T032345Z.json"
-      }
-    },
-    {
-      "schema_version": "0.2.0",
-      "id": "drupal:3637273",
-      "project_scoped_id": "drupal:drupal:3637273",
-      "source_system": "drupal.org",
-      "source_project": "drupal",
-      "source_id": "3637273",
-      "url": "https://www.drupal.org/project/drupal/issues/3637273",
-      "title": "The background of long text fields is white for basic and full HTML text formats in dark mode",
-      "labels": [
-        "Accessibility",
-        "wcag143",
-        "Usability"
-      ],
-      "status": {
-        "code": 8,
-        "label": "Needs review",
-        "workflow_state": "needs-review",
-        "raw_label": "Needs Review"
-      },
-      "created_at": "2026-11-11T15:10:27+00:00",
-      "updated_at": "2026-11-26T13:17:29+00:00",
-      "component": "Admin theme",
-      "version": "main",
-      "priority": "Major",
-      "category": "Bug report",
-      "evidence_status": "full",
-      "wcag_candidates": [
-        "1.4.3"
-      ],
-      "atag": {
-        "is_atag": false,
-        "parts": [],
-        "candidate_parts": [],
-        "criteria": [],
-        "basis": "none",
-        "review_status": "not-authoring",
-        "tag_basis": []
-      },
-      "provenance": {
-        "source_system": "drupal.org",
-        "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:27:32Z",
-        "source_url": "https://www.drupal.org/project/drupal/issues/3637273",
-        "content_hash": "2f520108926d862f86a80150fe03420144725a3c652a9f6038daa4342434235e",
-        "raw_ref": "private-evidence/raw/3637273-20261201T032732Z.json"
+        "retrieved_at": "2026-12-08T02:44:58Z",
+        "source_url": "https://www.drupal.org/project/drupal/issues/3637246",
+        "content_hash": "fd9a90e2540327c9c5ade798aecb55b44eee070444f7efe8de4045f795239313",
+        "raw_ref": "private-evidence/raw/3637246-20261208T024458Z.json"
       }
     },
     {
@@ -21894,7 +21796,7 @@
         "raw_label": "Needs Review"
       },
       "created_at": "2026-11-29T17:10:14+00:00",
-      "updated_at": "2026-11-29T17:40:06+00:00",
+      "updated_at": "2026-12-07T22:51:38+00:00",
       "component": "contextual.module",
       "version": "main",
       "priority": "Normal",
@@ -21915,10 +21817,60 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-01T03:25:31Z",
+        "retrieved_at": "2026-12-08T02:43:20Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3642584",
-        "content_hash": "a1f22c10422423c272c3e18a0be8dcf9ddf2d1c8c6254d1129583e3ee4e2688b",
-        "raw_ref": "private-evidence/raw/3642584-20261201T032531Z.json"
+        "content_hash": "bb06cadfbb84ac809b38c1c5121d0742e3ca33728bc60f8917dcefda8488679b",
+        "raw_ref": "private-evidence/raw/3642584-20261208T024320Z.json"
+      }
+    },
+    {
+      "schema_version": "0.2.0",
+      "id": "drupal:3643847",
+      "project_scoped_id": "drupal:drupal:3643847",
+      "source_system": "drupal.org",
+      "source_project": "drupal",
+      "source_id": "3643847",
+      "url": "https://www.drupal.org/project/drupal/issues/3643847",
+      "title": "Some border colors and text colors are either too low and inconsistent between step one and two of adding a field",
+      "labels": [
+        "Accessibility",
+        "wcag143",
+        "1411"
+      ],
+      "status": {
+        "code": 8,
+        "label": "Needs review",
+        "workflow_state": "needs-review",
+        "raw_label": "Needs Review"
+      },
+      "created_at": "2026-12-03T02:28:54+00:00",
+      "updated_at": "2026-12-07T18:05:33+00:00",
+      "component": "Admin theme",
+      "version": "main",
+      "priority": "Normal",
+      "category": "Bug report",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "1.4.3"
+      ],
+      "atag": {
+        "is_atag": false,
+        "parts": [],
+        "candidate_parts": [],
+        "criteria": [],
+        "basis": "none",
+        "review_status": "not-authoring",
+        "tag_basis": []
+      },
+      "provenance": {
+        "source_system": "drupal.org",
+        "source_project": "drupal",
+        "adapter": "drupalorg-cli",
+        "adapter_version": "Drupal.org CLI 0.16.3",
+        "retrieved_at": "2026-12-08T02:43:22Z",
+        "source_url": "https://www.drupal.org/project/drupal/issues/3643847",
+        "content_hash": "2c5062f91ca4d7d9975d8d1566bb65b846306d491ad7e1e8116cff23236c28b7",
+        "raw_ref": "private-evidence/raw/3643847-20261208T024322Z.json"
       }
     },
     {
@@ -22572,7 +22524,7 @@
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2012-01-12T05:28:30+00:00",
-      "observed_at": "2026-12-01T03:24:35Z",
+      "observed_at": "2026-12-08T02:46:13Z",
       "wcag_candidates": [
         "4.1.2"
       ],
@@ -24080,7 +24032,7 @@
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2014-06-03T15:48:29+00:00",
-      "observed_at": "2026-12-01T03:25:46Z",
+      "observed_at": "2026-12-08T02:43:46Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -24113,7 +24065,7 @@
           "merge_commit_sha": null,
           "squash_commit_sha": null,
           "merged_at": null,
-          "updated_at": "2026-11-29T04:00:53Z",
+          "updated_at": "2026-12-05T21:41:57Z",
           "author": "mgifford"
         },
         {
@@ -25280,7 +25232,7 @@
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2015-09-25T11:09:55+00:00",
-      "observed_at": "2026-12-01T03:27:11Z",
+      "observed_at": "2026-12-08T02:45:44Z",
       "wcag_candidates": [
         "1.4.10"
       ],
@@ -26128,12 +26080,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/2848307",
       "title": "Inline errors not working on form table elements",
       "component": "inline_form_errors.module",
-      "tracker_status": 8,
-      "tracker_status_label": "Needs review",
+      "tracker_status": 13,
+      "tracker_status_label": "Needs work",
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2017-01-31T08:34:37+00:00",
-      "observed_at": "2026-12-01T03:27:23Z",
+      "observed_at": "2026-12-08T02:43:35Z",
       "wcag_candidates": [
         "3.3.1"
       ],
@@ -28108,7 +28060,7 @@
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2018-02-06T08:29:46+00:00",
-      "observed_at": "2026-12-01T03:25:27Z",
+      "observed_at": "2026-12-08T02:45:20Z",
       "wcag_candidates": [
         "1.3.1"
       ],
@@ -28143,7 +28095,7 @@
           "merge_commit_sha": null,
           "squash_commit_sha": null,
           "merged_at": null,
-          "updated_at": "2026-11-26T09:11:00Z",
+          "updated_at": "2026-12-01T07:34:14Z",
           "author": "mgifford"
         },
         {
@@ -29318,12 +29270,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/2983456",
       "title": "Expose triggering update of media metadata + thumbnail to end users",
       "component": "media system",
-      "tracker_status": 8,
-      "tracker_status_label": "Needs review",
+      "tracker_status": 13,
+      "tracker_status_label": "Needs work",
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2018-07-03T22:30:09+00:00",
-      "observed_at": "2026-11-07T20:00:41Z",
+      "observed_at": "2026-12-08T02:44:21Z",
       "wcag_candidates": [
         "1.4.11"
       ],
@@ -29372,7 +29324,7 @@
           "merge_commit_sha": null,
           "squash_commit_sha": null,
           "merged_at": null,
-          "updated_at": "2026-11-03T18:14:12Z",
+          "updated_at": "2026-12-04T15:32:20Z",
           "author": "DuaelFr"
         }
       ],
@@ -34197,9 +34149,9 @@
       "tracker_status": 13,
       "tracker_status_label": "Needs work",
       "tracker_version": "main",
-      "evidence_status": "inventory",
-      "created_at": "2020-06-26T15:06:44Z",
-      "observed_at": "2026-11-07T20:09:16Z",
+      "evidence_status": "full",
+      "created_at": "2020-06-26T15:06:44+00:00",
+      "observed_at": "2026-12-08T02:46:03Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -34214,9 +34166,9 @@
         "surface": "web",
         "basis": "default-web"
       },
-      "applicability": "unknown",
-      "basis": "inventory-only",
-      "reason": "This active issue is included as a complete inventory record for tag 11.4.12, but its comments, merge requests and commit history were not collected in this snapshot. Review the source issue and collect detailed evidence before drawing a release conclusion.",
+      "applicability": "likely-affected",
+      "basis": "tracker-report",
+      "reason": "An open accessibility report exists and no fix commit was found in tag 11.4.12. This is not a reproduction result; the barrier likely affects the target and requires review.",
       "fix_included_in_target": false,
       "fix_included_in_release": false,
       "commits": [],
@@ -36334,12 +36286,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/3338664",
       "title": "Migrate Nightwatch Axe tests to PHPUnit",
       "component": "other",
-      "tracker_status": 13,
-      "tracker_status_label": "Needs work",
+      "tracker_status": 8,
+      "tracker_status_label": "Needs review",
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2023-02-02T16:19:18+00:00",
-      "observed_at": "2026-11-16T22:42:26Z",
+      "observed_at": "2026-12-08T02:45:32Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -36372,7 +36324,7 @@
           "merge_commit_sha": null,
           "squash_commit_sha": null,
           "merged_at": null,
-          "updated_at": "2026-09-26T20:38:20Z",
+          "updated_at": "2026-12-01T18:47:27Z",
           "author": "kentr"
         },
         {
@@ -36565,12 +36517,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/3348552",
       "title": "Pager template fails accessibility tests for Ellipsis (\"...\") ",
       "component": "theme system",
-      "tracker_status": 14,
-      "tracker_status_label": "Reviewed & tested by the community",
+      "tracker_status": 13,
+      "tracker_status_label": "Needs work",
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2023-03-16T18:09:09+00:00",
-      "observed_at": "2026-11-16T22:42:15Z",
+      "observed_at": "2026-12-08T02:44:39Z",
       "wcag_candidates": [
         "1.3.1",
         "4.1.2"
@@ -36606,7 +36558,7 @@
           "merge_commit_sha": null,
           "squash_commit_sha": null,
           "merged_at": null,
-          "updated_at": "2026-11-11T16:00:32Z",
+          "updated_at": "2026-12-04T18:40:10Z",
           "author": "neclimdul"
         }
       ],
@@ -36636,9 +36588,9 @@
       "tracker_status": 13,
       "tracker_status_label": "Needs work",
       "tracker_version": "main",
-      "evidence_status": "inventory",
-      "created_at": "2023-04-18T11:10:07Z",
-      "observed_at": "2026-11-07T20:09:16Z",
+      "evidence_status": "full",
+      "created_at": "2023-04-18T11:10:07+00:00",
+      "observed_at": "2026-12-08T02:44:50Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -36650,18 +36602,49 @@
         "tag_basis": []
       },
       "surface": {
-        "surface": "web",
-        "basis": "default-web"
+        "surface": "authoring",
+        "basis": "admin-path"
       },
-      "applicability": "unknown",
-      "basis": "inventory-only",
-      "reason": "This active issue is included as a complete inventory record for tag 11.4.12, but its comments, merge requests and commit history were not collected in this snapshot. Review the source issue and collect detailed evidence before drawing a release conclusion.",
+      "applicability": "likely-affected",
+      "basis": "tracker-report",
+      "reason": "An open accessibility report exists and no fix commit was found in tag 11.4.12. This is not a reproduction result; the barrier likely affects the target and requires review.",
       "fix_included_in_target": false,
       "fix_included_in_release": false,
       "commits": [],
-      "merge_requests": [],
+      "merge_requests": [
+        {
+          "iid": 16410,
+          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16410",
+          "title": "#3354876: Media thumbnail formatter alt & title fix.",
+          "state": "opened",
+          "target_branch": "main",
+          "source_branch": "3354876-media-thumbnail-formatter-main",
+          "head_sha": null,
+          "merge_commit_sha": null,
+          "squash_commit_sha": null,
+          "merged_at": null,
+          "updated_at": "2026-12-03T17:32:41Z",
+          "author": "Graber"
+        },
+        {
+          "iid": 4291,
+          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/4291",
+          "title": "Issue #3354876: Media Thumbnail Formatter: alt and title null after upgrade D9",
+          "state": "closed",
+          "target_branch": "10.1.x",
+          "source_branch": "3354876-media-thumbnail-formatter",
+          "head_sha": null,
+          "merge_commit_sha": null,
+          "squash_commit_sha": null,
+          "merged_at": null,
+          "updated_at": "2026-08-02T17:11:19Z",
+          "author": "froboy"
+        }
+      ],
       "evidence_urls": [
-        "https://www.drupal.org/project/drupal/issues/3354876"
+        "https://www.drupal.org/project/drupal/issues/3354876",
+        "https://git.drupalcode.org/project/drupal/-/merge_requests/16410",
+        "https://git.drupalcode.org/project/drupal/-/merge_requests/4291"
       ],
       "review_status": "unreviewed",
       "synthetic": false
@@ -39953,12 +39936,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/3545814",
       "title": "Exposed filters with exposed operators are missing accessible names",
       "component": "views.module",
-      "tracker_status": 8,
-      "tracker_status_label": "Needs review",
+      "tracker_status": 14,
+      "tracker_status_label": "Reviewed & tested by the community",
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2025-09-09T21:42:59+00:00",
-      "observed_at": "2026-12-01T03:26:42Z",
+      "observed_at": "2026-12-08T02:43:28Z",
       "wcag_candidates": [
         "4.1.2"
       ],
@@ -41157,12 +41140,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/3590502",
       "title": "Move local tasks out of the more actions button into the content header on admin pages",
       "component": "navigation.module",
-      "tracker_status": 8,
-      "tracker_status_label": "Needs review",
+      "tracker_status": 13,
+      "tracker_status_label": "Needs work",
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2026-05-17T13:53:16+00:00",
-      "observed_at": "2026-11-16T22:41:35Z",
+      "observed_at": "2026-12-08T02:45:56Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -41195,7 +41178,7 @@
           "merge_commit_sha": null,
           "squash_commit_sha": null,
           "merged_at": null,
-          "updated_at": "2026-11-06T21:55:47Z",
+          "updated_at": "2026-12-01T13:46:31Z",
           "author": "kentr"
         }
       ],
@@ -41467,12 +41450,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/3594809",
       "title": "Use standard checkboxes on forms that require submission",
       "component": "Admin theme",
-      "tracker_status": 8,
-      "tracker_status_label": "Needs review",
+      "tracker_status": 13,
+      "tracker_status_label": "Needs work",
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2026-06-09T16:57:36+00:00",
-      "observed_at": "2026-12-01T03:26:56Z",
+      "observed_at": "2026-12-08T02:44:56Z",
       "wcag_candidates": [
         "1.3.1"
       ],
@@ -41821,7 +41804,7 @@
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2026-07-16T14:24:35+00:00",
-      "observed_at": "2026-12-01T03:25:17Z",
+      "observed_at": "2026-12-08T02:45:49Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -41935,9 +41918,9 @@
       "tracker_status": 13,
       "tracker_status_label": "Needs work",
       "tracker_version": "main",
-      "evidence_status": "inventory",
-      "created_at": "2026-07-16T14:38:04Z",
-      "observed_at": "2026-12-01T03:23:45Z",
+      "evidence_status": "full",
+      "created_at": "2026-07-16T14:38:04+00:00",
+      "observed_at": "2026-12-08T02:45:23Z",
       "wcag_candidates": [
         "2.5.3"
       ],
@@ -41954,15 +41937,31 @@
         "surface": "authoring",
         "basis": "component:navigation.module"
       },
-      "applicability": "unknown",
-      "basis": "inventory-only",
-      "reason": "This active issue is included as a complete inventory record for tag 11.4.12, but its comments, merge requests and commit history were not collected in this snapshot. Review the source issue and collect detailed evidence before drawing a release conclusion.",
+      "applicability": "likely-affected",
+      "basis": "tracker-report",
+      "reason": "An open accessibility report exists and no fix commit was found in tag 11.4.12. This is not a reproduction result; the barrier likely affects the target and requires review.",
       "fix_included_in_target": false,
       "fix_included_in_release": false,
       "commits": [],
-      "merge_requests": [],
+      "merge_requests": [
+        {
+          "iid": 17335,
+          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17335",
+          "title": "fix: #3611425 Navigation admin \"Extend\" button has hidden text before menu title",
+          "state": "opened",
+          "target_branch": "main",
+          "source_branch": "3611425--navigation-admin",
+          "head_sha": null,
+          "merge_commit_sha": null,
+          "squash_commit_sha": null,
+          "merged_at": null,
+          "updated_at": "2026-11-27T16:52:32Z",
+          "author": "tiago"
+        }
+      ],
       "evidence_urls": [
-        "https://www.drupal.org/project/drupal/issues/3611425"
+        "https://www.drupal.org/project/drupal/issues/3611425",
+        "https://git.drupalcode.org/project/drupal/-/merge_requests/17335"
       ],
       "review_status": "unreviewed",
       "synthetic": false
@@ -42450,12 +42449,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/3614747",
       "title": "Error summary bullet points are announced by VoiceOver",
       "component": "inline_form_errors.module",
-      "tracker_status": 13,
-      "tracker_status_label": "Needs work",
+      "tracker_status": 8,
+      "tracker_status_label": "Needs review",
       "tracker_version": "main",
-      "evidence_status": "inventory",
-      "created_at": "2026-08-03T23:48:11Z",
-      "observed_at": "2026-12-01T03:23:45Z",
+      "evidence_status": "full",
+      "created_at": "2026-08-03T23:48:11+00:00",
+      "observed_at": "2026-12-08T02:43:17Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -42467,18 +42466,34 @@
         "tag_basis": []
       },
       "surface": {
-        "surface": "web",
-        "basis": "default-web"
+        "surface": "authoring",
+        "basis": "user-path"
       },
-      "applicability": "unknown",
-      "basis": "inventory-only",
-      "reason": "This active issue is included as a complete inventory record for tag 11.4.12, but its comments, merge requests and commit history were not collected in this snapshot. Review the source issue and collect detailed evidence before drawing a release conclusion.",
+      "applicability": "likely-affected",
+      "basis": "tracker-report",
+      "reason": "An open accessibility report exists and no fix commit was found in tag 11.4.12. This is not a reproduction result; the barrier likely affects the target and requires review.",
       "fix_included_in_target": false,
       "fix_included_in_release": false,
       "commits": [],
-      "merge_requests": [],
+      "merge_requests": [
+        {
+          "iid": 17931,
+          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17931",
+          "title": "Issue #3614747: Attach item list styles when the inline form errors summary is shown",
+          "state": "opened",
+          "target_branch": "main",
+          "source_branch": "3614747-error-summary-bullet",
+          "head_sha": null,
+          "merge_commit_sha": null,
+          "squash_commit_sha": null,
+          "merged_at": null,
+          "updated_at": "2026-12-08T01:34:29Z",
+          "author": "ykhalid"
+        }
+      ],
       "evidence_urls": [
-        "https://www.drupal.org/project/drupal/issues/3614747"
+        "https://www.drupal.org/project/drupal/issues/3614747",
+        "https://git.drupalcode.org/project/drupal/-/merge_requests/17931"
       ],
       "review_status": "unreviewed",
       "synthetic": false
@@ -42782,7 +42797,7 @@
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2026-08-26T00:03:31+00:00",
-      "observed_at": "2026-12-01T03:27:17Z",
+      "observed_at": "2026-12-08T02:45:04Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -42815,7 +42830,7 @@
           "merge_commit_sha": null,
           "squash_commit_sha": null,
           "merged_at": null,
-          "updated_at": "2026-11-27T12:10:03Z",
+          "updated_at": "2026-12-02T20:13:03Z",
           "author": "mherchel"
         }
       ],
@@ -42842,12 +42857,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/3619387",
       "title": "Indicate on forms sidebar toggle button that sidebar has child element errors",
       "component": "Admin theme",
-      "tracker_status": 8,
-      "tracker_status_label": "Needs review",
+      "tracker_status": 13,
+      "tracker_status_label": "Needs work",
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2026-08-27T00:02:53+00:00",
-      "observed_at": "2026-12-01T03:24:41Z",
+      "observed_at": "2026-12-08T02:43:54Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -43208,7 +43223,7 @@
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2026-10-12T00:40:18+00:00",
-      "observed_at": "2026-11-07T20:01:29Z",
+      "observed_at": "2026-12-08T02:44:44Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -43241,7 +43256,7 @@
           "merge_commit_sha": null,
           "squash_commit_sha": null,
           "merged_at": null,
-          "updated_at": "2026-10-30T16:07:03Z",
+          "updated_at": "2026-12-04T10:59:48Z",
           "author": "jurgenhaas"
         }
       ],
@@ -43611,12 +43626,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/3634270",
       "title": "Empty h1 heading from the 'Promoted Content' view when there is no content",
       "component": "base system",
-      "tracker_status": 1,
-      "tracker_status_label": "Active",
+      "tracker_status": 8,
+      "tracker_status_label": "Needs review",
       "tracker_version": "main",
-      "evidence_status": "inventory",
-      "created_at": "2026-10-30T07:49:13Z",
-      "observed_at": "2026-11-07T20:09:16Z",
+      "evidence_status": "full",
+      "created_at": "2026-10-30T07:49:13+00:00",
+      "observed_at": "2026-12-08T02:43:14Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -43628,18 +43643,34 @@
         "tag_basis": []
       },
       "surface": {
-        "surface": "web",
-        "basis": "default-web"
+        "surface": "authoring",
+        "basis": "admin-path"
       },
-      "applicability": "unknown",
-      "basis": "inventory-only",
-      "reason": "This active issue is included as a complete inventory record for tag 11.4.12, but its comments, merge requests and commit history were not collected in this snapshot. Review the source issue and collect detailed evidence before drawing a release conclusion.",
+      "applicability": "likely-affected",
+      "basis": "tracker-report",
+      "reason": "An open accessibility report exists and no fix commit was found in tag 11.4.12. This is not a reproduction result; the barrier likely affects the target and requires review.",
       "fix_included_in_target": false,
       "fix_included_in_release": false,
       "commits": [],
-      "merge_requests": [],
+      "merge_requests": [
+        {
+          "iid": 18198,
+          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18198",
+          "title": "Issue #3634270: Empty h1 heading from the 'Promoted Content' view",
+          "state": "opened",
+          "target_branch": "main",
+          "source_branch": "3634270-empty-h1-heading",
+          "head_sha": null,
+          "merge_commit_sha": null,
+          "squash_commit_sha": null,
+          "merged_at": null,
+          "updated_at": "2026-12-08T01:32:33Z",
+          "author": "ykhalid"
+        }
+      ],
       "evidence_urls": [
-        "https://www.drupal.org/project/drupal/issues/3634270"
+        "https://www.drupal.org/project/drupal/issues/3634270",
+        "https://git.drupalcode.org/project/drupal/-/merge_requests/18198"
       ],
       "review_status": "unreviewed",
       "synthetic": false
@@ -43665,7 +43696,7 @@
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2026-10-31T18:21:28+00:00",
-      "observed_at": "2026-11-16T22:42:31Z",
+      "observed_at": "2026-12-08T02:45:05Z",
       "wcag_candidates": [
         "1.4.11"
       ],
@@ -44023,88 +44054,6 @@
         "release_line": "11.4.x",
         "parent_project": null
       },
-      "issue_id": "drupal:3636143",
-      "source_url": "https://www.drupal.org/project/drupal/issues/3636143",
-      "title": "[regression] The toggle button border in the navigation sidebar has a too low color contrast in light mode",
-      "component": "Admin theme",
-      "tracker_status": 14,
-      "tracker_status_label": "Reviewed & tested by the community",
-      "tracker_version": "main",
-      "evidence_status": "full",
-      "created_at": "2026-11-08T01:31:11+00:00",
-      "observed_at": "2026-12-01T03:25:51Z",
-      "wcag_candidates": [
-        "1.4.11"
-      ],
-      "atag": {
-        "is_atag": false,
-        "parts": [],
-        "candidate_parts": [],
-        "criteria": [],
-        "basis": "none",
-        "review_status": "not-authoring",
-        "tag_basis": []
-      },
-      "surface": {
-        "surface": "authoring",
-        "basis": "theme:admin theme"
-      },
-      "applicability": "unknown",
-      "basis": "report-after-release",
-      "reason": "The issue was reported after the target date (2026-11-06T16:05:10.000-06:00) and no fix was found in tag 11.4.12. It may describe a later regression or a pre-existing barrier; reproduce on the target before assigning applicability.",
-      "fix_included_in_target": false,
-      "fix_included_in_release": false,
-      "commits": [],
-      "merge_requests": [
-        {
-          "iid": 18001,
-          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18001",
-          "title": "increase toggle button border contrast",
-          "state": "opened",
-          "target_branch": "main",
-          "source_branch": "3636143-toggle-contrast-light-mode",
-          "head_sha": null,
-          "merge_commit_sha": null,
-          "squash_commit_sha": null,
-          "merged_at": null,
-          "updated_at": "2026-11-27T19:21:06Z",
-          "author": "rkoller"
-        },
-        {
-          "iid": 17738,
-          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17738",
-          "title": "Issue #3636143: Ensure toggle button border meets color contrast in light mode in Default Admin theme",
-          "state": "opened",
-          "target_branch": "main",
-          "source_branch": "3636143-regression-the-toggle",
-          "head_sha": null,
-          "merge_commit_sha": null,
-          "squash_commit_sha": null,
-          "merged_at": null,
-          "updated_at": "2026-11-27T17:16:32Z",
-          "author": "sapnil_biswas"
-        }
-      ],
-      "evidence_urls": [
-        "https://www.drupal.org/project/drupal/issues/3636143",
-        "https://git.drupalcode.org/project/drupal/-/merge_requests/18001",
-        "https://git.drupalcode.org/project/drupal/-/merge_requests/17738"
-      ],
-      "review_status": "unreviewed",
-      "synthetic": false
-    },
-    {
-      "schema_version": "0.2.0",
-      "assessment_id": "drupal-core-11.4.12",
-      "target": {
-        "product": "Drupal Core",
-        "release": "11.4.12",
-        "ref": "11.4.12",
-        "ref_type": "tag",
-        "support_status": "supported",
-        "release_line": "11.4.x",
-        "parent_project": null
-      },
       "issue_id": "drupal:3636640",
       "source_url": "https://www.drupal.org/project/drupal/issues/3636640",
       "title": "Text color on hover has a too low color contrast on the full and mini page component",
@@ -44211,12 +44160,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/3636986",
       "title": "The caret on details elements is invisible on hover and expansion in forced color mode",
       "component": "Admin theme",
-      "tracker_status": 1,
-      "tracker_status_label": "Active",
+      "tracker_status": 14,
+      "tracker_status_label": "Reviewed & tested by the community",
       "tracker_version": "main",
-      "evidence_status": "inventory",
-      "created_at": "2026-11-10T22:54:32Z",
-      "observed_at": "2026-12-01T03:23:45Z",
+      "evidence_status": "full",
+      "created_at": "2026-11-10T22:54:32+00:00",
+      "observed_at": "2026-12-08T02:44:25Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -44232,14 +44181,30 @@
         "basis": "theme:admin theme"
       },
       "applicability": "unknown",
-      "basis": "inventory-only",
-      "reason": "This active issue is included as a complete inventory record for tag 11.4.12, but its comments, merge requests and commit history were not collected in this snapshot. Review the source issue and collect detailed evidence before drawing a release conclusion.",
+      "basis": "report-after-release",
+      "reason": "The issue was reported after the target date (2026-11-06T16:05:10.000-06:00) and no fix was found in tag 11.4.12. It may describe a later regression or a pre-existing barrier; reproduce on the target before assigning applicability.",
       "fix_included_in_target": false,
       "fix_included_in_release": false,
       "commits": [],
-      "merge_requests": [],
+      "merge_requests": [
+        {
+          "iid": 18062,
+          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18062",
+          "title": "fix: #3636986 Details caret is invisible on hover and expansion in forced color mode",
+          "state": "opened",
+          "target_branch": "main",
+          "source_branch": "3636986-details-caret-forced-colors",
+          "head_sha": null,
+          "merge_commit_sha": null,
+          "squash_commit_sha": null,
+          "merged_at": null,
+          "updated_at": "2026-12-01T15:05:13Z",
+          "author": "nikitaaswani"
+        }
+      ],
       "evidence_urls": [
-        "https://www.drupal.org/project/drupal/issues/3636986"
+        "https://www.drupal.org/project/drupal/issues/3636986",
+        "https://git.drupalcode.org/project/drupal/-/merge_requests/18062"
       ],
       "review_status": "unreviewed",
       "synthetic": false
@@ -44263,9 +44228,9 @@
       "tracker_status": 1,
       "tracker_status_label": "Active",
       "tracker_version": "main",
-      "evidence_status": "inventory",
-      "created_at": "2026-11-10T23:02:00Z",
-      "observed_at": "2026-12-01T03:23:45Z",
+      "evidence_status": "full",
+      "created_at": "2026-11-10T23:02:00+00:00",
+      "observed_at": "2026-12-08T02:45:58Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -44281,14 +44246,30 @@
         "basis": "theme:admin theme"
       },
       "applicability": "unknown",
-      "basis": "inventory-only",
-      "reason": "This active issue is included as a complete inventory record for tag 11.4.12, but its comments, merge requests and commit history were not collected in this snapshot. Review the source issue and collect detailed evidence before drawing a release conclusion.",
+      "basis": "report-after-release",
+      "reason": "The issue was reported after the target date (2026-11-06T16:05:10.000-06:00) and no fix was found in tag 11.4.12. It may describe a later regression or a pre-existing barrier; reproduce on the target before assigning applicability.",
       "fix_included_in_target": false,
       "fix_included_in_release": false,
       "commits": [],
-      "merge_requests": [],
+      "merge_requests": [
+        {
+          "iid": 18015,
+          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18015",
+          "title": "Issue #3636987: Prevent duplicate select carets in forced-colors mode",
+          "state": "opened",
+          "target_branch": "main",
+          "source_branch": "3636987-forced-colors-select",
+          "head_sha": null,
+          "merge_commit_sha": null,
+          "squash_commit_sha": null,
+          "merged_at": null,
+          "updated_at": "2026-11-28T05:55:28Z",
+          "author": "mgifford"
+        }
+      ],
       "evidence_urls": [
-        "https://www.drupal.org/project/drupal/issues/3636987"
+        "https://www.drupal.org/project/drupal/issues/3636987",
+        "https://git.drupalcode.org/project/drupal/-/merge_requests/18015"
       ],
       "review_status": "unreviewed",
       "synthetic": false
@@ -44358,12 +44339,12 @@
       "source_url": "https://www.drupal.org/project/drupal/issues/3637163",
       "title": "The custom accent color field is in lack of a form validation check",
       "component": "Admin theme",
-      "tracker_status": 8,
-      "tracker_status_label": "Needs review",
+      "tracker_status": 13,
+      "tracker_status_label": "Needs work",
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2026-11-11T13:20:29+00:00",
-      "observed_at": "2026-12-01T03:27:35Z",
+      "observed_at": "2026-12-08T02:45:52Z",
       "wcag_candidates": [
         "1.4.11",
         "1.4.3"
@@ -44563,9 +44544,9 @@
       "tracker_status": 13,
       "tracker_status_label": "Needs work",
       "tracker_version": "main",
-      "evidence_status": "inventory",
-      "created_at": "2026-11-11T14:52:28Z",
-      "observed_at": "2026-12-01T03:23:45Z",
+      "evidence_status": "full",
+      "created_at": "2026-11-11T14:52:28+00:00",
+      "observed_at": "2026-12-08T02:44:58Z",
       "wcag_candidates": [
         "1.4.11"
       ],
@@ -44579,59 +44560,8 @@
         "tag_basis": []
       },
       "surface": {
-        "surface": "web",
-        "basis": "default-web"
-      },
-      "applicability": "unknown",
-      "basis": "inventory-only",
-      "reason": "This active issue is included as a complete inventory record for tag 11.4.12, but its comments, merge requests and commit history were not collected in this snapshot. Review the source issue and collect detailed evidence before drawing a release conclusion.",
-      "fix_included_in_target": false,
-      "fix_included_in_release": false,
-      "commits": [],
-      "merge_requests": [],
-      "evidence_urls": [
-        "https://www.drupal.org/project/drupal/issues/3637246"
-      ],
-      "review_status": "unreviewed",
-      "synthetic": false
-    },
-    {
-      "schema_version": "0.2.0",
-      "assessment_id": "drupal-core-11.4.12",
-      "target": {
-        "product": "Drupal Core",
-        "release": "11.4.12",
-        "ref": "11.4.12",
-        "ref_type": "tag",
-        "support_status": "supported",
-        "release_line": "11.4.x",
-        "parent_project": null
-      },
-      "issue_id": "drupal:3637273",
-      "source_url": "https://www.drupal.org/project/drupal/issues/3637273",
-      "title": "The background of long text fields is white for basic and full HTML text formats in dark mode",
-      "component": "Admin theme",
-      "tracker_status": 8,
-      "tracker_status_label": "Needs review",
-      "tracker_version": "main",
-      "evidence_status": "full",
-      "created_at": "2026-11-11T15:10:27+00:00",
-      "observed_at": "2026-12-01T03:27:32Z",
-      "wcag_candidates": [
-        "1.4.3"
-      ],
-      "atag": {
-        "is_atag": false,
-        "parts": [],
-        "candidate_parts": [],
-        "criteria": [],
-        "basis": "none",
-        "review_status": "not-authoring",
-        "tag_basis": []
-      },
-      "surface": {
         "surface": "authoring",
-        "basis": "theme:admin theme"
+        "basis": "admin-path"
       },
       "applicability": "unknown",
       "basis": "report-after-release",
@@ -44641,23 +44571,23 @@
       "commits": [],
       "merge_requests": [
         {
-          "iid": 17784,
-          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17784",
-          "title": "fix: #3637273 Switch to CKEditor 5 theme tokens and ensure correct colors in dark mode",
+          "iid": 17909,
+          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17909",
+          "title": "fix: #3637246 Update the CKEditor 5 toolbar configuration colors to match light and dark modes",
           "state": "opened",
           "target_branch": "main",
-          "source_branch": "3637273-the-background-of",
+          "source_branch": "3637246-ckeditor5-buttons-styling",
           "head_sha": null,
           "merge_commit_sha": null,
           "squash_commit_sha": null,
           "merged_at": null,
-          "updated_at": "2026-11-23T07:18:05Z",
+          "updated_at": "2026-11-24T09:09:05Z",
           "author": "salmonek"
         }
       ],
       "evidence_urls": [
-        "https://www.drupal.org/project/drupal/issues/3637273",
-        "https://git.drupalcode.org/project/drupal/-/merge_requests/17784"
+        "https://www.drupal.org/project/drupal/issues/3637246",
+        "https://git.drupalcode.org/project/drupal/-/merge_requests/17909"
       ],
       "review_status": "unreviewed",
       "synthetic": false
@@ -45080,7 +45010,7 @@
       "tracker_version": "main",
       "evidence_status": "full",
       "created_at": "2026-11-29T17:10:14+00:00",
-      "observed_at": "2026-12-01T03:25:31Z",
+      "observed_at": "2026-12-08T02:43:20Z",
       "wcag_candidates": [],
       "atag": {
         "is_atag": false,
@@ -45113,13 +45043,80 @@
           "merge_commit_sha": null,
           "squash_commit_sha": null,
           "merged_at": null,
-          "updated_at": "2026-11-29T17:13:28Z",
+          "updated_at": "2026-12-08T01:34:28Z",
           "author": "ykhalid"
         }
       ],
       "evidence_urls": [
         "https://www.drupal.org/project/drupal/issues/3642584",
         "https://git.drupalcode.org/project/drupal/-/merge_requests/18033"
+      ],
+      "review_status": "unreviewed",
+      "synthetic": false
+    },
+    {
+      "schema_version": "0.2.0",
+      "assessment_id": "drupal-core-11.4.12",
+      "target": {
+        "product": "Drupal Core",
+        "release": "11.4.12",
+        "ref": "11.4.12",
+        "ref_type": "tag",
+        "support_status": "supported",
+        "release_line": "11.4.x",
+        "parent_project": null
+      },
+      "issue_id": "drupal:3643847",
+      "source_url": "https://www.drupal.org/project/drupal/issues/3643847",
+      "title": "Some border colors and text colors are either too low and inconsistent between step one and two of adding a field",
+      "component": "Admin theme",
+      "tracker_status": 8,
+      "tracker_status_label": "Needs review",
+      "tracker_version": "main",
+      "evidence_status": "full",
+      "created_at": "2026-12-03T02:28:54+00:00",
+      "observed_at": "2026-12-08T02:43:22Z",
+      "wcag_candidates": [
+        "1.4.3"
+      ],
+      "atag": {
+        "is_atag": false,
+        "parts": [],
+        "candidate_parts": [],
+        "criteria": [],
+        "basis": "none",
+        "review_status": "not-authoring",
+        "tag_basis": []
+      },
+      "surface": {
+        "surface": "authoring",
+        "basis": "theme:admin theme"
+      },
+      "applicability": "unknown",
+      "basis": "report-after-release",
+      "reason": "The issue was reported after the target date (2026-11-06T16:05:10.000-06:00) and no fix was found in tag 11.4.12. It may describe a later regression or a pre-existing barrier; reproduce on the target before assigning applicability.",
+      "fix_included_in_target": false,
+      "fix_included_in_release": false,
+      "commits": [],
+      "merge_requests": [
+        {
+          "iid": 18192,
+          "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18192",
+          "title": "Issue #3643847: Improve field selection contrast in Default Admin",
+          "state": "opened",
+          "target_branch": "main",
+          "source_branch": "3643847-some-border-colors",
+          "head_sha": null,
+          "merge_commit_sha": null,
+          "squash_commit_sha": null,
+          "merged_at": null,
+          "updated_at": "2026-12-07T17:30:43Z",
+          "author": "mukesh-kumar3"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.drupal.org/project/drupal/issues/3643847",
+        "https://git.drupalcode.org/project/drupal/-/merge_requests/18192"
       ],
       "review_status": "unreviewed",
       "synthetic": false
@@ -45554,5 +45551,5 @@
     }
   ],
   "compact": true,
-  "evidence_digest": "0393c0cf80e17d700d9bad17efb96b7def8e4d6afb1da3e5385278a98f0f0ac1"
+  "evidence_digest": "198c23e89aa32683566089cfde4b11ede47d33788868384dade807065f1147c8"
 }

@@ -4,6 +4,7 @@ Draft weekly digests for human review. Counts are evidence states, not conforman
 
 | Week | Active | New | No longer active | RTBC | Detailed | Inventory | Digest |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-12-08 | 440 | 1 | 2 | 4 | 67 | 373 | [2026-12-08.md](2026-12-08.md) |
 | 2026-12-01 | 441 | 6 | 5 | 4 | 60 | 381 | [2026-12-01.md](2026-12-01.md) |
 | 2026-11-24 | 440 | 2 | 2 | 5 | 59 | 381 | [2026-11-24.md](2026-11-24.md) |
 | 2026-11-16 | 440 | 12 | 4 | 5 | 53 | 387 | [2026-11-16.md](2026-11-16.md) |

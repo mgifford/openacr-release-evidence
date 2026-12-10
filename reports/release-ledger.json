@@ -2,8 +2,8 @@
   "schema_version": "0.2.0",
   "artifact_type": "drupal-release-transition-ledger",
   "disclaimer": "Closed-fixed issue ledger only. It does not change active-issue ACR results.",
-  "generated_at": "2026-12-01T03:32:01Z",
-  "since": "2026-06-04T03:31:01Z",
+  "generated_at": "2026-12-08T02:51:30Z",
+  "since": "2026-06-11T02:50:33Z",
   "target_order": [
     "drupal-core-10.6.21",
     "drupal-core-11.4.12",
