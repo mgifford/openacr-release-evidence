@@ -1341,9 +1341,9 @@ PAGE_SPECS = (
     ("index.html", "Overview", ("summary", "how-to-read", "summary-details")),
     ("issues.html", "Reported issues", ("components", "issues", "gaps")),
     ("criteria.html", "WCAG criteria", ("criteria",)),
-    ("sources.html", "Sources and data", ("inventory", "component-changes", "component-lineage", "scope", "reproduction", "provenance")),
+    ("sources.html", "Sources and data", ("inventory", "component-changes", "component-lineage", "scope", "provenance")),
     ("method.html", "How this report works", ("position", "method")),
-    ("claims.html", "Review appendix", ("claims",)),
+    ("claims.html", "Review appendix", ("reproduction", "claims")),
 )
 
 
@@ -1392,7 +1392,7 @@ def _rewrite_page_links(section_html, page):
         for anchor, target in (
             ("#issues", "issues.html"), ("#components", "issues.html#components"),
             ("#gaps", "issues.html#gaps"), ("#criteria", "criteria.html"),
-            ("#scope", "sources.html#scope"), ("#reproduction", "sources.html#reproduction"),
+            ("#scope", "sources.html#scope"), ("#reproduction", "claims.html#reproduction"),
             ("#provenance", "sources.html#provenance"), ("#position", "method.html#position"),
             ("#method", "method.html#method"), ("#inventory", "sources.html#inventory"),
         ):
@@ -1425,7 +1425,7 @@ def _compatibility_section(findings):
         ("inventory", "Component inventory", "sources.html#inventory"),
         ("component-changes", "Component changes", "sources.html#component-changes"),
         ("component-lineage", "Component lineage", "sources.html#component-lineage"),
-        ("reproduction", "External reproduction evidence", "sources.html#reproduction"),
+        ("reproduction", "External reproduction evidence", "claims.html#reproduction"),
         ("position", "Why this report is different", "method.html#position"),
         ("method", "Method and limitations", "method.html#method"),
         ("provenance", "Provenance and downloads", "sources.html#provenance"),
@@ -1461,9 +1461,9 @@ def _explore_section():
     links = [
         ("issues.html", "Reported issues", "Every issue, its Drupal.org status, release applicability, reason and next step."),
         ("criteria.html", "WCAG criteria", "Reported issues grouped by explicit WCAG tag. Tags are candidate relevance signals."),
-        ("sources.html", "Sources and data", "Exact release, component inventory, changes, lineage, collection counts, reproduction evidence and downloads."),
+        ("sources.html", "Sources and data", "Exact release, component inventory, changes, lineage, collection counts and downloads."),
         ("method.html", "How this report works", "Discovery, applicability rules, commit handling and limitations."),
-        ("claims.html", "Review appendix", "Narrow claims and review state, separate from the issue snapshot. No conformance result."),
+        ("claims.html", "Review appendix", "External reproduction evidence and narrow claims, separate from the issue snapshot. No conformance result."),
         ("acr.html", "Draft ACR", "The standards-shaped draft for human review. It is not a completed ACR."),
     ]
     parts = ['<section id="explore" aria-labelledby="explore-heading">',

@@ -47,8 +47,8 @@ The older `config/reproduction-sources.json` curated list is retained for
 compatibility. Its records remain `not-established` and
 `insufficiently-documented`.
 
-`reproduction-evidence.json` and the report show the classification for the
-selected target. See [`PILOT-3619127.md`](PILOT-3619127.md) for the first case.
+`reproduction-evidence.json` holds the classification; the separate
+`claims.html` review appendix renders it for the selected target. See [`PILOT-3619127.md`](PILOT-3619127.md) for the first case.
 
 ## Example record
 

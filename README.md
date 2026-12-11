@@ -121,9 +121,9 @@ This writes:
 - `reports/<target>/index.html` — static, no-JavaScript overview and plain-language summary.
 - `reports/<target>/issues.html` — issue index and canonical issue records.
 - `reports/<target>/criteria.html` — WCAG criterion evidence and reported issues.
-- `reports/<target>/sources.html` — component inventory and changes, lineage records, scope, reproduction evidence and provenance.
+- `reports/<target>/sources.html` — component inventory and changes, lineage records, scope and provenance.
 - `reports/<target>/method.html` — method, limitations and comparison with a vendor ACR.
-- `reports/<target>/claims.html` — companion review appendix for narrow claims and review state; not part of the issue snapshot.
+- `reports/<target>/claims.html` — companion review appendix for external reproduction evidence, narrow claims and review state; not part of the issue snapshot.
 - `reports/<target>/evidence.json` — compact published evidence (findings and issue identity; comments/descriptions are not duplicated).
 - `reports/<target>/summary.json`, `report.css`.
 - `reports/<target>/issue-provenance.json` — changed-path component associations for detailed issues; not release applicability.
