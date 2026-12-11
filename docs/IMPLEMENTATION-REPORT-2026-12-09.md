@@ -190,7 +190,7 @@ synthetic test fixture demonstrates:
 
 ## Report validation results
 
-- 273 tests run with the `openacr` extra; 0 skipped, 0 failures.
+- 274 tests run with the `openacr` extra; 0 skipped, 0 failures.
 - `python3 -m compileall -q src` passed.
 - `evidence-check` on the real report: OK, 2 claims, 0 citation problems.
 - `publication-check`: not ready, with draft OpenACR, unreviewed claims,

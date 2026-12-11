@@ -521,7 +521,7 @@ rests on the declared assessment, not an automated pass.
 ## OpenACR editor compatibility check (2026-12-10)
 
 - Installed the `openacr` extra in a temporary virtual environment
-  (`PyYAML 6.0.4`, `jsonschema 4.26.0`). The full suite then ran **273 tests,
+  (`PyYAML 6.0.4`, `jsonschema 4.26.0`). The full suite then ran **274 tests,
   0 skipped, 0 failures**.
 - The pinned schema/catalog validator accepted all five committed drafts:
   10.6.21, 11.4.12, 12.0.0-alpha1, 12.0.0-beta2 and main.

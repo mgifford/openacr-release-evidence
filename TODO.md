@@ -148,7 +148,7 @@ coverage. The generated ACR remains a draft.
 
 ## OpenACR interoperability (2026-12-10)
 
-- [x] Run the full suite with the `openacr` extra (273 tests, 0 skipped).
+- [x] Run the full suite with the `openacr` extra (274 tests, 0 skipped).
 - [x] Validate all five drafts with the pinned schema/catalog and the official
       `@civicactions/openacr` 0.3.11 CLI.
 - [x] Record that the hosted ACR Editor v1.0 rejects valid WCAG 2.2 drafts
