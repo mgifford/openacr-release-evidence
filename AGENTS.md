@@ -32,7 +32,20 @@ More specific `AGENTS.md` files under `src/`, `src/acr_evidence/adapters/`,
     `TODO`, `CHANGEME`) are rejected unless `"synthetic": true` is explicit.
 13. Commit inclusion is evidence of code inclusion only. `confirmed-fixed`
     requires a contained fix commit and a closed-fixed tracker, remains
-    `unreviewed`, and must carry the behavioural-verification caveat.
+    `unreviewed`, and must carry the behavioural-verification caveat. Public
+    labels must say "fix code included", not "fixed".
+14. A criterion claim is a narrow observation, never a criterion result. It
+    carries typed evidence stances (`supports`, `challenges`, `informs`,
+    `not-applicable`, `insufficient-evidence`) and `conformance_result: null`.
+15. A review decision is bound to the claim digest and the material digest of
+    every cited evidence record. A material change marks only dependent claims
+    `stale`; formatting-only or unrelated changes must not invalidate them.
+16. Imported external evidence never becomes target verification automatically.
+    An exact commit match still requires a reviewer, installation, scenario and
+    limitation check. Matching an issue or release number is not evidence.
+17. `publication-check` is separate from `openacr-validate --strict`. Never
+    describe structural validity, a green readiness check or a digest as
+    independent accessibility approval or legal compliance.
 
 ## Engineering conventions
 
@@ -59,7 +72,11 @@ The package uses a `src/` layout. Run from the repository root:
 python3 -m pip install -e '.[openacr]'   # or: export PYTHONPATH=src
 python3 -m unittest discover -s tests -v
 python3 -m compileall -q src
+acr-evidence evidence-check --analysis reports/drupal-core-11.4.12/evidence.json
 ```
+
+`publication-check` is expected to fail on the committed draft; do not make it
+pass by removing review requirements.
 
 If `python` is absent on your platform, use `python3`. Do not document a check
 that fails on a clean checkout.

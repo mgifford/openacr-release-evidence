@@ -4,6 +4,14 @@ OpenACR Release Evidence
 The MIT licence in LICENSE applies to the source code and original
 documentation in this repository.
 
+Methodological inspiration for source provenance, claim-level verification,
+contradictory evidence, independent review and revalidation comes from Dan
+Goodwin's Research Archive (https://github.com/dcgoodwin2112/research-archive-template),
+revision 540083ad27bf6714876650100b4e146f596f823e, MIT licensed,
+Copyright (c) 2026 Dan Goodwin. No Research Archive source file is copied into
+this repository; the adaptation is methodological. The private CivicActions
+Drupal AI Sprint Kit is not quoted or reused.
+
 Public Drupal.org issue titles, excerpts and comments quoted in
 reports/ and tests/fixtures/ are third-party content. They are reproduced for
 evidence and regression testing with source links and author attribution. They

@@ -24,7 +24,7 @@
 - [x] GitHub Pages workflow with an explicit publication allowlist
 - [x] First live Pages deployment verified (https://mgifford.github.io/openacr-release-evidence/)
 - [x] Node 24 GitHub Actions runtimes
-- [x] 160 offline tests, trimmed real fixtures, caching and failure isolation
+- [x] 200+ offline tests, trimmed real fixtures, caching and failure isolation
 - [ ] Reproduce `likely-affected` findings against an installed 11.4.12 site
 - [ ] Add a human review/approval workflow for `confirmed-fixed`
 - [ ] Add file/diff-level evidence for fixes that omit the issue number
@@ -49,6 +49,8 @@
 - [x] Verify ATAG JSON import in the live WAI ATAG Report Tool
 - [ ] Complete human ATAG editing/export and add release-scoped ATAG applicability
 - [ ] Round-trip the reviewed YAML in the ACR Editor and reuse the official HTML renderer
+  - Blocked 2026-12-10: hosted editor v1.0 supports VPAT 2.4 WCAG 2.0/2.1 only;
+    valid WCAG 2.2 drafts are rejected on import. Needs upstream catalog 2.5 support.
 - [ ] Reuse the official OpenACR HTML renderer where feasible
 - [ ] Add reviewer identity, dates, review states and independently approved
       sign-off
@@ -84,3 +86,27 @@ GitHub Issues and Jira remain deferred; see `docs/FUTURE-SOURCES.md`.
 - [x] Optional Hugging Face executive summary with validation, provenance and fallback
 - [ ] Publish the weekly digest on Pages
 - [ ] Compare Cloudflare and Hugging Face on past snapshots
+
+## Evidence review and revalidation (December 2026)
+
+- [x] Record the exact revisions and licences reviewed for Dan Goodwin's
+      Research Archive and Drupal Core Lab
+- [x] Publish an attribution and capability comparison
+- [x] Separate public "fix code included" language from behavioural verification
+- [x] Add narrow criterion claims with supporting, challenging and contextual
+      evidence stances
+- [x] Bind reviewer decisions to claim and material-evidence digests
+- [x] Mark only dependent claims stale after a material evidence change
+- [x] Import one Core Lab executed scenario with source revision and artifact
+      digest
+- [x] Resolve target compatibility without automatically verifying any target
+- [x] Add a separate publication-readiness check with four layers
+- [x] Add known-answer and deliberate-failure tests for citations, numbers,
+      conflicting evidence and approval
+- [ ] Obtain a named human reviewer for the two #3619127 claims
+- [ ] Re-execute #3619127 on the exact 11.4.12 target and configuration
+- [ ] Add a target-specific behavioural record controlled by this project
+- [ ] Investigate Observatory and Open Scans evidence contracts
+- [ ] Pilot downstream evidence reuse for one Drupal CMS or LocalGov component
+- [ ] Review DKAN as a future assessment target
+- [ ] Prepare reciprocal contributions with Dan's permission

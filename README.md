@@ -25,6 +25,22 @@ The primary object is an **assessment target**: product, release, exact tag,
 Drupal Core version, install profile, enabled modules/themes and declared scope.
 Tracker status and release applicability are stored separately.
 
+## Methodological inspiration
+
+The approach to source provenance, claim-level verification, contradictory
+evidence, independent review and revalidation draws methodological inspiration
+from Dan Goodwin's [Research Archive](https://github.com/dcgoodwin2112/research-archive-template)
+(revision `540083ad`, MIT). The approach to executed behavioural evidence and
+regression-test sensitivity also benefits from related Drupal contribution
+methodology developed by Dan.
+
+Dan and Mike are colleagues at CivicActions working on complementary approaches
+to open source research, accessibility and AI-assisted software development.
+These projects remain independently maintained. No private Sprint Kit material is
+used, and no code from Research Archive was copied. See
+[`docs/ATTRIBUTION.md`](docs/ATTRIBUTION.md) and
+[`docs/CAPABILITY-COMPARISON.md`](docs/CAPABILITY-COMPARISON.md).
+
 ## Quick start (offline)
 
 Requires Python 3.10+; the core evidence/report path has no runtime dependencies.
@@ -49,6 +65,30 @@ python3 -m http.server 8000 --directory site
 
 All example findings are **synthetic** and the manifest is marked
 `"synthetic": true`.
+
+## Review a claim and its evidence
+
+A narrow claim is not a criterion result. The ledger keeps supporting and
+challenging observations, binds review decisions to evidence digests, and marks
+only dependent claims stale when material evidence changes:
+
+```sh
+acr-evidence evidence-check \
+  --analysis reports/drupal-core-11.4.12/evidence.json
+
+acr-evidence publication-check \
+  --report-dir reports/drupal-core-11.4.12
+
+acr-evidence review-packet \
+  --analysis reports/drupal-core-11.4.12/evidence.json \
+  --output data/review-requests/drupal-core-11.4.12/3619127
+```
+
+The first Core Lab import is committed at
+`data/evidence-imports/core-lab/import.json`; the curated manifest, claims and
+pilot notes are under `data/evidence-imports/`, `data/criterion-claims/` and
+[`docs/PILOT-3619127.md`](docs/PILOT-3619127.md). `publication-check` is expected
+to fail until a human reviews the claims and approves the exact artifact.
 
 ## Reproduce the multi-target snapshot
 
@@ -77,7 +117,7 @@ shared collection is target-independent; the applicability analysis is not.
 
 This writes:
 
-- `reports/collection.json` — normalized active-issue collection (432 issues in the 2026-11-10 snapshot; 38 with full comments/MRs, 394 inventory-only, provenance). It also acts as the committed issue cache: the weekly run reuses unchanged issues and fetches only issues changed since the previous high-water mark.
+- `reports/collection.json` — normalized active-issue collection (440 issues in the 2026-12-08 snapshot; 67 with full comments/MRs, 373 inventory-only, provenance). It also acts as the committed issue cache: the weekly run reuses unchanged issues and fetches only issues changed since the previous high-water mark.
 - `reports/<target>/index.html` — static, no-JavaScript overview and plain-language summary.
 - `reports/<target>/issues.html` — issue index and canonical issue records.
 - `reports/<target>/criteria.html` — WCAG criterion evidence.
@@ -93,7 +133,7 @@ This writes:
 - `reports/weekly/` — weekly ACR digest archive (created by the weekly workflow).
 - `private-evidence/raw/` — raw upstream snapshots (gitignored, mode `0600`).
 
-The split report set is about **25 MB**. The full per-target `analysis.json` is
+The split report set is about **30 MB**. The full per-target `analysis.json` is
 no longer committed; the published `evidence.json` is compact, and the detailed
 comments remain in the HTML report and the private collection. The issue page is
 the largest artifact because it contains every canonical issue record.
@@ -113,27 +153,29 @@ recorded and does not invalidate the run.
 
 ## What the current collection shows
 
-The same **432 active, review-relevant** Drupal Core accessibility issues from
-the 2026-11-10 snapshot are analyzed against every declared target. Fixed and
+The same **440 active, review-relevant** Drupal Core accessibility issues from
+the 2026-12-08 snapshot are analyzed against every declared target. Fixed and
 closed issues are excluded by policy; RTBC issues stay in until closed. The
-collection covers statuses 1, 8, 13, 14 and 15; 38 review-priority issues have
-full comments/MRs, while 394 are metadata-only inventory records. Counts change
+collection covers statuses 1, 8, 13, 14 and 15; 67 review-priority issues have
+full comments/MRs, while 373 are metadata-only inventory records. Counts change
 as the queue changes; the generated report is authoritative for its snapshot.
 
 | Target | Support | Fix included | Verified problem | Probably affects | Not yet determined |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 10.6.21 | Supported | 0 | 0 | 32 | 400 |
-| 11.4.12 | Supported | 0 | 0 | 32 | 400 |
-| 12.0.0-alpha1 | Pre-release | 0 | 0 | 28 | 404 |
-| 12.0.0-beta2 | Pre-release | 0 | 0 | 30 | 402 |
-| `main` / 12.0.x-dev | Development | 0 | 0 | 38 | 394 |
+| 10.6.21 | Supported | 0 | 0 | 52 | 388 |
+| 11.4.12 | Supported | 0 | 0 | 52 | 388 |
+| 12.0.0-alpha1 | Pre-release | 0 | 0 | 46 | 394 |
+| 12.0.0-beta2 | Pre-release | 0 | 0 | 48 | 392 |
+| `main` / 12.0.x-dev | Development | 0 | 0 | 67 | 373 |
 
 No active issue has a fix commit contained in a target. Closed-fixed issues are
 not used as evidence, so there is no `confirmed-fixed` count in this active-only
 pass. Most “not yet determined” results are metadata-only inventory records; the
-38 detailed issues carry commit/MR evidence. **This is not an accessibility
-score.** See the [matrix](reports/index.html) and the per-target reports for
-source links, reasons and next steps.
+67 detailed issues carry commit/MR evidence. Of 52 issues with merge requests,
+47 have verified-source-code changed-path associations and 5 have strong
+candidates. **This is not an accessibility score.** See the
+[matrix](reports/index.html) and the per-target reports for source links,
+reasons and next steps.
 
 ## Applicability states
 
@@ -447,6 +489,15 @@ yet recorded. See [`ACCESSIBILITY.md`](ACCESSIBILITY.md) and
 - [Cloudflare summary option](docs/CLOUDFLARE-SUMMARIES.md)
 - [Surface policy for Web vs Authoring Tool](docs/SURFACE-POLICY.md)
 - [Criterion evidence beyond the issue queue](docs/CRITERION-EVIDENCE.md)
+- [Claims, evidence stance and review](docs/CLAIMS-AND-REVIEW.md)
+- [Dependency-aware revalidation](docs/REVALIDATION.md)
+- [Publication readiness](docs/PUBLICATION-READINESS.md)
+- [First evidence pilot](docs/PILOT-3619127.md)
+- [Attribution and licensing](docs/ATTRIBUTION.md)
+- [Implementation report (2026-12-09)](docs/IMPLEMENTATION-REPORT-2026-12-09.md)
+- [Capability comparison](docs/CAPABILITY-COMPARISON.md)
+- [Downstream evidence reuse](docs/EVIDENCE-REUSE.md)
+- [DKAN as a future target](docs/DKAN-OPPORTUNITY.md)
 - [Reproduction evidence](docs/REPRODUCTION-EVIDENCE.md)
 - [Functional Performance Criteria mapping](docs/FPC-MAPPING.md)
 - [Beyond WCAG: non-WCAG considerations](docs/NON-WCAG-CONSIDERATIONS.md)

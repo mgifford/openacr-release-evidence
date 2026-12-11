@@ -1,15 +1,21 @@
 # Generated evidence reports
 
 Each target now has a split, static report set: `index.html` (overview),
-`issues.html` (reported issues), `criteria.html` (WCAG criteria),
-`sources.html` (inventory, scope, provenance) and `method.html` (method and
-limitations). The draft ACR remains `acr.html`/`acr.md`.
+`issues.html` (reported issues), `criteria.html` (WCAG criteria, narrow claims
+and review state), `sources.html` (inventory, scope, reproduction, provenance)
+and `method.html` (method and limitations). The draft ACR remains
+`acr.html`/`acr.md`.
 
 Each target also contains `openacr.yaml` and `openacr-validation.json`. The YAML
 is a schema- and catalog-validated OpenACR draft with no conformance values; it
 requires human completion and `openacr-validate --strict` before publication.
 The current drafts were also checked with the official `@civicactions/openacr`
 0.3.11 CLI (`Valid!`).
+
+Each target also contains `criterion-evidence.json` (reported barriers,
+candidate mappings, claims and the review register) and
+`reproduction-evidence.json` (imported and curated external evidence with its
+target compatibility). Neither assigns a conformance result.
 
 `drupal-core-atag/` is the separate ATAG 2.0 authoring evidence report. It
 contains `index.html`, `atag-report.json` (WAI ATAG Report Tool draft with every

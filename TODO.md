@@ -42,11 +42,26 @@ coverage. The generated ACR remains a draft.
 - [ ] Add target-specific reproduction records for a representative sample.
 - [ ] Record exact target commit, profile, modules, themes, browser, AT versions,
       task, observed behavior, artifacts and reviewer.
-- [ ] Distinguish external Drupal Core Lab evidence from target verification.
+- [x] Distinguish external Drupal Core Lab evidence from target verification.
+- [x] Import one validated Core Lab executed scenario with artifact digests and
+      resolved target compatibility.
 - [ ] Run and record axe-core results against the target; do not treat a clean
       scan as conformance.
 - [ ] Run and record Guidepup checks for keyboard/screen-reader tasks.
 - [ ] Add automated reproduction for at least one complete finding.
+
+## Reviewed claims and revalidation (2026-12-09)
+
+- [x] Add narrowly scoped criterion claims with typed evidence stances.
+- [x] Add review decisions bound to claim and material-evidence digests.
+- [x] Mark only dependent claims stale after material evidence changes.
+- [x] Add `evidence-check` and a separate `publication-check`.
+- [ ] Obtain a named human review for the two #3619127 claims.
+- [ ] Re-execute #3619127 on the exact 11.4.12 target and configuration.
+- [ ] Record a real reviewer decision and a bound approval in a non-synthetic case.
+- [ ] Add contradictory evidence from a second environment.
+- [ ] Add a target-specific claim for a positive observation without an issue report.
+- [ ] Reconcile the tested patch stack with the current merge-request heads.
 
 ## Report usability (2026-11-12 review)
 
@@ -57,7 +72,7 @@ coverage. The generated ACR remains a draft.
       problem, fix included and not yet determined.
 - [x] Remove automatic Supports/Partially Supports from the ACR narrative and
       OpenACR draft.
-- [ ] Split the report into overview, issues, sources, method and criteria pages
+- [x] Split the report into overview, issues, sources, method and criteria pages
       while preserving anchors.
 - [x] Add a CSS-only applicability filter for the issue list.
 - [x] Group the issue table by verified / probably affects / fix included /
@@ -67,9 +82,10 @@ coverage. The generated ACR remains a draft.
       emulation and axe-core validation.
 - [ ] Test the revised summary, grouped issue list and labels with representative
       readers.
+- [x] Record keyboard, 320 px, no-JavaScript, reduced-motion, axe and
+      forced-colors emulation checks for the revised layout.
 - [ ] Test forced-colors on Windows and record a real screen-reader session.
-- [ ] Record keyboard, screen-reader, 320 px, forced-colors and no-JavaScript
-      checks for the revised layout.
+- [ ] Run a physical 400% browser-zoom session.
 
 ## Component history
 
@@ -77,6 +93,8 @@ coverage. The generated ACR remains a draft.
       inventories.
 - [x] Collect public merge-request changed paths for detailed issues and derive
       `verified-source-code` component associations.
+- [x] Run provenance generation before target report generation in the weekly
+      workflow.
 - [x] Add curated Olivero/Claro/Gin/Default Admin lineage records.
 - [x] Add deterministic issue-to-component association helpers.
 - [ ] Collect contributed Olivero, Claro and Gin issue queues.
@@ -86,6 +104,8 @@ coverage. The generated ACR remains a draft.
 
 ## Developer experience
 
+- [ ] Replace the manually updated README snapshot table with generated data or
+      a clear link to the authoritative report.
 - [ ] Add verified source-file references only where evidence exists.
 - [ ] Connect fix commits and merge requests to release applicability.
 - [ ] Keep component navigation and restoration actions current.
@@ -125,3 +145,16 @@ coverage. The generated ACR remains a draft.
 - [ ] Document any publication-policy or JavaScript change before implementing it.
 - [ ] Keep the TODO list current; remove completed items rather than accumulating
       stale claims.
+
+## OpenACR interoperability (2026-12-10)
+
+- [x] Run the full suite with the `openacr` extra (273 tests, 0 skipped).
+- [x] Validate all five drafts with the pinned schema/catalog and the official
+      `@civicactions/openacr` 0.3.11 CLI.
+- [x] Record that the hosted ACR Editor v1.0 rejects valid WCAG 2.2 drafts
+      because it only offers VPAT 2.4 WCAG 2.0/2.1 catalogs.
+- [ ] Upstream: add OpenACR catalog 2.5 (WCAG 2.2 + Section 508) to the hosted
+      editor.
+- [ ] Re-run the 2.2 import/export round-trip after that support exists.
+- [ ] Complete an editor 2.1 round-trip only as a mechanics check, never as the
+      project's 2.2 assessment.

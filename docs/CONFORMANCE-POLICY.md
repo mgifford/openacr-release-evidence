@@ -34,6 +34,29 @@ reviewer identity or attributable review record. A new artifact must not
 silently overwrite a reviewed decision; it should mark it `stale` and request
 re-review.
 
+## Claims, review and publication
+
+A criterion claim records a narrow observation under a declared target,
+component and coverage. It is not a criterion decision. Every claim carries
+`conformance_result: null`, and evidence references declare whether they support,
+challenge, inform or fail to establish the claim.
+
+A review decision is separate. It names a human reviewer or attributable record,
+states the rationale and limitations, and is bound to the claim digest and the
+material digest of each cited evidence record. A material evidence change makes
+the dependent claim `stale`; it does not rewrite the historical decision or
+invalidate unrelated claims.
+
+`publication-check` is not a conformance certification. It verifies that the
+structural, evidence-integrity, assessment-review and authorization layers were
+satisfied for one exact report. A passing result means those governance steps
+were documented. It does not prove the accessibility judgment is correct, and it
+does not establish legal compliance.
+
+See [`CLAIMS-AND-REVIEW.md`](CLAIMS-AND-REVIEW.md),
+[`REVALIDATION.md`](REVALIDATION.md) and
+[`PUBLICATION-READINESS.md`](PUBLICATION-READINESS.md).
+
 ## OpenACR draft export
 
 `openacr.yaml` is a **validated draft**, not a final conformance decision. It

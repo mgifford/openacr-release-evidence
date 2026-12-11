@@ -23,6 +23,11 @@ BANNED = re.compile(
     re.IGNORECASE,
 )
 ISSUE_ID = re.compile(r"drupal:\d+")
+COUNT_STATEMENT = re.compile(
+    r"\b(\d+)\s+(?:(web|public|authoring(?:[-\s]tool)?)\s+)?issues?\b",
+    re.IGNORECASE,
+)
+STANDARD_VERSION = re.compile(r"\bWCAG\s+\d+(?:\.\d+)?", re.IGNORECASE)
 SYSTEM_PROMPT = """You write concise barrier summaries for a draft Accessibility Conformance Report.
 
 Use only the supplied Drupal issue evidence. Return JSON only, with this shape:
@@ -79,10 +84,27 @@ def _valid(text, evidence):
     for issue_id in ISSUE_ID.findall(text):
         if issue_id not in allowed_ids:
             return False
-    allowed_numbers = set(re.findall(r"\b\d+\b", json.dumps(evidence, ensure_ascii=False)))
-    for number in re.findall(r"\b\d+\b", text):
-        if number not in allowed_numbers:
+    # A number is a count only when it names the group it counts. Issue IDs and
+    # standard versions are structural, not evidence counts.
+    counts = {
+        "web": len(evidence.get("web") or []),
+        "authoring": len(evidence.get("authoring") or []),
+    }
+    counts["total"] = counts["web"] + counts["authoring"]
+    work = ISSUE_ID.sub(" ", text)
+    work = STANDARD_VERSION.sub(" ", work)
+    for match in COUNT_STATEMENT.finditer(work):
+        scope = (match.group(2) or "").lower()
+        expected = (
+            counts["authoring"] if "author" in scope
+            else counts["web"] if scope in {"web", "public"}
+            else counts["total"]
+        )
+        if int(match.group(1)) != expected:
             return False
+    remaining = COUNT_STATEMENT.sub(" ", work)
+    if re.search(r"\b\d+\b", remaining):
+        return False
     return True
 
 

@@ -121,6 +121,50 @@ class CriterionSummaryTests(unittest.TestCase):
             )
             self.assertEqual("accepted", result["criteria"]["1.1.1"]["status"])
 
+    def test_correct_surface_counts_are_accepted(self):
+        class CountClient:
+            def chat_completion(self, **kwargs):
+                class Message:
+                    content = json.dumps({
+                        "web": "There is 1 web issue in this snapshot.",
+                        "authoring": "There is 1 authoring issue in this snapshot.",
+                    })
+                class Choice:
+                    message = Message()
+                class Response:
+                    choices = [Choice()]
+                return Response()
+
+        with tempfile.TemporaryDirectory() as folder:
+            output = Path(folder) / "acr-summaries.json"
+            result = summarize_collection(
+                collection(), output, model="org/model", token="test",
+                client_factory=lambda **kwargs: CountClient(),
+            )
+            self.assertEqual("accepted", result["criteria"]["1.1.1"]["status"])
+
+    def test_wrong_surface_count_is_rejected(self):
+        class WrongCountClient:
+            def chat_completion(self, **kwargs):
+                class Message:
+                    content = json.dumps({
+                        "web": "There are 2 web issues in this snapshot.",
+                        "authoring": "There is 1 authoring issue in this snapshot.",
+                    })
+                class Choice:
+                    message = Message()
+                class Response:
+                    choices = [Choice()]
+                return Response()
+
+        with tempfile.TemporaryDirectory() as folder:
+            output = Path(folder) / "acr-summaries.json"
+            result = summarize_collection(
+                collection(), output, model="org/model", token="test",
+                client_factory=lambda **kwargs: WrongCountClient(),
+            )
+            self.assertEqual("rejected", result["criteria"]["1.1.1"]["status"])
+
     def test_invalid_response_is_rejected(self):
         class BadClient:
             def chat_completion(self, **kwargs):

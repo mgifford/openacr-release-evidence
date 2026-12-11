@@ -9,7 +9,8 @@ import shutil
 from html import escape, unescape
 from pathlib import Path
 
-from .criterion_evidence import build_criterion_evidence
+from .criterion_evidence import build_criterion_evidence, load_import_evidence
+from .criterion_claims import build_claims_report, load_claims_document
 from .reproduction_evidence import build_reproduction_evidence, load_sources
 from .model import digest_artifact
 from .inventory import compare_inventories
@@ -525,6 +526,10 @@ def _issue_article(finding, issue, provenance=None):
             ("Evidence detail", "Basic record only" if finding.get("evidence_status") == "inventory" else "Comments and merge requests"),
             ("Evidence basis", esc(finding.get("basis"))),
             ("Fix included in this release?", "Yes — inclusion still needs behavioural verification" if finding.get("fix_included_in_target", finding.get("fix_included_in_release")) else "No matching fix commit found"),
+            ("Code inclusion", esc((finding.get("verification") or {}).get("code_inclusion") or "not-identified")),
+            ("Behavioural verification", esc((finding.get("verification") or {}).get("behavioural") or "not-verified")),
+            ("Regression-test sensitivity", esc((finding.get("verification") or {}).get("regression_sensitivity") or "not-recorded")),
+            ("Installation configuration", esc((finding.get("verification") or {}).get("installation") or "not-assessed")),
             ("Version field at last fetch", esc(finding.get("tracker_version") or "Not recorded")),
             ("Component", esc(finding.get("component") or "Not recorded")),
             ("Changed-path association (evidence only)", (esc(_provenance_text(provenance)) + ' · <a href="./issue-provenance.json">provenance record</a>') if provenance else "Not collected for this snapshot."),
@@ -797,18 +802,69 @@ def render_report(analysis, output_dir, css_source=None, full_collection=None):
         html.append(f'<p>{reproduction["summary"]["records"]} external records; '
                     f'{reproduction["summary"]["in_active_collection"]} match active findings in this snapshot; '
                     f'{reproduction["summary"]["target_verified"]} verified on this target.</p>')
-        html.append('<div class="table-scroll" tabindex="0" role="region" aria-label="External reproduction evidence"><table><caption>External Drupal Core Lab reproduction records</caption><thead><tr><th scope="col">Issue</th><th scope="col">External result</th><th scope="col">Source</th><th scope="col">This target</th><th scope="col">Review</th></tr></thead><tbody>')
+        html.append('<div class="table-scroll" tabindex="0" role="region" aria-label="External reproduction evidence"><table><caption>External Drupal Core Lab reproduction records and target compatibility</caption><thead><tr><th scope="col">Issue</th><th scope="col">External result</th><th scope="col">Source</th><th scope="col">This target</th><th scope="col">Regression sensitivity</th><th scope="col">Review</th></tr></thead><tbody>')
         for item in reproduction["entries"]:
             issue = f'<a href="{esc(item.get("issue_url"))}">{esc(item.get("issue_id"))}</a>' if item.get("issue_url") else esc(item.get("issue_id"))
             source = f'<a href="{esc(item.get("source_url"))}">Core Lab</a>' if item.get("source_url") else "Not linked"
             html.append(f'<tr><td>{issue}</td><td>{esc(item.get("source_result"))}</td><td>{source}</td>'
-                        f'<td>{esc(item.get("target_applicability"))} · not verified</td>'
+                        f'<td>{esc(item.get("reuse_classification") or item.get("target_applicability"))}<br><span class="meta">not target-verified</span></td>'
+                        f'<td>{esc((item.get("regression_sensitivity") or {}).get("status") or "not-recorded")}</td>'
                         f'<td>{esc(item.get("review_status"))}</td></tr>')
         html.append("</tbody></table></div>")
-        html.append('<p class="meta">An external result remains external even when the issue appears in this target. '
-                    'A target verification requires the exact release, configuration and recorded result.</p>')
+        html.append('<p class="meta">Compatibility is resolved from the tested commit, release line and declared installation. '
+                    '"requires-revalidation" means the scenario is relevant but was not executed on this target; '
+                    '"inapplicable" means the tested theme or component is not enabled here. An external result remains '
+                    'external even when the issue appears in this target.</p>')
     else:
         html.append('<p>No external reproduction record is available for this snapshot.</p>')
+    html.append("</section>")
+    target_id = target.get("assessment_id") or assessment.get("id")
+    imported_evidence = load_import_evidence()
+    claims_report = build_claims_report(
+        load_claims_document(target_id),
+        evidence_by_id=imported_evidence,
+        candidates=list(imported_evidence.values()),
+    )
+    html.append('<section id="claims" aria-labelledby="claims-heading"><h2 id="claims-heading">Criterion claims and review state</h2>')
+    html.append('<p><strong>A claim is a narrow observation, not a criterion result.</strong> '
+                'Each claim names the exact target, configuration and evidence. Supporting and challenging '
+                'observations are kept separately. A reviewer decision is bound to the evidence revision; '
+                'a material change marks only the dependent claim as stale.</p>')
+    if claims_report["claims"]:
+        html.append(
+            f'<p>{claims_report["summary"]["claims"]} claims · '
+            f'{claims_report["summary"]["reviewed"]} reviewed · '
+            f'{claims_report["summary"]["stale"]} stale · '
+            f'{claims_report["summary"]["revalidation_required"]} require revalidation. '
+            'No claim carries a conformance result.</p>'
+        )
+        html.append('<div class="table-scroll" tabindex="0" role="region" aria-label="Criterion claims"><table><caption>Narrow behavioural claims, evidence relationships and review state</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Claim</th><th scope="col">Evidence relationships</th><th scope="col">Review</th><th scope="col">Revalidation</th></tr></thead><tbody>')
+        for claim in claims_report["claims"]:
+            criterion_id = claim.get("criterion") or ""
+            criterion_link = f'<a href="#sc-{esc(criterion_id.replace(".", "-"))}">{esc(criterion_id)}</a>'
+            stances = ", ".join(
+                f'{esc(ref.get("stance"))} ({esc(ref.get("id"))})'
+                for ref in claim.get("evidence") or []
+            ) or "No resolved evidence reference"
+            revalidation = claim.get("revalidation") or {}
+            revalidation_text = "Not required"
+            if revalidation.get("required"):
+                revalidation_text = "Required: " + ", ".join(revalidation.get("reasons") or [])
+            html.append(
+                f'<tr><th scope="row">{criterion_link}</th>'
+                f'<td>{esc(claim.get("claim"))}</td>'
+                f'<td>{stances}</td>'
+                f'<td>{esc(claim.get("review_status"))}</td>'
+                f'<td>{esc(revalidation_text)}</td></tr>'
+            )
+        html.append("</tbody></table></div>")
+    else:
+        html.append('<p>No narrowly scoped behavioural claim is recorded for this target. '
+                    'That is not evidence of support or of a barrier.</p>')
+    html.append('<p class="meta">A reviewed decision may still conclude that the evidence is insufficient. '
+                'A model or assistant cannot act as the independent reviewer. See '
+                '<a href="./criterion-evidence.json">criterion-evidence.json</a> for the claim register and '
+                'evidence digests.</p>')
     html.append("</section>")
     html.append('<section id="position" aria-labelledby="position-heading"><h2 id="position-heading">Why this is different</h2>')
     html.append('<p>A VPAT is a template; a completed report is an ACR. Most vendor ACRs are periodic, sample-based snapshots reviewed by legal or product management, with the vendor issue queue kept separate. This report is an issue-queue attestation: it is generated from the full active Drupal Core Accessibility queue and keeps every cited issue linked. It is stronger on known-report completeness, traceability and recency; it is weaker on independent page sampling and manual assistive-technology coverage.</p>')
@@ -1284,7 +1340,7 @@ def _component_lineage_section(target):
 PAGE_SPECS = (
     ("index.html", "Overview", ("summary", "how-to-read", "summary-details")),
     ("issues.html", "Reported issues", ("components", "issues", "gaps")),
-    ("criteria.html", "WCAG criteria", ("criteria",)),
+    ("criteria.html", "WCAG criteria", ("criteria", "claims")),
     ("sources.html", "Sources and data", ("inventory", "component-changes", "component-lineage", "scope", "reproduction", "provenance")),
     ("method.html", "How this report works", ("position", "method")),
 )

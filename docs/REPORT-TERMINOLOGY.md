@@ -36,7 +36,7 @@ report shows these plain-language labels.
 | --- | --- | --- |
 | Verified problem (reproduced in this release) | `confirmed-affected` | The problem was reproduced in this exact release. The automated pipeline does not emit this value. |
 | Probably affects this release (not reproduced) | `likely-affected` | Reports or code evidence suggest the problem exists here, but nobody reproduced it. |
-| Fix included in this release (not behaviourally verified) | `confirmed-fixed` | A matching fix commit is contained in the release tag **and** the issue is closed fixed. This proves code inclusion, not that the barrier is gone. |
+| Fix code included — behavioural correction not verified | `confirmed-fixed` | A matching fix commit is contained in the release tag **and** the issue is closed fixed. This proves code inclusion, not that the barrier is gone on an installed site. |
 | Not present in this release | `not-introduced` | The affected component or feature is absent from this release. This is a scope fact, not a fix. |
 | Outside this report's scope | `not-in-scope` | The component is outside the components declared for this report. |
 | Not yet determined | `unknown` | There is not enough information to decide whether the problem affects this release. |
@@ -54,7 +54,12 @@ question has not been answered for this release.
 | Release applicability | Whether the reported problem affects a particular software version. |
 | Likely affected / probably affects this release | Available information suggests the problem exists in this version, but it was not reproduced. |
 | Verified problem | The problem was reproduced in the specified version. |
-| Fix included | A relevant code change is present in the specified release. |
+| Fix code included | A relevant code change is present in the specified release. |
+| Behavioural verification | A test observed whether the reported barrier still occurs on a declared installation. Code inclusion alone is `not-verified`. |
+| Regression-test sensitivity | A controlled experiment showed that the test fails without the correction and passes with it. Reported by the executing project; not run here. |
+| Installation applicability | Whether the module or theme needed for the fix is enabled in the declared installation. Code can be present while the feature is disabled. |
+| Criterion claim | A narrow observation tied to a criterion candidate. It is not a criterion result. |
+| Review decision | A named human decision bound to a claim and evidence revision. It is separate from publication approval. |
 | Verified fix | Testing confirms that the reported barrier is resolved in the specified version. The current pipeline never emits this. |
 | Unknown / not yet determined | There is not enough information to decide whether the problem affects this version. |
 | Conformance determination | A reviewed conclusion about whether a specific accessibility requirement is satisfied. The current pipeline never emits one. |

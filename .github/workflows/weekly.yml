@@ -68,6 +68,13 @@ jobs:
           acr-evidence atag-report \
             --collection reports/drupal-core-atag/collection.json \
             --output reports/drupal-core-atag
+      - name: Derive issue component provenance
+        run: |
+          acr-evidence issue-provenance \
+            --collection reports/collection.json \
+            --targets config/drupal-core-targets.json \
+            --output reports \
+            --cache-dir .cache/acr-evidence
       - name: Summarize criterion barriers (optional AI)
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}

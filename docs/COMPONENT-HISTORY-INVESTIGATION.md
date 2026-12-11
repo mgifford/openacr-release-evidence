@@ -128,7 +128,7 @@ On 2026-11-12, the Drupal.org issue queues for the theme components showed:
 The Claro and Olivero theme queues are effectively closed, but closure is not
 the same as a fix. The active accessibility-tagged issue collection uses the
 generic `Admin theme` component, not the theme-specific components: 25 of the
-432 collected issues are `Admin theme`, while none are `Claro theme` or
+432 collected issues at the time of that snapshot are `Admin theme`, while none are `Claro theme` or
 `Olivero theme`. The report therefore cannot infer a theme from the component
 field alone.
 

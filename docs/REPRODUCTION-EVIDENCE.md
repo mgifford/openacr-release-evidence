@@ -3,25 +3,54 @@
 This layer keeps documented reproductions separate from active issue reports and
 from conformance results.
 
-## External Core Lab evidence
+## Imported Core Lab evidence
 
-`config/reproduction-sources.json` imports a small set of records from
-[Drupal Core Lab](https://github.com/mgifford/drupal-core-lab). Each target
-report writes `reproduction-evidence.json` and displays a **Reproduction
-evidence** section.
+Drupal Core Lab already publishes a machine-readable result beside each issue
+report: `reports/issues/<nid>/playwright/<run>/results.json`, schema 2. The
+adapter reads that file plus the issue `status.json`; it does not define a
+competing test format and does not copy screenshots, traces or raw issue text.
 
-A record is external unless all of these are true:
+The curated import manifest is
+`data/evidence-imports/core-lab/<nid>.json`. It records:
 
-- it was run against the exact OpenACR target commit;
-- the release, profile, modules, themes and configuration are recorded;
-- the task, expected behavior, observed behavior and result are recorded;
-- the artifacts are available;
-- a reviewer has checked the record.
+- source repository, immutable revision and retrieval date;
+- artifact paths and SHA-256 digests;
+- the reviewed documents that describe scope and limitations;
+- expected behaviour, criterion candidates and regression-sensitivity results;
+- the import review state.
 
-External evidence remains `target_applicability: not-established` and
-`target_verified: false`. It never becomes a target conformance result.
+`acr-evidence evidence-import` validates the manifest and result, verifies the
+declared digests when a source checkout is supplied, and writes a deterministic
+import artifact. The artifact preserves the source identity, tested commit,
+patch stack, profile, theme, enabled modules, browser, viewport, colour scheme,
+scenario, observed before/after state, axe totals, limitations and review state.
 
-## Current example
+### Target compatibility
+
+A result is resolved against every declared target:
+
+| Classification | Meaning |
+| --- | --- |
+| `directly-applicable` | Exact commit and compatible configuration, still pending review |
+| `applicable-with-limitations` | Exact commit, declared limits remain |
+| `requires-revalidation` | Relevant scenario, different commit, release line or configuration |
+| `contextual-only` | Related evidence that cannot be applied to this target |
+| `inapplicable` | Tested theme or component is not enabled in the target |
+| `insufficiently-documented` | Target has no resolved commit or usable configuration |
+
+Even `directly-applicable` keeps `target_verified: false` and
+`target_applicability: not-established`. Only an explicit, bound reviewer
+decision may promote a record to target verification, and that decision is
+separate from conformance.
+
+The older `config/reproduction-sources.json` curated list is retained for
+compatibility. Its records remain `not-established` and
+`insufficiently-documented`.
+
+`reproduction-evidence.json` and the report show the classification for the
+selected target. See [`PILOT-3619127.md`](PILOT-3619127.md) for the first case.
+
+## Example record
 
 Drupal Core Lab issue **#3619127** has a documented end-to-end reproduction:
 
@@ -34,16 +63,15 @@ Drupal Core Lab issue **#3619127** has a documented end-to-end reproduction:
 - explicit limitations: no real VoiceOver/NVDA pass, one theme, Firefox
   unavailable, draft pending human review.
 
-That evidence is linked in the report as external. It does **not** prove that the
-same behavior occurs on `11.4.12` or `12.0.0-alpha1`.
-
-Other imported records are marked `lab-evidence-present-not-reviewed` when the
-Core Lab index records a tested commit but no end-to-end result has been reviewed
-for this project.
+The imported result is classified as `requires-revalidation` for 11.4.12 because
+it was executed on a different release line and commit. It is `inapplicable` for
+10.6.21, where Default Admin is not enabled in the declared configuration. It
+does **not** prove that the same behavior occurs on `11.4.12` or `12.0.0-alpha1`.
 
 ## Target reproduction record
 
-A future target-specific record should add:
+A target-specific record must establish the following, and is still not a
+conformance result:
 
 - exact release and target commit;
 - Drupal installation profile;

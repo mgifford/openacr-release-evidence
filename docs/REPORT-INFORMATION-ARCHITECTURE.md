@@ -14,7 +14,7 @@ Each target directory now writes six pages:
 | --- | --- | --- |
 | `index.html` | Overview | Header, plain-language summary, "How to read this report", summary metrics, "Explore the report", compatibility links |
 | `issues.html` | Reported issues | Component index, issue index, canonical issue records, verification gaps |
-| `criteria.html` | WCAG criteria | Criterion index and per-criterion issue lists |
+| `criteria.html` | WCAG criteria | Criterion index, per-criterion issue lists, narrow claims and review state |
 | `sources.html` | Sources and data | Exact-release component inventory, changes since the previous target, lineage records, assessment scope, external reproduction evidence, provenance and downloads |
 | `method.html` | How this report works | Why this report is different, method, limitations |
 | `acr.html` | Draft ACR | Standards-shaped ACR narrative for human review (already separate) |
