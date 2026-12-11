@@ -9,9 +9,18 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .criterion_claims import (
+    ClaimError,
+    SCHEMA_VERSION as CLAIMS_SCHEMA_VERSION,
+    build_claims_report,
+    load_claims_document,
+    validate_claims_document,
+)
+from .evidence import load_evidence_records
 from .openacr_export import load_catalog
 
 AUTOMATION_PATH = Path(__file__).resolve().parents[2] / "config" / "wcag-automation-coverage.json"
+IMPORT_ROOT = Path(__file__).resolve().parents[2] / "data" / "evidence-imports"
 _AUTOMATION = None
 
 
@@ -59,33 +68,68 @@ def _issue_record(finding):
         "tracker_status": finding.get("tracker_status_label"),
         "evidence_status": finding.get("evidence_status"),
         "release_applicability": finding.get("applicability"),
+        "public_label": finding.get("public_label"),
+        "verification": finding.get("verification"),
         "surface": (finding.get("surface") or {}).get("surface", "web"),
         "fix_included_in_target": bool(finding.get("fix_included_in_target")),
     }
 
 
-def build_criterion_evidence(analysis):
+def load_import_evidence(paths=None):
+    if paths is None:
+        paths = sorted(IMPORT_ROOT.glob("**/*.json")) if IMPORT_ROOT.exists() else []
+    return load_evidence_records(paths, artifact_type="external-behavioural-evidence-import")
+
+
+def build_criterion_evidence(analysis, claims_path=None, evidence_paths=None):
     """Build a deterministic, version-specific evidence ledger.
 
     No formal adherence result is emitted. A criterion relationship is a
     candidate until reviewed; an empty queue is insufficient evidence, not a
-    pass or a scope exclusion.
+    pass or a scope exclusion. Narrowly scoped behavioural claims are attached
+    with their evidence stances and review state, never as a criterion result.
     """
     assessment = analysis.get("assessment") or {}
     target = analysis.get("target") or {}
     product = assessment.get("product") or target.get("product") or "Unknown product"
     release = target.get("release") or assessment.get("release") or "unknown"
+    target_id = target.get("assessment_id") or assessment.get("id")
     findings = analysis.get("findings") or []
     by_criterion = {}
     for finding in findings:
         for criterion in finding.get("wcag_candidates") or []:
             by_criterion.setdefault(str(criterion), []).append(finding)
     catalog = load_catalog()
+    evidence = load_import_evidence(evidence_paths)
+    claims_document = load_claims_document(target_id, claims_path)
+    validate_claims_document(
+        claims_document,
+        evidence_by_id=evidence,
+        target={**target, "assessment_id": target_id, "synthetic": assessment.get("synthetic", False)},
+    )
+    claims_report = build_claims_report(
+        claims_document,
+        evidence_by_id=evidence,
+        candidates=list(evidence.values()),
+        target=target,
+    )
+    claims_by_criterion = {}
+    for claim in claims_report["claims"]:
+        claims_by_criterion.setdefault(str(claim.get("criterion")), []).append(claim)
+    known_criteria = {
+        str(item.get("id"))
+        for chapter in catalog.get("chapters") or []
+        for item in chapter.get("criteria") or []
+    }
+    unknown_claims = sorted(set(claims_by_criterion) - known_criteria)
+    if unknown_claims:
+        raise ClaimError(f"Claims reference criteria outside the pinned catalog: {', '.join(unknown_claims)}")
     criteria = []
     for chapter in catalog.get("chapters") or []:
         for criterion in chapter.get("criteria") or []:
             criterion_id = str(criterion.get("id"))
             items = by_criterion.get(criterion_id, [])
+            criterion_claims = claims_by_criterion.get(criterion_id, [])
             components = []
             for name in COMPONENT_IDS:
                 surface = "authoring" if name == "authoring-tool" else "web"
@@ -108,15 +152,23 @@ def build_criterion_evidence(analysis):
                     else:
                         state = "insufficient-evidence"
                         basis = "No active tagged issue; absence is not evidence of support or inapplicability."
+                component_claims = [
+                    claim for claim in criterion_claims
+                    if claim.get("component_scope") == name
+                ]
                 components.append({
                     "component": name,
                     "evidence_state": state,
                     "scope_basis": basis,
+                    "scope_review_status": (
+                        "project-asserted" if state == "outside-documented-scope" else None
+                    ),
                     "candidate_relationship": "issue-tag" if component_issues else "none",
                     "relationship_review_status": "unreviewed" if component_issues else "not-reviewed",
                     "verification_status": "not-reproduced" if component_issues else "not-tested",
                     "conformance_result": None,
                     "issues": [_issue_record(item) for item in component_issues],
+                    "claims": component_claims,
                     "gaps": (
                         ["Reproduction on the exact target", "Review of the criterion mapping"]
                         if component_issues else
@@ -129,6 +181,7 @@ def build_criterion_evidence(analysis):
                 "level": chapter.get("id"),
                 "automation": automation_for_criterion(criterion_id),
                 "components": components,
+                "claims": criterion_claims,
                 "review_status": "unreviewed",
                 "reviewer": None,
                 "reviewed_at": None,
@@ -154,19 +207,25 @@ def build_criterion_evidence(analysis):
             1 for item in criteria
             if item["automation"]["coverage"] == "partial"
         ),
+        "claims": claims_report["summary"]["claims"],
+        "claims_reviewed": claims_report["summary"]["reviewed"],
+        "claims_stale": claims_report["summary"]["stale"],
+        "claims_revalidation_required": claims_report["summary"]["revalidation_required"],
         "formal_conformance_results": 0,
         "reviewed_criteria": 0,
     }
     return {
         "schema_version": SCHEMA_VERSION,
+        "claims_schema_version": CLAIMS_SCHEMA_VERSION,
         "artifact_type": "criterion-evidence-ledger",
         "standard": "WCAG 2.2 / Section 508",
         "product": product,
         "release": release,
-        "target_id": target.get("assessment_id") or assessment.get("id"),
+        "target_id": target_id,
         "target_ref": target.get("ref"),
         "generated_at": analysis.get("generated_at") or datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
-        "disclaimer": "Reported issue evidence only. No conformance result is assigned. Supports and Not Applicable require human-reviewed evidence.",
+        "disclaimer": "Reported issue evidence and narrow behavioural claims only. No conformance result is assigned. Supports and Not Applicable require human-reviewed evidence.",
         "summary": summary,
+        "claim_register": claims_report,
         "criteria": criteria,
     }

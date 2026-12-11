@@ -15,8 +15,9 @@ Each target directory now writes six pages:
 | `index.html` | Overview | Header, plain-language summary, "How to read this report", summary metrics, "Explore the report", compatibility links |
 | `issues.html` | Reported issues | Component index, issue index, canonical issue records, verification gaps |
 | `criteria.html` | WCAG criteria | Criterion index and per-criterion issue lists |
-| `sources.html` | Sources and data | Exact-release component inventory, changes since the previous target, lineage records, assessment scope, external reproduction evidence, provenance and downloads |
+| `sources.html` | Sources and data | Exact-release component inventory, changes since the previous target, lineage records, assessment scope, provenance and downloads |
 | `method.html` | How this report works | Why this report is different, method, limitations |
+| `claims.html` | Review appendix | External reproduction evidence, narrow behavioural claims, evidence relationships and review state; separate from the issue snapshot and never a conformance result |
 | `acr.html` | Draft ACR | Standards-shaped ACR narrative for human review (already separate) |
 
 A consistent page navigation appears on every page. The current page is marked
@@ -32,10 +33,11 @@ shared. The breadcrumb on subpages links back to the report overview.
 | Component index | One long `index.html` | `issues.html` |
 | Verification gaps | One long `index.html` | `issues.html` |
 | WCAG criterion sections | One long `index.html` | `criteria.html` |
+| Claims and review state | `criteria.html` | `claims.html` (companion appendix) |
 | Assessment scope and complete metadata | One long `index.html` | `sources.html` |
 | Component inventory | Not present on report page | `sources.html` |
 | Component changes and lineage | Not present on report page | `sources.html` |
-| Reproduction evidence | One long `index.html` | `sources.html` |
+| Reproduction evidence | One long `index.html` | `claims.html` (review appendix) |
 | Provenance and downloads | One long `index.html` | `sources.html` |
 | Why this is different, method, limitations | One long `index.html` | `method.html` |
 

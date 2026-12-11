@@ -102,12 +102,66 @@ adherence value.
   components/adherence for every non-disabled criterion.
 
 A valid draft result means **the document structure is valid**, not that any
-accessibility claim is true.
+accessibility claim is true. `--strict` is a structural and completeness check;
+it is not independent accessibility approval. Reviewed publication readiness is
+a separate check (`acr-evidence publication-check`) with evidence-integrity,
+assessment-review and authorization layers. See
+[`PUBLICATION-READINESS.md`](PUBLICATION-READINESS.md).
 
 On 2026-11-07 all five target drafts were checked with the official
 `@civicactions/openacr` 0.3.11 CLI using the vendored catalog; each returned
 `Valid!`. After the 2026-11-12 regeneration they were rechecked with the
 repository's vendored schema/catalog validator; all five returned valid. That is a structural/schema/catalog check, not an accessibility review.
+
+## Editor compatibility (verified 2026-12-10)
+
+The hosted [GSA ACR Editor](https://acreditor.section508.gov/) is version 1.0
+(published April 2024). Its catalog selector offers:
+
+- VPAT 2.4 508: Revised Section 508 Edition (WCAG 2.0);
+- VPAT 2.4 508 + WCAG: Revised Section 508 Edition (WCAG 2.1);
+- VPAT 2.4 WCAG: WCAG 2.1.
+
+It has no WCAG 2.2 / catalog 2.5 option. Importing
+`reports/drupal-core-11.4.12/openacr.yaml` (catalog
+`2.5-edition-wcag-2.2-508-en`) produced:
+
+> Import OpenACR is invalid. ... criteria '2.4.11' is not included in 'Table 2:
+> Success Criteria, Level AA' ... criteria '3.3.8' is not included ...
+
+The rejection is the expected consequence of a catalog mismatch, not a defect in
+this draft. The same file is valid against the pinned catalog and the official
+`@civicactions/openacr` 0.3.11 CLI:
+
+```text
+reports/drupal-core-10.6.21: Valid!
+reports/drupal-core-11.4.12: Valid!
+reports/drupal-core-12.0.0-alpha1: Valid!
+reports/drupal-core-12.0.0-beta2: Valid!
+reports/drupal-core-main: Valid!
+```
+
+### What not to do
+
+Do not downgrade the report to the 2.1 catalog, remove 2.2 criteria, or claim a
+2.1 export as the 2.2 assessment. That would change the declared standard.
+
+### Smallest useful upstream improvement
+
+Add the catalog 2.5 edition (WCAG 2.2, with Section 508) to the hosted editor's
+catalog selector, including the new 2.2 criteria and the changed 4.1.1 removal.
+Until then, editor round-trip remains a documented blocker and the CLI plus the
+pinned schema/catalog are the compatibility path.
+
+### Reproducing the check
+
+1. Open <https://acreditor.section508.gov/>.
+2. Choose **Open report** and select a draft `openacr.yaml`.
+3. Read the catalog list under **Select report type and catalog**.
+4. For a supported catalog, an import reports `OpenACR "<name>" loaded`.
+
+No report content was uploaded to a server by this check; the editor stores
+report data in the browser. Do not enter private evidence into the hosted editor.
 
 ## Human review workflow
 
@@ -124,23 +178,25 @@ repository's vendored schema/catalog validator; all five returned valid. That is
 7. Set `draft: false` only after review.
 8. Run `acr-evidence openacr-validate --file openacr.yaml`, then `--strict`.
 9. Submit the reviewed YAML and report for independent approval. The
-   [OpenACR editor](https://gsa.github.io/openacr-editor/) can be used for
-   authoring; round-trip import/export compatibility is still to be verified.
+   [OpenACR editor](https://acreditor.section508.gov/) can be used for authoring
+   its supported VPAT 2.4 / WCAG 2.1 catalogs, but it cannot import this WCAG 2.2
+   draft (see "Editor compatibility" above).
 
 A reviewer must not treat a populated file as approved merely because it
 validates. Validation checks structure, not truthfulness or test coverage.
 
 ## Deliberately not done
 
-- Round-trip import/edit/export in the Civicactions/GSA ACR editor has not been
-  tested. The YAML is schema/catalog-valid, but editor compatibility is a
-  separate verification step.
+- Round-trip import/edit/export of a **WCAG 2.2** draft in the hosted ACR
+  Editor is blocked upstream: the editor's newest catalog is VPAT 2.4 / WCAG 2.1.
+  The 2.2 drafts validate with the official CLI but are rejected on editor import.
 - No WCAG conformance values are generated automatically.
 - No hardware/software/FPC scope decisions are made automatically.
 - The EU catalog is not included; the pinned catalog is WCAG 2.2 + Section 508.
-- The GSA ACR Editor currently accepts the 2.1 catalog surface; this 2.2-catalog
-  draft may not import there. The Civicactions/GSA CLI validates it, but editor
-  round-trip remains a separate verification step.
+- The hosted GSA ACR Editor (v1.0, published April 2024) supports only VPAT 2.4
+  WCAG 2.0 and 2.1 catalogs. This was verified on 2026-12-10; see below.
+  The Civicactions/GSA CLI validates all five drafts, but that is a different
+  compatibility surface.
 - ATAG 2.0 is not serialized into OpenACR WCAG chapters. See
   [`docs/ATAG-EVIDENCE.md`](ATAG-EVIDENCE.md); the OpenACR notes link to the ATAG
   report and the `authoring-tool` component is left for human review.

@@ -4,15 +4,21 @@
   "target_id": "drupal-core-12.0.0-alpha1",
   "release": "12.0.0-alpha1",
   "source_repository": "https://github.com/mgifford/drupal-core-lab",
-  "disclaimer": "External reproduction evidence only. It does not verify the selected target and does not establish conformance.",
+  "disclaimer": "External reproduction and executed-scenario evidence only. It does not verify the selected target and does not establish conformance.",
   "summary": {
-    "records": 11,
-    "in_active_collection": 10,
+    "records": 12,
+    "executed_scenarios": 1,
+    "curated_source_records": 11,
+    "in_active_collection": 11,
     "target_verified": 0,
-    "external_only": 10
+    "external_only": 11,
+    "by_reuse_classification": {
+      "inapplicable": 1
+    }
   },
   "entries": [
     {
+      "record_type": "curated-source-record",
       "issue_id": "drupal:3426468",
       "in_active_collection": true,
       "issue_url": "https://www.drupal.org/project/drupal/issues/3426468",
@@ -28,10 +34,12 @@
       "target_applicability": "not-established",
       "target_verified": false,
       "target_scope_note": "External Core Lab evidence; not reproduced on the selected OpenACR target.",
+      "reuse_classification": "insufficiently-documented",
       "review_status": "unreviewed",
       "conformance_result": null
     },
     {
+      "record_type": "curated-source-record",
       "issue_id": "drupal:3593502",
       "in_active_collection": true,
       "issue_url": "https://www.drupal.org/project/drupal/issues/3593502",
@@ -47,10 +55,12 @@
       "target_applicability": "not-established",
       "target_verified": false,
       "target_scope_note": "External Core Lab evidence; not reproduced on the selected OpenACR target.",
+      "reuse_classification": "insufficiently-documented",
       "review_status": "unreviewed",
       "conformance_result": null
     },
     {
+      "record_type": "curated-source-record",
       "issue_id": "drupal:3604037",
       "in_active_collection": true,
       "issue_url": "https://www.drupal.org/project/drupal/issues/3604037",
@@ -66,10 +76,12 @@
       "target_applicability": "not-established",
       "target_verified": false,
       "target_scope_note": "External Core Lab evidence; not reproduced on the selected OpenACR target.",
+      "reuse_classification": "insufficiently-documented",
       "review_status": "unreviewed",
       "conformance_result": null
     },
     {
+      "record_type": "curated-source-record",
       "issue_id": "drupal:3615469",
       "in_active_collection": false,
       "issue_url": null,
@@ -85,10 +97,12 @@
       "target_applicability": "not-established",
       "target_verified": false,
       "target_scope_note": "External Core Lab evidence; not reproduced on the selected OpenACR target.",
+      "reuse_classification": "insufficiently-documented",
       "review_status": "unreviewed",
       "conformance_result": null
     },
     {
+      "record_type": "curated-source-record",
       "issue_id": "drupal:3618230",
       "in_active_collection": true,
       "issue_url": "https://www.drupal.org/project/drupal/issues/3618230",
@@ -104,10 +118,12 @@
       "target_applicability": "not-established",
       "target_verified": false,
       "target_scope_note": "External Core Lab evidence; not reproduced on the selected OpenACR target.",
+      "reuse_classification": "insufficiently-documented",
       "review_status": "unreviewed",
       "conformance_result": null
     },
     {
+      "record_type": "curated-source-record",
       "issue_id": "drupal:3618405",
       "in_active_collection": true,
       "issue_url": "https://www.drupal.org/project/drupal/issues/3618405",
@@ -123,10 +139,12 @@
       "target_applicability": "not-established",
       "target_verified": false,
       "target_scope_note": "External Core Lab evidence; not reproduced on the selected OpenACR target.",
+      "reuse_classification": "insufficiently-documented",
       "review_status": "unreviewed",
       "conformance_result": null
     },
     {
+      "record_type": "curated-source-record",
       "issue_id": "drupal:3619127",
       "in_active_collection": true,
       "issue_url": "https://www.drupal.org/project/drupal/issues/3619127",
@@ -148,10 +166,140 @@
       "target_applicability": "not-established",
       "target_verified": false,
       "target_scope_note": "External Core Lab evidence; not reproduced on the selected OpenACR target.",
+      "reuse_classification": "insufficiently-documented",
       "review_status": "unreviewed",
       "conformance_result": null
     },
     {
+      "record_type": "executed-scenario",
+      "issue_id": "drupal:3619127",
+      "in_active_collection": true,
+      "issue_url": "https://www.drupal.org/project/drupal/issues/3619127",
+      "issue_title": "Forms sidebar doesn't open with error links from Inline Form Errors module",
+      "source": "Drupal Core Lab",
+      "source_repository": "https://github.com/mgifford/drupal-core-lab",
+      "source_revision": "528734178bdd528f4ea6acb40e3f46918219872d",
+      "source_url": "https://github.com/mgifford/drupal-core-lab/blob/528734178bdd528f4ea6acb40e3f46918219872d/reports/issues/3619127/playwright/2026-11-25T18-24-01-577Z-chromium-light-480x900/results.json",
+      "source_core_commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+      "source_verified_at": "2026-11-25T18:24:06.165Z",
+      "source_result": "reproduced-and-fixed",
+      "source_scope": "Executed by Drupal Core Lab against its own pinned environment; not executed by OpenACR Release Evidence.",
+      "methods": [
+        "browser-automation",
+        "keyboard-input",
+        "axe-core",
+        "virtual-screen-reader"
+      ],
+      "limitations": "The result was executed by Drupal Core Lab, not by OpenACR Release Evidence.; The tested stack is the MR plus patch-0 and patch-1, not the merge-request head alone.; Only Chromium-class automation and one narrow viewport are recorded in this machine-readable result; no real VoiceOver or NVDA pass was done.; Only the Default Admin theme and the Article URL alias field scenario were exercised.; The source report is a DRAFT until a person reviews it; the issue remains Needs review and the MR has changes requested.; The tested commit d29add7e is a 12.0-dev commit, not the exact commit of any declared 11.4.x or 12.0.x release target.; No real screen-reader pass is recorded in the machine-readable result.",
+      "environment": {
+        "browser": "chromium",
+        "browser_version": "159.0.8154.6",
+        "os": "darwin arm64",
+        "viewport": {
+          "width": 480,
+          "height": 900
+        },
+        "color_scheme": "light",
+        "forced_colors": false,
+        "assistive_technology": []
+      },
+      "installation": {
+        "drupal_version": "12.0-dev",
+        "php_version": "8.5.7",
+        "profile": "standard",
+        "themes": [
+          "default_admin"
+        ],
+        "theme": {
+          "default": "default_admin",
+          "admin": "default_admin"
+        },
+        "enabled_modules": [
+          "announcements_feed",
+          "automated_cron",
+          "big_pipe",
+          "block",
+          "block_content",
+          "breakpoint",
+          "ckeditor5",
+          "config",
+          "contextual",
+          "core_lab_observability",
+          "datetime",
+          "dblog",
+          "dynamic_page_cache",
+          "editor",
+          "field",
+          "field_ui",
+          "file",
+          "filter",
+          "help",
+          "image",
+          "inline_form_errors",
+          "layout_builder",
+          "layout_discovery",
+          "link",
+          "menu_link_content",
+          "menu_ui",
+          "navigation",
+          "node",
+          "options",
+          "page_cache",
+          "path",
+          "path_alias",
+          "sqlite",
+          "standard",
+          "system",
+          "taxonomy",
+          "text",
+          "update",
+          "user",
+          "views",
+          "views_ui"
+        ],
+        "language": "en",
+        "user_role": "not-recorded"
+      },
+      "scenario": {
+        "id": "3619127-pinned",
+        "version": 2,
+        "executed_at": "2026-11-25T18:24:06.165Z",
+        "input_methods": [
+          "keyboard",
+          "mouse"
+        ]
+      },
+      "regression_sensitivity": {
+        "status": "reported-by-source",
+        "source": "reports/issues/3619127/EVIDENCE.md",
+        "phpunit": {
+          "test": "AdminInlineFormErrorsTest",
+          "before": "Failed at the field-visibility assertion after 10 assertions.",
+          "after": "Passed with 13 assertions."
+        },
+        "reverse_mutation": {
+          "mutation": "Restore the persisting showSidebar() call in the fragment handler (omit the non-persisting argument).",
+          "expected_failure": "The localStorage assertion fails.",
+          "observed": "The test fails at the localStorage assertion, so that assertion detects the preference regression.",
+          "status": "reported-by-source"
+        },
+        "note": "The source reports these results as actual runs. OpenACR Release Evidence did not execute them and does not derive criterion conformance from them."
+      },
+      "evidence_digest": "22a7a5a5960a640db6de1842e2eec29f3a0c81b4dbf562500ad7f8757572a305",
+      "target_applicability": "not-established",
+      "target_verified": false,
+      "target_scope_note": "The tested administration theme 'default_admin' is not enabled in drupal-core-12.0.0-alpha1.",
+      "reuse_classification": "inapplicable",
+      "target_verification": {
+        "status": "not-established",
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "review_status": "unreviewed",
+      "conformance_result": null
+    },
+    {
+      "record_type": "curated-source-record",
       "issue_id": "drupal:3619154",
       "in_active_collection": true,
       "issue_url": "https://www.drupal.org/project/drupal/issues/3619154",
@@ -167,10 +315,12 @@
       "target_applicability": "not-established",
       "target_verified": false,
       "target_scope_note": "External Core Lab evidence; not reproduced on the selected OpenACR target.",
+      "reuse_classification": "insufficiently-documented",
       "review_status": "unreviewed",
       "conformance_result": null
     },
     {
+      "record_type": "curated-source-record",
       "issue_id": "drupal:3619387",
       "in_active_collection": true,
       "issue_url": "https://www.drupal.org/project/drupal/issues/3619387",
@@ -186,10 +336,12 @@
       "target_applicability": "not-established",
       "target_verified": false,
       "target_scope_note": "External Core Lab evidence; not reproduced on the selected OpenACR target.",
+      "reuse_classification": "insufficiently-documented",
       "review_status": "unreviewed",
       "conformance_result": null
     },
     {
+      "record_type": "curated-source-record",
       "issue_id": "drupal:3619933",
       "in_active_collection": true,
       "issue_url": "https://www.drupal.org/project/drupal/issues/3619933",
@@ -205,10 +357,12 @@
       "target_applicability": "not-established",
       "target_verified": false,
       "target_scope_note": "External Core Lab evidence; not reproduced on the selected OpenACR target.",
+      "reuse_classification": "insufficiently-documented",
       "review_status": "unreviewed",
       "conformance_result": null
     },
     {
+      "record_type": "curated-source-record",
       "issue_id": "drupal:867830",
       "in_active_collection": true,
       "issue_url": "https://www.drupal.org/project/drupal/issues/867830",
@@ -224,6 +378,7 @@
       "target_applicability": "not-established",
       "target_verified": false,
       "target_scope_note": "External Core Lab evidence; not reproduced on the selected OpenACR target.",
+      "reuse_classification": "insufficiently-documented",
       "review_status": "unreviewed",
       "conformance_result": null
     }

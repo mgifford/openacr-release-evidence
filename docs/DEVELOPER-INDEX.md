@@ -47,3 +47,28 @@ files, code ownership, severity or fix status.
 - External Core Lab reproduction is not target verification.
 - Missing evidence is not a failed test.
 - The issue tracker remains the source of truth for ownership and priority.
+
+## Claims, import and revalidation
+
+| Module | Responsibility |
+| --- | --- |
+| `src/acr_evidence/criterion_claims.py` | Claim validation, evidence stances, review binding and stale evaluation |
+| `src/acr_evidence/evidence.py` | Material/content digests and evidence loading |
+| `src/acr_evidence/adapters/core_lab.py` | Read Core Lab `results.json` and resolve target compatibility |
+| `src/acr_evidence/claim_validation.py` | Deterministic citation, quotation, count and applicability checks |
+| `src/acr_evidence/publication.py` | Four-layer readiness check, separate from `--strict` |
+
+Data:
+
+- `data/evidence-imports/core-lab/` — curated manifest and deterministic import;
+- `data/criterion-claims/<target-id>.json` — claims and review decisions;
+- `reports/<target-id>/criterion-evidence.json` — ledger plus `claim_register`.
+
+Commands:
+
+- `acr-evidence evidence-import`
+- `acr-evidence evidence-check`
+- `acr-evidence publication-check`
+
+Do not add a second claims store, a mutation runner or a general evidence
+database. Extend these modules or add a small adapter.

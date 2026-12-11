@@ -100,7 +100,7 @@ def criterion_info(criterion):
 APPLICABILITY_MEANINGS = {
     "confirmed-affected": "The problem was reproduced in this exact release.",
     "likely-affected": "Available information suggests the problem exists in this release, but nobody reproduced it.",
-    "confirmed-fixed": "A matching fix commit is included in this release; the fix has not been behaviourally verified.",
+    "confirmed-fixed": "Fix code is included in this release and the tracker is closed fixed, but no behavioural correction was observed on the installed target.",
     "not-introduced": "The affected component or feature is not present in this release.",
     "not-in-scope": "The component is outside the components declared for this report.",
     "unknown": "Not enough information to decide whether the problem affects this release. This is not a statement that the release is accessible or inaccessible.",
@@ -109,7 +109,7 @@ APPLICABILITY_MEANINGS = {
 SHORT_APPLICABILITY = {
     "confirmed-affected": "Verified problem",
     "likely-affected": "Probably affected",
-    "confirmed-fixed": "Fix included",
+    "confirmed-fixed": "Fix included, unverified",
     "not-introduced": "Not present",
     "not-in-scope": "Out of scope",
     "unknown": "Not determined",
@@ -126,7 +126,7 @@ SUPPORT_STATUS_LABELS = {
 APPLICABILITY_LABELS = {
     "confirmed-affected": "Verified problem (reproduced in this release)",
     "likely-affected": "Probably affects this release (not reproduced)",
-    "confirmed-fixed": "Fix included in this release (not behaviourally verified)",
+    "confirmed-fixed": "Fix code included — behavioural correction not verified",
     "not-introduced": "Not present in this release",
     "not-in-scope": "Outside this report's scope",
     "unknown": "Not yet determined",

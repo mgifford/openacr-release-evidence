@@ -25,6 +25,22 @@ The primary object is an **assessment target**: product, release, exact tag,
 Drupal Core version, install profile, enabled modules/themes and declared scope.
 Tracker status and release applicability are stored separately.
 
+## Methodological inspiration
+
+The approach to source provenance, claim-level verification, contradictory
+evidence, independent review and revalidation draws methodological inspiration
+from Dan Goodwin's [Research Archive](https://github.com/dcgoodwin2112/research-archive-template)
+(revision `540083ad`, MIT). The approach to executed behavioural evidence and
+regression-test sensitivity also benefits from related Drupal contribution
+methodology developed by Dan.
+
+Dan and Mike are colleagues at CivicActions working on complementary approaches
+to open source research, accessibility and AI-assisted software development.
+These projects remain independently maintained. No private Sprint Kit material is
+used, and no code from Research Archive was copied. See
+[`docs/ATTRIBUTION.md`](docs/ATTRIBUTION.md) and
+[`docs/CAPABILITY-COMPARISON.md`](docs/CAPABILITY-COMPARISON.md).
+
 ## Quick start (offline)
 
 Requires Python 3.10+; the core evidence/report path has no runtime dependencies.
@@ -49,6 +65,30 @@ python3 -m http.server 8000 --directory site
 
 All example findings are **synthetic** and the manifest is marked
 `"synthetic": true`.
+
+## Review a claim and its evidence
+
+A narrow claim is not a criterion result. The ledger keeps supporting and
+challenging observations, binds review decisions to evidence digests, and marks
+only dependent claims stale when material evidence changes:
+
+```sh
+acr-evidence evidence-check \
+  --analysis reports/drupal-core-11.4.12/evidence.json
+
+acr-evidence publication-check \
+  --report-dir reports/drupal-core-11.4.12
+
+acr-evidence review-packet \
+  --analysis reports/drupal-core-11.4.12/evidence.json \
+  --output data/review-requests/drupal-core-11.4.12/3619127
+```
+
+The first Core Lab import is committed at
+`data/evidence-imports/core-lab/import.json`; the curated manifest, claims and
+pilot notes are under `data/evidence-imports/`, `data/criterion-claims/` and
+[`docs/PILOT-3619127.md`](docs/PILOT-3619127.md). `publication-check` is expected
+to fail until a human reviews the claims and approves the exact artifact.
 
 ## Reproduce the multi-target snapshot
 
@@ -80,9 +120,10 @@ This writes:
 - `reports/collection.json` — normalized active-issue collection (440 issues in the 2026-12-08 snapshot; 67 with full comments/MRs, 373 inventory-only, provenance). It also acts as the committed issue cache: the weekly run reuses unchanged issues and fetches only issues changed since the previous high-water mark.
 - `reports/<target>/index.html` — static, no-JavaScript overview and plain-language summary.
 - `reports/<target>/issues.html` — issue index and canonical issue records.
-- `reports/<target>/criteria.html` — WCAG criterion evidence.
-- `reports/<target>/sources.html` — component inventory and changes, lineage records, scope, reproduction evidence and provenance.
+- `reports/<target>/criteria.html` — WCAG criterion evidence and reported issues.
+- `reports/<target>/sources.html` — component inventory and changes, lineage records, scope and provenance.
 - `reports/<target>/method.html` — method, limitations and comparison with a vendor ACR.
+- `reports/<target>/claims.html` — companion review appendix for external reproduction evidence, narrow claims and review state; not part of the issue snapshot.
 - `reports/<target>/evidence.json` — compact published evidence (findings and issue identity; comments/descriptions are not duplicated).
 - `reports/<target>/summary.json`, `report.css`.
 - `reports/<target>/issue-provenance.json` — changed-path component associations for detailed issues; not release applicability.
@@ -449,6 +490,15 @@ yet recorded. See [`ACCESSIBILITY.md`](ACCESSIBILITY.md) and
 - [Cloudflare summary option](docs/CLOUDFLARE-SUMMARIES.md)
 - [Surface policy for Web vs Authoring Tool](docs/SURFACE-POLICY.md)
 - [Criterion evidence beyond the issue queue](docs/CRITERION-EVIDENCE.md)
+- [Claims, evidence stance and review](docs/CLAIMS-AND-REVIEW.md)
+- [Dependency-aware revalidation](docs/REVALIDATION.md)
+- [Publication readiness](docs/PUBLICATION-READINESS.md)
+- [First evidence pilot](docs/PILOT-3619127.md)
+- [Attribution and licensing](docs/ATTRIBUTION.md)
+- [Implementation report (2026-12-09)](docs/IMPLEMENTATION-REPORT-2026-12-09.md)
+- [Capability comparison](docs/CAPABILITY-COMPARISON.md)
+- [Downstream evidence reuse](docs/EVIDENCE-REUSE.md)
+- [DKAN as a future target](docs/DKAN-OPPORTUNITY.md)
 - [Reproduction evidence](docs/REPRODUCTION-EVIDENCE.md)
 - [Functional Performance Criteria mapping](docs/FPC-MAPPING.md)
 - [Beyond WCAG: non-WCAG considerations](docs/NON-WCAG-CONSIDERATIONS.md)

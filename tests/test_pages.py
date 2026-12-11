@@ -88,7 +88,7 @@ class PagesTests(unittest.TestCase):
             self.assertIn('href="./acr.html"', html)
             self.assertIn("report-actions", html)
             self.assertIn("section-nav", html)
-            for page in ("issues.html", "criteria.html", "sources.html", "method.html"):
+            for page in ("issues.html", "criteria.html", "sources.html", "method.html", "claims.html"):
                 self.assertTrue((directory / page).is_file(), f"{directory.name}/{page}")
                 self.assertIn(f'href="./{page}"', html)
             self.assertTrue((directory / "wcag22_icons.svg").is_file())
@@ -97,9 +97,14 @@ class PagesTests(unittest.TestCase):
             self.assertIn("wcag22_icons.svg", (directory / "criteria.html").read_text(encoding="utf-8"))
             issues = (directory / "issues.html").read_text(encoding="utf-8")
             criteria = (directory / "criteria.html").read_text(encoding="utf-8")
+            sources = (directory / "sources.html").read_text(encoding="utf-8")
+            claims = (directory / "claims.html").read_text(encoding="utf-8")
             self.assertIn("issue-index", issues)
             self.assertIn("component-index", issues)
             self.assertIn("criterion-index", criteria)
+            self.assertNotIn('id="reproduction"', sources)
+            self.assertIn('id="reproduction"', claims)
+            self.assertIn('id="claims"', claims)
             self.assertTrue((directory / "openacr.yaml").is_file())
             self.assertTrue((directory / "acr.html").is_file())
             self.assertTrue((directory / "acr.md").is_file())
@@ -137,7 +142,7 @@ class PagesTests(unittest.TestCase):
         for directory in sorted(REPORTS.glob("drupal-core-*")):
             if not directory.is_dir() or not (directory / "index.html").exists():
                 continue
-            pages = ["index.html", "issues.html", "criteria.html", "sources.html", "method.html", "acr.html"]
+            pages = ["index.html", "issues.html", "criteria.html", "sources.html", "method.html", "claims.html", "acr.html"]
             ids = {
                 page: set(re.findall(r'id="([^"]+)"', (directory / page).read_text(encoding="utf-8")))
                 for page in pages if (directory / page).exists()
@@ -159,7 +164,7 @@ class PagesTests(unittest.TestCase):
 
     def test_pages_workflow_publishes_split_report_pages(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
-        for page in ("issues.html", "criteria.html", "sources.html", "method.html", "wcag22_icons.svg"):
+        for page in ("issues.html", "criteria.html", "sources.html", "method.html", "claims.html", "wcag22_icons.svg"):
             self.assertIn(page, workflow)
 
     def test_workflows_use_node24_actions(self):

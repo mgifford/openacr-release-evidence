@@ -20,3 +20,12 @@
 - Keep raw snapshots private, mode `0600`, and never overwrite historical
   evidence.
 - The static report must remain usable without JavaScript.
+- A claim is a narrow observation and must keep `conformance_result: null`. Do
+  not infer a criterion result from supporting evidence.
+- Preserve every evidence stance. Never drop a `challenges` record because a
+  `supports` record exists for the same claim.
+- Bind reviews to the claim digest and material evidence digests. Do not
+  compare volatile fields or a generation timestamp.
+- Imported evidence must keep its source repository, revision, artifact digest,
+  tested commit and limitations. Never set `target_verified` in an adapter.
+- Keep `publication-check` separate from OpenACR structural validation.

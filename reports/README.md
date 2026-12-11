@@ -1,15 +1,22 @@
 # Generated evidence reports
 
 Each target now has a split, static report set: `index.html` (overview),
-`issues.html` (reported issues), `criteria.html` (WCAG criteria),
-`sources.html` (inventory, scope, provenance) and `method.html` (method and
-limitations). The draft ACR remains `acr.html`/`acr.md`.
+`issues.html` (reported issues), `criteria.html` (WCAG criteria and reported
+issues), `sources.html` (inventory, scope, provenance)
+and `method.html` (method and limitations). A separate `claims.html` review
+appendix carries external reproduction evidence, narrow claims and review state; it is not part of the issue
+snapshot. The draft ACR remains `acr.html`/`acr.md`.
 
 Each target also contains `openacr.yaml` and `openacr-validation.json`. The YAML
 is a schema- and catalog-validated OpenACR draft with no conformance values; it
 requires human completion and `openacr-validate --strict` before publication.
 The current drafts were also checked with the official `@civicactions/openacr`
 0.3.11 CLI (`Valid!`).
+
+Each target also contains `criterion-evidence.json` (reported barriers,
+candidate mappings, claims and the review register) and
+`reproduction-evidence.json` (imported and curated external evidence with its
+target compatibility). Neither assigns a conformance result.
 
 `drupal-core-atag/` is the separate ATAG 2.0 authoring evidence report. It
 contains `index.html`, `atag-report.json` (WAI ATAG Report Tool draft with every
@@ -26,7 +33,7 @@ allowlist.
 `index.html` is the Pages landing page and cross-release matrix. It links to
 each target directory and to the machine-readable evidence. The Pages workflow
 deploys this landing page plus each report's `index.html`, `issues.html`,
-`criteria.html`, `sources.html`, `method.html`, `report.css`, `wcag22_icons.svg`, `evidence.json`,
+`criteria.html`, `sources.html`, `method.html`, `claims.html`, `report.css`, `wcag22_icons.svg`, `evidence.json`,
 `summary.json`, `acr.html`, `acr.md`, OpenACR files and ATAG files; it does not publish `collection.json`, `analysis.json` or raw snapshots.
 
 The multi-target reports are generated with:

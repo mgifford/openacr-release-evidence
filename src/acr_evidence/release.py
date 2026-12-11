@@ -240,6 +240,68 @@ def annotate_commits(commits, target_ref, ref_type="tag", tag_cache=None, branch
     return annotated
 
 
+PUBLIC_LABELS = {
+    "confirmed-affected": "Problem reproduced on this target",
+    "likely-affected": "Probably affects this target — correction not established",
+    "confirmed-fixed": "Fix code included — behavioural correction not verified",
+    "not-introduced": "Feature not present in this target",
+    "not-in-scope": "Outside this assessment's scope",
+    "unknown": "Not yet determined",
+}
+
+BEHAVIOURAL_STATUSES = {
+    "reproduced-on-target": "reproduced",
+    "not-observed-on-target": "observed-not-reproduced",
+}
+
+
+def _reverted(commits):
+    """True when every included commit carries a revert marker.
+
+    GitLab's public refs API does not expose reverts. A source adapter may add
+    ``reverted_by`` after checking a later commit; the classifier never guesses.
+    """
+    return bool(commits) and all(commit.get("reverted_by") or commit.get("reverted") for commit in commits)
+
+
+def _configuration_state(issue, manifest):
+    """Whether the fixed feature is enabled in the declared installation.
+
+    Code presence in the release is not the same as the feature being enabled
+    on the assessed installation. Only explicit module metadata can show this.
+    """
+    required = [str(item) for item in issue.get("required_modules") or []]
+    installation = manifest.get("installation") or {}
+    enabled = {str(item).casefold() for item in installation.get("enabled_modules") or []}
+    if not required or not enabled:
+        return "not-assessed", None
+    missing = [item for item in required if item.casefold() not in enabled]
+    if missing:
+        return "feature-not-enabled", (
+            f"The fix is in the release code, but the related module(s) "
+            f"{', '.join(missing)} are not enabled in the declared installation."
+        )
+    return "enabled", None
+
+
+def _verification(applicability, included, not_included, issue, manifest):
+    reproduction = issue.get("reproduction_status")
+    behavioural = BEHAVIOURAL_STATUSES.get(reproduction, "not-verified")
+    if applicability == "confirmed-affected" and reproduction == "reproduced-on-target":
+        behavioural = "reproduced"
+    configuration, configuration_note = _configuration_state(issue, manifest)
+    return {
+        "code_inclusion": (
+            "included" if included else "not-included" if not_included else "not-identified"
+        ),
+        "behavioural": behavioural,
+        "regression_sensitivity": "not-recorded",
+        "installation": configuration,
+        "installation_note": configuration_note,
+        "review": "unreviewed",
+    }
+
+
 def _evidence_urls(issue, commits):
     urls = [issue.get("url")]
     for commit in commits:
@@ -288,6 +350,10 @@ def classify_issue(issue, manifest, target, commits, feature_present=True):
     })
     included_shas = ", ".join(c.get("short_id") or c.get("sha", "")[:8] for c in included)
     excluded_shas = ", ".join(c.get("short_id") or c.get("sha", "")[:8] for c in not_included)
+    reproduction = issue.get("reproduction_status")
+    partial_fix = issue.get("fix_scope") == "partial"
+    superseded_by = issue.get("superseded_by")
+    _, configuration_note = _configuration_state(issue, manifest)
 
     if not in_scope:
         applicability = "not-in-scope"
@@ -315,6 +381,37 @@ def classify_issue(issue, manifest, target, commits, feature_present=True):
         applicability = "unknown"
         basis = "insufficient-evidence"
         reason = f"Could not establish whether the affected feature or code is present in {target_label}."
+    elif superseded_by:
+        applicability = "unknown"
+        basis = "superseding-implementation"
+        reason = (
+            f"A later implementation is recorded as superseding this fix ({superseded_by}). "
+            "Do not treat the earlier commit as the current correction; establish which implementation "
+            "is contained in the target."
+        )
+    elif reproduction == "reproduced-on-target":
+        applicability = "confirmed-affected"
+        basis = "target-reproduction"
+        reason = (
+            f"The barrier was observed on the declared target {target_label}, even though "
+            f"{'a contained fix commit is recorded' if included else 'no contained fix commit was matched'}. "
+            "Code inclusion does not remove an observed user barrier; keep the finding until a reviewer "
+            "reconciles the observation with the implementation."
+        )
+    elif included and _reverted(included):
+        applicability = "unknown"
+        basis = "fix-reverted"
+        reason = (
+            f"Fix commit(s) {included_shas} are contained in {target_label}, but a later commit reverts "
+            "them. Reassess whether any correction remains; do not report the reverted fix as present."
+        )
+    elif included and partial_fix:
+        applicability = "likely-affected"
+        basis = "partial-fix-included"
+        reason = (
+            f"Only a partial fix ({included_shas}) is recorded as contained in {target_label}. "
+            "The remaining barrier likely persists; reproduce the reported task before confirming."
+        )
     elif included and workflow == "closed-fixed":
         applicability = "confirmed-fixed"
         basis = "git-inclusion"
@@ -329,6 +426,13 @@ def classify_issue(issue, manifest, target, commits, feature_present=True):
                 f"({target.get('tag_commit_short')}). Commit inclusion is not behavioural verification on the "
                 "installed release; an independent reviewer must confirm the fix."
             )
+        if not_included:
+            reason += (
+                f" Other fix commit(s) {excluded_shas} are not contained in the target; the issue may have "
+                "more than one implementation, so confirm which one the report refers to."
+            )
+        if configuration_note:
+            reason += f" {configuration_note}"
     elif commits:
         applicability = "likely-affected"
         basis = "git-non-inclusion"
@@ -395,6 +499,8 @@ def classify_issue(issue, manifest, target, commits, feature_present=True):
         "applicability": applicability,
         "basis": basis,
         "reason": reason,
+        "public_label": PUBLIC_LABELS.get(applicability, applicability),
+        "verification": _verification(applicability, included, not_included, issue, manifest),
         "fix_included_in_target": bool(included),
         "fix_included_in_release": bool(included) if ref_type == "tag" else False,
         "commits": [
@@ -558,6 +664,20 @@ def analyze_collection(
         "needs_verification": sum(
             1 for finding in findings if finding["applicability"] in {"likely-affected", "unknown", "confirmed-fixed"}
         ),
+        "behavioural_verification": {
+            state: sum(
+                1 for finding in findings
+                if (finding.get("verification") or {}).get("behavioural") == state
+            )
+            for state in ("not-verified", "reproduced", "observed-not-reproduced")
+        },
+        "installation_applicability": {
+            state: sum(
+                1 for finding in findings
+                if (finding.get("verification") or {}).get("installation") == state
+            )
+            for state in ("enabled", "feature-not-enabled", "not-assessed")
+        },
         "unmapped_criteria": sum(1 for finding in findings if not finding["wcag_candidates"]),
         "criteria": criteria,
         "commit_index": {

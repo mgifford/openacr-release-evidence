@@ -22,24 +22,31 @@ broad-failure evidence. The evidence ledger records the underlying barriers.
 
 ## Evidence record
 
-A future criterion-evidence ledger should record:
+The criterion-evidence ledger records reported barriers, candidate mappings,
+automated coverage and verification gaps. It does not assign a criterion result.
+
+Narrow behavioural claims are attached to the ledger:
 
 ```json
 {
+  "claim_id": "focus-admin-navigation-001",
   "criterion": "2.4.7",
-  "target": "drupal-core-11.4.12",
-  "state": "supports",
-  "basis": "manual-test",
-  "summary": "Focus indicators verified on the declared admin configuration.",
-  "source_url": "https://...",
-  "observed_at": "2026-11-11",
-  "reviewer": "Named reviewer",
-  "review_status": "reviewed",
-  "limitations": "Declared configuration only."
+  "assessment_target": "drupal-core-11.4.12-default-admin",
+  "component_scope": "authoring-tool",
+  "claim": "Focus remained visible on the tested administrative navigation items in the declared configuration.",
+  "evidence_refs": [
+    {"id": "scenario-result-001", "stance": "supports"},
+    {"id": "forced-colors-result-002", "stance": "challenges"}
+  ],
+  "coverage": {"method": "keyboard-and-visual", "scope": "administrative-navigation"},
+  "review_status": "unreviewed",
+  "conformance_result": null
 }
 ```
 
-No record may be generated from an empty queue or a model response.
+No record may be generated from an empty queue or a model response. A review
+decision is separate from the claim and is bound to the evidence revision. See
+[`CLAIMS-AND-REVIEW.md`](CLAIMS-AND-REVIEW.md).
 
 ## What to review first
 
@@ -71,8 +78,8 @@ version. Each criterion-evidence record carries:
 - `result: not-recorded`;
 - `guidepup: method-available-not-recorded`.
 
-Axe/ACT coverage remains separate from `conformance_result`. A clean axe run is
-not a conformance claim. A recorded axe or Guidepup result would need its own
+Axe/ACT coverage remains separate from `conformance_result`. A claim may record
+an axe or Guidepup observation, but a clean run is still not a criterion result. A recorded axe or Guidepup result would need its own
 evidence record, target, environment, scope and limitations.
 
 Guidepup can add behavioral screen-reader evidence for keyboard and focus tasks.

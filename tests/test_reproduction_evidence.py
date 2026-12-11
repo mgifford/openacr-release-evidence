@@ -25,6 +25,18 @@ class ReproductionEvidenceTests(unittest.TestCase):
         self.assertIsNone(entry["conformance_result"])
         self.assertEqual(0, artifact["summary"]["target_verified"])
 
+    def test_imported_scenario_is_executed_evidence_not_target_verification(self):
+        artifact = build_reproduction_evidence(analysis())
+        imported = [item for item in artifact["entries"] if item["record_type"] == "executed-scenario"]
+        self.assertEqual(1, len(imported))
+        entry = imported[0]
+        self.assertEqual("drupal:3619127", entry["issue_id"])
+        self.assertEqual("d29add7ebc18954dcb88877ed38b5bd88cdbf967", entry["source_core_commit"])
+        self.assertEqual(1, artifact["summary"]["executed_scenarios"])
+        self.assertFalse(entry["target_verified"])
+        self.assertEqual("not-established", entry["target_applicability"])
+        self.assertEqual(0, artifact["summary"]["target_verified"])
+
     def test_unmatched_source_is_kept_out_of_active_count(self):
         artifact = build_reproduction_evidence(analysis())
         unmatched = [item for item in artifact["entries"] if not item["in_active_collection"]]

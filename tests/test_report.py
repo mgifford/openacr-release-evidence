@@ -170,7 +170,7 @@ class ReportTests(unittest.TestCase):
 
     def test_report_pages_are_split_and_navigable(self):
         folder, _ = self.render()
-        pages = ["index.html", "issues.html", "criteria.html", "sources.html", "method.html"]
+        pages = ["index.html", "issues.html", "criteria.html", "sources.html", "method.html", "claims.html"]
         for page in pages:
             self.assertTrue((folder / page).is_file(), page)
         index = (folder / "index.html").read_text(encoding="utf-8")
@@ -186,7 +186,7 @@ class ReportTests(unittest.TestCase):
 
     def test_headings_tables_and_anchors(self):
         folder, _ = self.render()
-        pages = ["index.html", "issues.html", "criteria.html", "sources.html", "method.html"]
+        pages = ["index.html", "issues.html", "criteria.html", "sources.html", "method.html", "claims.html"]
         for page in pages:
             html = (folder / page).read_text(encoding="utf-8")
             collector = _Collector()
@@ -267,7 +267,7 @@ class ReportTests(unittest.TestCase):
 
     def test_report_does_not_emit_conformance_terms_for_issue_evidence(self):
         folder, _ = self.render()
-        for page in ["index.html", "issues.html", "criteria.html", "sources.html", "method.html"]:
+        for page in ["index.html", "issues.html", "criteria.html", "sources.html", "method.html", "claims.html"]:
             html = (folder / page).read_text(encoding="utf-8")
             self.assertNotIn("Partially Supports", html, page)
             self.assertNotIn(">Supports<", html, page)

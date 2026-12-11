@@ -27,6 +27,12 @@ from .adapters.drupal import fetch_issues as fetch_drupal
 from .adapters.drupal import find_issues as find_drupal_issues
 from .release_ledger import collect_and_build_ledger
 from .adapters.drupalorg_cli import collect_issue, collect_releases, save_private_snapshot
+from .adapters.core_lab import build_import, load_manifest, targets_from_config
+from .claim_validation import validate_claims_citations
+from .criterion_claims import build_claims_report, load_claims_document
+from .evidence import load_evidence_records
+from .publication import check_publication_readiness
+from .review_packet import build_packet, load_packet_inputs, packet_digest, write_packet
 
 
 def load_json(path):
@@ -247,6 +253,31 @@ def main(argv=None):
     pipe.add_argument("--cache-dir", default=".cache/acr-evidence")
     pipe.add_argument("--refresh", action="store_true")
 
+    rp = sub.add_parser("review-packet", help="Write a human review request for recorded claims; never records a decision")
+    rp.add_argument("--analysis", required=True)
+    rp.add_argument("--claims", default=None)
+    rp.add_argument("--evidence", action="append", default=None)
+    rp.add_argument("--output", required=True)
+
+    ei = sub.add_parser("evidence-import", help="Import one validated Core Lab executed-evidence artifact and resolve target compatibility")
+    ei.add_argument("--input", required=True, help="Curated Core Lab import manifest")
+    ei.add_argument("--targets", default="config/drupal-core-targets.json")
+    ei.add_argument("--source-root", default=None, help="Optional Core Lab checkout for offline digest verification")
+    ei.add_argument("--output", required=True)
+
+    ec = sub.add_parser("evidence-check", help="Validate claim citations, numeric derivations and review freshness")
+    ec.add_argument("--analysis", required=True)
+    ec.add_argument("--claims", default=None, help="Claims document; defaults to data/criterion-claims/<target>.json")
+    ec.add_argument("--evidence", action="append", default=None, help="Imported evidence artifact; repeatable")
+    ec.add_argument("--output", default=None)
+
+    pc = sub.add_parser("publication-check", help="Check governance readiness of a report; never certifies conformance")
+    pc.add_argument("--report-dir", required=True)
+    pc.add_argument("--claims", default=None)
+    pc.add_argument("--approval", default=None)
+    pc.add_argument("--require-independent", action="store_true")
+    pc.add_argument("--output", default=None)
+
     args = parser.parse_args(argv)
 
     if args.command == "build":
@@ -453,6 +484,71 @@ def main(argv=None):
             f"{summary['issues_with_changed_paths']} with changed paths; "
             f"{len(written)} target artifact(s)."
         )
+    elif args.command == "review-packet":
+        analysis, document, evidence = load_packet_inputs(
+            args.analysis, claims_path=args.claims, evidence_paths=args.evidence
+        )
+        packet = build_packet(analysis, document, evidence)
+        write_packet(packet, args.output)
+        print(
+            f"Wrote review request for {len(packet['claims'])} claim(s) to {args.output} "
+            f"(digest {packet_digest(packet)[:12]}); no decision recorded."
+        )
+    elif args.command == "evidence-import":
+        document = load_manifest(args.input)
+        targets = targets_from_config(args.targets)
+        artifact = build_import(document, targets, source_root=args.source_root)
+        save_json(args.output, artifact)
+        summary = artifact["summary"]
+        print(
+            f"Imported {summary['records']} executed scenario(s); "
+            f"{summary['target_verified']} target-verified. Wrote {args.output}"
+        )
+    elif args.command == "evidence-check":
+        analysis = load_json(args.analysis)
+        target_id = (analysis.get("target") or {}).get("assessment_id") or (analysis.get("assessment") or {}).get("id")
+        document = load_claims_document(target_id, args.claims)
+        if args.evidence:
+            evidence_paths = args.evidence
+        else:
+            root = Path(__file__).resolve().parents[2] / "data" / "evidence-imports"
+            evidence_paths = sorted(root.glob("**/*.json")) if root.exists() else []
+        evidence = load_evidence_records(evidence_paths, artifact_type="external-behavioural-evidence-import")
+        validation = validate_claims_citations(document, analysis, evidence)
+        register = build_claims_report(document, evidence_by_id=evidence, candidates=list(evidence.values()))
+        payload = {
+            "target_id": target_id,
+            "ok": validation["ok"],
+            "validation": validation,
+            "claims": register["summary"],
+            "claim_register": register,
+        }
+        if args.output:
+            save_json(args.output, payload)
+        print(json.dumps({
+            "ok": payload["ok"],
+            "checks": validation["checks"],
+            "problems": validation["problems"],
+            "claims": register["summary"],
+        }, indent=2, ensure_ascii=False))
+        if not payload["ok"]:
+            raise SystemExit(1)
+    elif args.command == "publication-check":
+        result = check_publication_readiness(
+            args.report_dir,
+            claims_path=args.claims,
+            approval_path=args.approval,
+            require_independent=args.require_independent,
+        )
+        if args.output:
+            save_json(args.output, result)
+        print(json.dumps({
+            "ready": result["ready"],
+            "layers": {name: layer["status"] for name, layer in result["layers"].items()},
+            "blockers": result["blockers"],
+        }, indent=2, ensure_ascii=False))
+        if not result["ready"]:
+            raise SystemExit(1)
     elif args.command == "pipeline":
         manifest = load_json(args.manifest)
         output = Path(args.output)
