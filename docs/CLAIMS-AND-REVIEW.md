@@ -17,7 +17,8 @@ Claims are attached to the existing criterion-evidence ledger
 - Review decisions: `review_decisions` in the same file, or supplied separately
 - Evidence: imported records under `data/evidence-imports/`
 - Output: `criterion-evidence.json` → `claim_register`, plus `claims` on each
-  criterion and component
+  criterion and component; the report renders them on the separate
+  `claims.html` review appendix, not on `criteria.html`
 
 The ledger continues to distinguish reported barriers, candidate mappings,
 release applicability, automated coverage and unreviewed relationships.

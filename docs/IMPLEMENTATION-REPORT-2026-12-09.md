@@ -201,8 +201,9 @@ synthetic test fixture demonstrates:
   sources pages.
 - axe-core (WCAG 2.0–2.2 A/AA): 0 violations (25/22/28 passes; 0 incomplete).
 - Skip link focused on first Tab; Enter moved to `#main`.
-- `criteria.html` has zero `<script>` elements; one `<h1>`; claims table has a
-  caption; no duplicate IDs.
+- `criteria.html` has zero `<script>` elements; one `<h1>`; no duplicate IDs.
+- Claims and review state are rendered on a separate `claims.html` review
+  appendix, not on the default criteria page.
 
 ## Official OpenACR compatibility findings
 

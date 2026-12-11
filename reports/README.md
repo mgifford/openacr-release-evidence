@@ -1,10 +1,11 @@
 # Generated evidence reports
 
 Each target now has a split, static report set: `index.html` (overview),
-`issues.html` (reported issues), `criteria.html` (WCAG criteria, narrow claims
-and review state), `sources.html` (inventory, scope, reproduction, provenance)
-and `method.html` (method and limitations). The draft ACR remains
-`acr.html`/`acr.md`.
+`issues.html` (reported issues), `criteria.html` (WCAG criteria and reported
+issues), `sources.html` (inventory, scope, reproduction, provenance)
+and `method.html` (method and limitations). A separate `claims.html` review
+appendix carries narrow claims and review state; it is not part of the issue
+snapshot. The draft ACR remains `acr.html`/`acr.md`.
 
 Each target also contains `openacr.yaml` and `openacr-validation.json`. The YAML
 is a schema- and catalog-validated OpenACR draft with no conformance values; it

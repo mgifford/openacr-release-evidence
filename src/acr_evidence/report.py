@@ -1340,9 +1340,10 @@ def _component_lineage_section(target):
 PAGE_SPECS = (
     ("index.html", "Overview", ("summary", "how-to-read", "summary-details")),
     ("issues.html", "Reported issues", ("components", "issues", "gaps")),
-    ("criteria.html", "WCAG criteria", ("criteria", "claims")),
+    ("criteria.html", "WCAG criteria", ("criteria",)),
     ("sources.html", "Sources and data", ("inventory", "component-changes", "component-lineage", "scope", "reproduction", "provenance")),
     ("method.html", "How this report works", ("position", "method")),
+    ("claims.html", "Review appendix", ("claims",)),
 )
 
 
@@ -1402,6 +1403,8 @@ def _rewrite_page_links(section_html, page):
     elif page == "criteria.html":
         section_html = section_html.replace('href="#issue-', 'href="issues.html#issue-')
         section_html = section_html.replace('href="#component-', 'href="issues.html#component-')
+    elif page == "claims.html":
+        section_html = section_html.replace('href="#sc-', 'href="criteria.html#sc-')
     return section_html
 
 
@@ -1460,6 +1463,7 @@ def _explore_section():
         ("criteria.html", "WCAG criteria", "Reported issues grouped by explicit WCAG tag. Tags are candidate relevance signals."),
         ("sources.html", "Sources and data", "Exact release, component inventory, changes, lineage, collection counts, reproduction evidence and downloads."),
         ("method.html", "How this report works", "Discovery, applicability rules, commit handling and limitations."),
+        ("claims.html", "Review appendix", "Narrow claims and review state, separate from the issue snapshot. No conformance result."),
         ("acr.html", "Draft ACR", "The standards-shaped draft for human review. It is not a completed ACR."),
     ]
     parts = ['<section id="explore" aria-labelledby="explore-heading">',

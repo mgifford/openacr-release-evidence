@@ -505,12 +505,12 @@ rests on the declared assessment, not an automated pass.
 ### Report checks for the claims section (2026-12-09)
 
 - Served `reports/drupal-core-11.4.12` locally and tested in Chromium via
-  Playwright at 320 CSS px. `criteria.html`, `index.html` and `sources.html`
+  Playwright at 320 CSS px. `criteria.html`, `index.html`, `sources.html` and `claims.html`
   had `scrollWidth == 320` and no horizontal scrolling.
 - axe-core 4.x (WCAG 2.0–2.2 A/AA tags): **0 violations** on the tested pages
-  (25 passes on criteria, 22 on index, 28 on sources; 0 incomplete).
-- `criteria.html` contains zero `<script>` elements; the report remains readable
-  with JavaScript disabled. The claims table has a caption.
+  (25 passes on criteria, 22 on index, 28 on sources, 24 on the claims appendix; 0 incomplete).
+- `criteria.html` and `claims.html` contain zero `<script>` elements; the report
+  remains readable with JavaScript disabled. The claims table has a caption.
 - Keyboard: first Tab focuses the skip link; Enter moves to `#main`, whose
   `tabindex="-1"` receives programmatic focus.
 - One `<h1>` per page; the claims section is an `<h2>` and its table is a real

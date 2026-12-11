@@ -120,9 +120,10 @@ This writes:
 - `reports/collection.json` — normalized active-issue collection (440 issues in the 2026-12-08 snapshot; 67 with full comments/MRs, 373 inventory-only, provenance). It also acts as the committed issue cache: the weekly run reuses unchanged issues and fetches only issues changed since the previous high-water mark.
 - `reports/<target>/index.html` — static, no-JavaScript overview and plain-language summary.
 - `reports/<target>/issues.html` — issue index and canonical issue records.
-- `reports/<target>/criteria.html` — WCAG criterion evidence.
+- `reports/<target>/criteria.html` — WCAG criterion evidence and reported issues.
 - `reports/<target>/sources.html` — component inventory and changes, lineage records, scope, reproduction evidence and provenance.
 - `reports/<target>/method.html` — method, limitations and comparison with a vendor ACR.
+- `reports/<target>/claims.html` — companion review appendix for narrow claims and review state; not part of the issue snapshot.
 - `reports/<target>/evidence.json` — compact published evidence (findings and issue identity; comments/descriptions are not duplicated).
 - `reports/<target>/summary.json`, `report.css`.
 - `reports/<target>/issue-provenance.json` — changed-path component associations for detailed issues; not release applicability.
