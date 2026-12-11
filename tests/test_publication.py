@@ -202,6 +202,20 @@ class PublicationReadinessTests(unittest.TestCase):
         self.assertIn("na-without-rationale", codes)
         self.assertIn("unreviewed-na-scope", codes)
 
+    def test_draft_is_an_authorization_blocker_not_a_format_failure(self):
+        with tempfile.TemporaryDirectory() as folder:
+            evidence_doc = evidence()
+            register_doc = register()
+            root = write_report(folder, evidence_doc, register_doc)
+            (root / "openacr.yaml").write_text("draft: true\n", encoding="utf-8")
+            result = self.run_check(root, approval(evidence_doc, register_doc))
+        self.assertEqual("pass", result["layers"]["structural"]["status"])
+        draft = [
+            item for item in result["layers"]["publication_authorization"]["blockers"]
+            if item["code"] == "draft-openacr"
+        ]
+        self.assertEqual(1, len(draft))
+
     def test_digest_tampering_is_detected(self):
         with tempfile.TemporaryDirectory() as folder:
             evidence_doc = evidence()

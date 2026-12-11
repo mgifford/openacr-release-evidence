@@ -527,12 +527,15 @@ rests on the declared assessment, not an automated pass.
   10.6.21, 11.4.12, 12.0.0-alpha1, 12.0.0-beta2 and main.
 - The official `@civicactions/openacr` 0.3.11 CLI also returned `Valid!` for all
   five drafts.
+- The GSA repository CLI (`GSA/openacr` at `86f890a`, `@openacr/openacr` 0.3.8)
+  independently returned `Valid!` for all five drafts.
 - The hosted GSA ACR Editor v1.0 (published April 2024) offers only VPAT 2.4
   WCAG 2.0 and WCAG 2.1 catalogs. It rejected the valid 2.2 draft with
   "criteria '2.4.11' is not included ... criteria '3.3.8' is not included".
   This is a catalog mismatch, not a draft defect.
-- Round-trip import/edit/export of a WCAG 2.2 draft is therefore blocked until
-  the editor adds catalog 2.5. Do not downgrade the assessment to 2.1.
+- Round-trip import/edit/export of a WCAG 2.2 draft is unavailable until the
+  editor adds catalog 2.5. This is not a format failure: the GSA schema/catalogue
+  and the GSA CLI accept all five drafts. Do not downgrade the assessment to 2.1.
 - Known limitation: the editor's own 2.1 round-trip was not completed; the
   browser session was closed before export. Only the catalog claim and the
   2.2 rejection were verified.

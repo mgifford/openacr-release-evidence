@@ -212,10 +212,11 @@ synthetic test fixture demonstrates:
 - No adherence value was added for A/AA; unassessed criteria remain unset.
 - All five drafts validate against the pinned schema/catalog and the official
   `@civicactions/openacr` 0.3.11 CLI (`Valid!`).
+- The GSA repository CLI (`GSA/openacr` at `86f890a`) independently validates
+  all five drafts.
 - The hosted GSA ACR Editor v1.0 supports only VPAT 2.4 WCAG 2.0/2.1 catalogs.
-  It rejects the valid WCAG 2.2 draft because criteria such as 2.4.11 and 3.3.8
-  are absent from its tables. Round-trip of a 2.2 draft is blocked until the
-  editor adds catalog 2.5. Do not downgrade the assessment to 2.1.
+  It cannot import a valid WCAG 2.2 draft, but that is an optional authoring-UI
+  limitation, not a format failure. Do not downgrade the assessment to 2.1.
 
 ## Known failures and execution blockers
 

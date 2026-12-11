@@ -111,9 +111,16 @@ assessment-review and authorization layers. See
 On 2026-11-07 all five target drafts were checked with the official
 `@civicactions/openacr` 0.3.11 CLI using the vendored catalog; each returned
 `Valid!`. After the 2026-11-12 regeneration they were rechecked with the
-repository's vendored schema/catalog validator; all five returned valid. That is a structural/schema/catalog check, not an accessibility review.
+repository's vendored schema/catalog validator; all five returned valid. On
+2026-12-11 they were also checked directly with the GSA repository
+(`GSA/openacr` at `86f890a`, package `@openacr/openacr` 0.3.8) and all five
+returned `Valid!`.
 
-## Editor compatibility (verified 2026-12-10)
+That is a structural/schema/catalog check, not an accessibility review. The GSA
+schema, catalogue and CLI are the format authority; the ACR Editor is a
+downstream authoring UI, not a format requirement.
+
+## Optional editor compatibility (not a format check)
 
 The hosted [GSA ACR Editor](https://acreditor.section508.gov/) is version 1.0
 (published April 2024). Its catalog selector offers:
@@ -150,8 +157,9 @@ Do not downgrade the report to the 2.1 catalog, remove 2.2 criteria, or claim a
 
 Add the catalog 2.5 edition (WCAG 2.2, with Section 508) to the hosted editor's
 catalog selector, including the new 2.2 criteria and the changed 4.1.1 removal.
-Until then, editor round-trip remains a documented blocker and the CLI plus the
-pinned schema/catalog are the compatibility path.
+Until then, editor round-trip is unavailable, but **the format is not blocked**:
+the GSA schema/catalogue and CLI accept all five drafts. Do not treat an editor
+UI limitation as a publication-readiness failure.
 
 ### Reproducing the check
 

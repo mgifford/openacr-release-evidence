@@ -77,8 +77,6 @@ def _structural(report_dir):
         layer["blockers"].append(_blocker("structural", "invalid-yaml", f"openacr.yaml is invalid: {exc}"))
         layer["status"] = "fail"
         return layer
-    if document.get("draft") is True:
-        layer["blockers"].append(_blocker("structural", "draft-openacr", "openacr.yaml is still marked draft"))
     try:
         from .openacr_export import OpenACRError, validate_file
     except ImportError:
@@ -187,7 +185,6 @@ def _integrity(report_dir, target, assessment, register):
                     f"Claim {claim.get('claim_id')} has conflicting observations without a review decision",
                 )
             )
-    _scope_claims(report_dir, layer)
     layer["status"] = "fail" if layer["blockers"] else "pass"
     return layer
 
@@ -213,7 +210,7 @@ def _scope_claims(report_dir, layer):
     if missing:
         layer["blockers"].append(
             _blocker(
-                "evidence-integrity",
+                "assessment-review",
                 "na-without-rationale",
                 f"{len(missing)} Not Applicable component claim(s) have no documented rationale: "
                 + ", ".join(missing[:8]),
@@ -222,14 +219,14 @@ def _scope_claims(report_dir, layer):
     if unreviewed:
         layer["blockers"].append(
             _blocker(
-                "evidence-integrity",
+                "assessment-review",
                 "unreviewed-na-scope",
                 f"{unreviewed} of {total} Not Applicable component claims are project-asserted, not reviewed",
             )
         )
 
 
-def _review(register):
+def _review(report_dir, register):
     layer = {"status": "pass", "checks": [], "blockers": []}
     claims = register.get("claims") or []
     if not claims:
@@ -273,6 +270,7 @@ def _review(register):
                     f"Claim {claim.get('claim_id')} has no review date",
                 )
             )
+    _scope_claims(report_dir, layer)
     layer["status"] = "fail" if layer["blockers"] else "pass"
     return layer
 
@@ -318,9 +316,20 @@ def check_publication_readiness(report_dir, claims_path=None, approval_path=None
     report_digest = evidence.get("evidence_digest")
     structural = _structural(report_dir)
     integrity = _integrity(report_dir, target, assessment, register)
-    review = _review(register)
+    review = _review(report_dir, register)
     approval = load_json(approval_path, None) if approval_path else None
     authorization = {"status": "fail", "checks": [], "blockers": []}
+    openacr = None
+    try:
+        import yaml
+
+        openacr = yaml.safe_load((report_dir / "openacr.yaml").read_text(encoding="utf-8"))
+    except (ImportError, OSError, ValueError):
+        openacr = None
+    if isinstance(openacr, dict) and openacr.get("draft") is True:
+        authorization["blockers"].append(
+            _blocker("publication-authorization", "draft-openacr", "openacr.yaml is still marked draft")
+        )
     if approval is None:
         authorization["blockers"].append(
             _blocker(
