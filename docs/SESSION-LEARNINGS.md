@@ -163,3 +163,82 @@ keeping.
   by a PR.
 - **Keep generated artifacts in the same commit as their generator.** Splitting
   code and regenerated reports across PRs makes CI and review inconsistent.
+
+## 2026-12-11 reflection: scope, format and publication gates
+
+This session added reviewed-claim and revalidation machinery, then deliberately
+narrowed its presentation back to the project's stated purpose. These are the
+lessons to keep.
+
+### Scope
+
+- **This repository is an issue-queue snapshot plus release applicability, not a
+  reproduction project.** Discovery and replication belong to Drupal Core Lab,
+  the Observatory and Open Scans. The default report must read as "these issues
+  are reported, and this is how they may affect this target."
+- **A companion evidence appendix is not the product.** Reproduction evidence,
+  narrow claims and review state belong on a separate review appendix
+  (`claims.html`), not on the issue snapshot's criteria page. Keeping them in the
+  same JSON is fine; presenting them as the assessment is not.
+- **"Snapshot" does not mean the whole tracker.** It means the active,
+  review-relevant Accessibility queue for a declared target, with inventory and
+  detail limits stated.
+- **Negative space matters.** The project cannot see unreported barriers; a
+  missing issue is not support. Say that next to the report, not only in a
+  policy document.
+
+### Format versus publication
+
+- **The GSA OpenACR schema, catalogue and CLI are the format authority.** The
+  hosted ACR Editor is an optional authoring UI. A 2.2 document that the editor
+  cannot import is still format-valid; do not downgrade the standard to satisfy a
+  UI.
+- **A valid draft is not a structural failure.** `publication-check` must separate
+  format validity from governance. The `draft` marker belongs to publication
+  authorization, not to the structural layer.
+- **Not Applicable review is assessment review, not evidence integrity.** The N/A
+  scope is a substantive product-scope claim. It should block approval, not
+  imply a broken evidence chain.
+- **`publication-check` is not the gate for a labelled draft snapshot.** The
+  weekly PR merge is the publication review event for the snapshot;
+  `publication-check` is the stricter gate for a reviewed ACR.
+- **Aggregate counts need nouns.** "374 of 374 Not Applicable component claims"
+  is criterion/component rows, not 374 separate review documents. Say
+  "component rows" and the denominator so the number is not misread.
+
+### Evidence and review
+
+- **A claim is one narrow observation.** It never carries a conformance result.
+  Supporting, challenging, informing, not-applicable and insufficient-evidence
+  references stay separate.
+- **Review is bound to bytes.** A decision binds the claim digest and the
+  material digest of each cited record. A formatting-only change preserves the
+  review; a material change marks only dependent claims stale.
+- **A review packet is a request, not a decision.** Its decision template must be
+  invalid until a named human fills it in. A second model is not an independent
+  reviewer.
+- **External evidence is never automatically target-verified.** Matching an issue
+  number or release number is not compatibility. An exact commit match still
+  needs a configured-installation and scenario check.
+- **Reported regression sensitivity is not executed here.** Preserve the source
+  status (`reported-by-source`), the actual assertion result and the limitation;
+  do not turn it into criterion coverage.
+
+### Git and tooling
+
+- **Push the final commit before merging.** PR #58 merged at `0614d8d` before the
+  readiness-layer commit `9f36fcc` was pushed; a follow-up PR #59 was needed.
+  After a merge, check `git log origin/main` for the intended tip, not only the
+  PR state.
+- **Resolve generated HTML conflicts by inspection.** For the five `issues.html`
+  conflicts, every block differed only by four expected verification rows. Verify
+  that mechanically before choosing "ours"; never blanket-resolve generated
+  reports.
+- **PEP 668 environments need a venv.** `pip install -e '.[openacr]'` fails on
+  Homebrew Python. Use `.venv`; do not use `--break-system-packages`.
+- **Delete only branches merged into `main`.** Keep private, gitignored review
+  notes out of Git; do not delete unknown remote branches merely because they
+  look old.
+- **Rebuild generated artifacts before declaring a report change complete.**
+  Regenerate every target, run the test suite, and compare a scratch rebuild
+  byte-for-byte.
