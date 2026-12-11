@@ -471,7 +471,6 @@ rests on the declared assessment, not an automated pass.
 - Known limitation: no representative disabled readers, real screen-reader
   session, Windows forced-colors run or physical 400% zoom session has been
   recorded.
-
 ## Reviewed claims, import and revalidation (2026-12-09)
 
 - Reviewed OpenACR Release Evidence at `e2023ac5`, Research Archive at
@@ -494,12 +493,12 @@ rests on the declared assessment, not an automated pass.
   not the current merge-request heads. The issue is still Needs review.
 - Known limitation: Core Lab did not run a real VoiceOver/NVDA pass; the
   imported result is Chromium-only at 480x900.
-- Known limitation: `jsonschema` was not installed in the audit environment, so
-  the pinned OpenACR schema validation was not run here. The existing schema
-  tests remain skipped for the same reason.
-- Known limitation: the working tree contained a concurrent weekly-snapshot
-  regeneration (`440` issues, provenance and README counts). Those generated
-  changes are separate from this review and should be reviewed independently.
+- Known limitation: the initial audit run lacked `jsonschema`; a later virtual
+  environment installed it and ran the full schema tests (see the OpenACR
+  editor compatibility check below).
+- The weekly-snapshot changes (`440` issues, provenance and README counts) are
+  part of upstream commit `1d4c677`; they were reviewed separately from this
+  work.
 - Known limitation: no target-specific 11.4.12 execution, no authorized human
   review and no publication approval exist yet.
 
