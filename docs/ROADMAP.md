@@ -49,8 +49,9 @@
 - [x] Verify ATAG JSON import in the live WAI ATAG Report Tool
 - [ ] Complete human ATAG editing/export and add release-scoped ATAG applicability
 - [ ] Round-trip the reviewed YAML in the ACR Editor and reuse the official HTML renderer
-  - Blocked 2026-12-10: hosted editor v1.0 supports VPAT 2.4 WCAG 2.0/2.1 only;
-    valid WCAG 2.2 drafts are rejected on import. Needs upstream catalog 2.5 support.
+  - Optional UI gap, verified 2026-12-10: the hosted editor supports VPAT 2.4
+    WCAG 2.0/2.1 only and cannot import a valid 2.2 draft. The GSA schema/catalog
+    and CLI validate the format; this is not a format blocker.
 - [ ] Reuse the official OpenACR HTML renderer where feasible
 - [ ] Add reviewer identity, dates, review states and independently approved
       sign-off
