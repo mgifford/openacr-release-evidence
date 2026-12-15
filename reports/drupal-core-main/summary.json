@@ -8,9 +8,9 @@
     "ref_label": "branch main",
     "tag": null,
     "branch": "main",
-    "tag_commit": "bb7ec01312c5efed03c7a04e9fa9ebab79b1fb57",
-    "tag_commit_short": "bb7ec013",
-    "tag_date": "2026-12-07T19:06:22.000+00:00",
+    "tag_commit": "0f278f89c3f20e7f096b3cfa48c4564ec3371828",
+    "tag_commit_short": "0f278f89",
+    "tag_date": "2026-12-14T10:17:26.000-08:00",
     "support_status": "development",
     "release_line": "main",
     "parent_project": null,
@@ -108,23 +108,33 @@
   "summary": {
     "findings": 440,
     "by_applicability": {
-      "likely-affected": 67,
-      "unknown": 373
+      "likely-affected": 70,
+      "unknown": 370
     },
     "by_workflow": {
-      "needs-review": 20,
+      "needs-review": 16,
       "needs-work": 180,
       "open": 236,
-      "rtbc": 4
+      "rtbc": 8
     },
     "by_evidence_status": {
-      "full": 67,
-      "inventory": 373
+      "full": 70,
+      "inventory": 370
     },
     "fix_included_in_target": 0,
     "fix_included_in_release": 0,
     "needs_verification": 440,
-    "unmapped_criteria": 241,
+    "behavioural_verification": {
+      "not-verified": 440,
+      "reproduced": 0,
+      "observed-not-reproduced": 0
+    },
+    "installation_applicability": {
+      "enabled": 0,
+      "feature-not-enabled": 0,
+      "not-assessed": 440
+    },
+    "unmapped_criteria": 242,
     "criteria": [
       "1.1.1",
       "1.2.2",
@@ -171,12 +181,12 @@
       "branches": [
         "main"
       ],
-      "since": "2026-06-10T19:06:22Z",
-      "commits": 860,
-      "retrieved_at": "2026-12-08T02:52:17Z"
+      "since": "2026-06-17T10:17:26-08:00",
+      "commits": 865,
+      "retrieved_at": "2026-12-15T10:33:39Z"
     }
   },
-  "generated_at": "2026-12-08T02:52:17Z",
-  "evidence_digest": "e3abe351dec5baefa39a0c860105189e29985b75edb85957fcada0bdcab35c29",
+  "generated_at": "2026-12-15T10:33:39Z",
+  "evidence_digest": "f491f9b2a2c3b56cbd5080c90d2899d78d5d01938830accf2da41d7d485ee822",
   "manifest_digest": "8b29349cd220d8aef660f667fade5a117e90f398386f114e3f52ddcc01818d05"
 }
