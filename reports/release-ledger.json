@@ -2,8 +2,8 @@
   "schema_version": "0.2.0",
   "artifact_type": "drupal-release-transition-ledger",
   "disclaimer": "Closed-fixed issue ledger only. It does not change active-issue ACR results.",
-  "generated_at": "2026-12-08T02:51:30Z",
-  "since": "2026-06-11T02:50:33Z",
+  "generated_at": "2026-12-15T10:32:55Z",
+  "since": "2026-06-18T10:31:54Z",
   "target_order": [
     "drupal-core-10.6.21",
     "drupal-core-11.4.12",
@@ -40,10 +40,10 @@
   ],
   "release_notes": "https://www.drupal.org/project/drupal/releases",
   "summary": {
-    "issues": 25,
-    "included": 20,
+    "issues": 27,
+    "included": 23,
     "not-included": 0,
-    "not-established": 4,
+    "not-established": 3,
     "removed": 1
   },
   "issues": [
@@ -54,24 +54,6 @@
       "title": "HTML5 validation is preventing form submit and not fully accessible",
       "component": "forms system",
       "closed_at": "2026-07-14T14:31:09Z",
-      "commits": [],
-      "targets": {
-        "drupal-core-10.6.21": "not-established",
-        "drupal-core-11.4.12": "not-established",
-        "drupal-core-12.0.0-alpha1": "not-established",
-        "drupal-core-12.0.0-beta2": "not-established",
-        "drupal-core-main": "not-established"
-      },
-      "included_in": [],
-      "backport_state": "not-established"
-    },
-    {
-      "issue_id": "drupal:2307141",
-      "source_id": "2307141",
-      "source_url": "https://www.drupal.org/node/2307141",
-      "title": "Enable browsers' (native) spell checker in CKEditor",
-      "component": "ckeditor.module",
-      "closed_at": "2026-06-12T12:09:47Z",
       "commits": [],
       "targets": {
         "drupal-core-10.6.21": "not-established",
@@ -156,6 +138,123 @@
       },
       "included_in": [],
       "backport_state": "removed"
+    },
+    {
+      "issue_id": "drupal:3049125",
+      "source_id": "3049125",
+      "source_url": "https://www.drupal.org/node/3049125",
+      "title": "Language switcher block is an unlabelled navigation landmark region",
+      "component": "language system",
+      "closed_at": "2026-12-15T09:35:02Z",
+      "commits": [
+        {
+          "sha": "5bdfea303a77e6949a4280f34345ceb63ec46cbd",
+          "title": "Revert \"fix: #3049125 Language switcher block is an unlabelled navigation landmark region\"",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "11.5.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "8714dba17e5f8651f9c9eacf16b88b23a859447a",
+          "title": "fix: #3049125 Language switcher block is an unlabelled navigation landmark region",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "11.5.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "2ce94139f3957bcb1801c0abb4c4cd831a3cd038",
+          "title": "Revert \"fix: #3049125 Language switcher block is an unlabelled navigation landmark region\"",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "11.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "9e8f609e4dba508b8270530e8c5907a263165dd4",
+          "title": "fix: #3049125 Language switcher block is an unlabelled navigation landmark region",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "11.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "bf2d1fc979f80f804a475be5bbca2805ab245e48",
+          "title": "fix: #3049125 Language switcher block is an unlabelled navigation landmark region",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "12.0.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "8af92e0d3fa6c04bc837c68012801ce520a2ae61",
+          "title": "fix: #3049125 Language switcher block is an unlabelled navigation landmark region",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "main"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": true
+          }
+        }
+      ],
+      "targets": {
+        "drupal-core-10.6.21": "not-included",
+        "drupal-core-11.4.12": "not-included",
+        "drupal-core-12.0.0-alpha1": "not-included",
+        "drupal-core-12.0.0-beta2": "not-included",
+        "drupal-core-main": "included"
+      },
+      "included_in": [
+        "drupal-core-main"
+      ],
+      "backport_state": "included"
     },
     {
       "issue_id": "drupal:3506333",
@@ -265,6 +364,91 @@
       },
       "included_in": [
         "drupal-core-12.0.0-beta2",
+        "drupal-core-main"
+      ],
+      "backport_state": "included"
+    },
+    {
+      "issue_id": "drupal:3587661",
+      "source_id": "3587661",
+      "source_url": "https://www.drupal.org/node/3587661",
+      "title": "Missing labels in \"Limited files with a single pre-existing value (required) field.\"",
+      "component": "forms system",
+      "closed_at": "2026-12-13T13:00:02Z",
+      "commits": [
+        {
+          "sha": "4d74d9314a6ab78543b12833db7f760532088b77",
+          "title": "fix: #3587661 Missing labels in \"Limited files with a single pre-existing value (required) field.\"",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "11.5.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "e715d4b19b2eddcb972605ecc56f92f0638ce6f5",
+          "title": "fix: #3587661 Missing labels in \"Limited files with a single pre-existing value (required) field.\"",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "11.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "4d87ce95ba5130898a245c7311445cdd414c25c8",
+          "title": "fix: #3587661 Missing labels in \"Limited files with a single pre-existing value (required) field.\"",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "12.0.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "4635c5f8e168172d3708216931a6876d06f2a4f3",
+          "title": "fix: #3587661 Missing labels in \"Limited files with a single pre-existing value (required) field.\"",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "main"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": true
+          }
+        }
+      ],
+      "targets": {
+        "drupal-core-10.6.21": "not-included",
+        "drupal-core-11.4.12": "not-included",
+        "drupal-core-12.0.0-alpha1": "not-included",
+        "drupal-core-12.0.0-beta2": "not-included",
+        "drupal-core-main": "included"
+      },
+      "included_in": [
         "drupal-core-main"
       ],
       "backport_state": "included"
@@ -669,6 +853,91 @@
       "included_in": [
         "drupal-core-12.0.0-alpha1",
         "drupal-core-12.0.0-beta2",
+        "drupal-core-main"
+      ],
+      "backport_state": "included"
+    },
+    {
+      "issue_id": "drupal:3615469",
+      "source_id": "3615469",
+      "source_url": "https://www.drupal.org/node/3615469",
+      "title": "Change link text on Maintenance mode form to 'user login page'",
+      "component": "system.module",
+      "closed_at": "2026-12-12T19:05:01Z",
+      "commits": [
+        {
+          "sha": "39574ab023f440db1ed75d0e258562e6fea93893",
+          "title": "fix: #3615469 Change link text on Maintenance mode form to 'user login page'",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "11.5.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "d6cb7ba913f5f4fa602644c1a5aea6443038d9ff",
+          "title": "fix: #3615469 Change link text on Maintenance mode form to 'user login page'",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "11.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "57289700a1d438b4ee5c3f9c2f735bf7d669b4b9",
+          "title": "fix: #3615469 Change link text on Maintenance mode form to 'user login page'",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "12.0.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "89cd6444efbd44becefea4b07f451f38f95d02da",
+          "title": "fix: #3615469 Change link text on Maintenance mode form to 'user login page'",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "main"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": true
+          }
+        }
+      ],
+      "targets": {
+        "drupal-core-10.6.21": "not-included",
+        "drupal-core-11.4.12": "not-included",
+        "drupal-core-12.0.0-alpha1": "not-included",
+        "drupal-core-12.0.0-beta2": "not-included",
+        "drupal-core-main": "included"
+      },
+      "included_in": [
         "drupal-core-main"
       ],
       "backport_state": "included"

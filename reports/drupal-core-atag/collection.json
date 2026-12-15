@@ -59,7 +59,7 @@
       "detail_limit": 100
     }
   },
-  "generated_at": "2026-12-08T02:46:13Z",
+  "generated_at": "2026-12-15T10:28:15Z",
   "collection": {
     "query": {
       "project": "drupal",
@@ -550,10 +550,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:50:00Z",
+        "retrieved_at": "2026-12-15T10:30:55Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/1291262",
         "content_hash": "161c331e53665606ffed436383ed75cde68469dc3a87d1a744b5cc4d772edd1b",
-        "raw_ref": "private-evidence/raw/1291262-20261208T025000Z.json"
+        "raw_ref": "private-evidence/raw/1291262-20261215T103055Z.json"
       }
     },
     {
@@ -912,10 +912,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:49:49Z",
+        "retrieved_at": "2026-12-15T10:30:47Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/1323338",
         "content_hash": "5f59d4df91a5b5bf7ba2f7bf0c5166fc12f95ecd86368756735816f1dbe1d345",
-        "raw_ref": "private-evidence/raw/1323338-20261208T024949Z.json"
+        "raw_ref": "private-evidence/raw/1323338-20261215T103047Z.json"
       }
     },
     {
@@ -3123,10 +3123,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:49:35Z",
+        "retrieved_at": "2026-12-15T10:30:37Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/1899236",
         "content_hash": "27bb0f4b1c918e77b73890557656eb4ed64932727a4a3a8eb2a9c525ee5d9646",
-        "raw_ref": "private-evidence/raw/1899236-20261208T024935Z.json"
+        "raw_ref": "private-evidence/raw/1899236-20261215T103037Z.json"
       }
     },
     {
@@ -3460,10 +3460,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:48:03Z",
+        "retrieved_at": "2026-12-15T10:29:30Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2034909",
         "content_hash": "4d8754ba1ba8eacb19ce33bbb1d8f7eee3731f35ca4933bce612fb5cf58b1837",
-        "raw_ref": "private-evidence/raw/2034909-20261208T024803Z.json"
+        "raw_ref": "private-evidence/raw/2034909-20261215T102930Z.json"
       }
     },
     {
@@ -3628,10 +3628,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:50:05Z",
+        "retrieved_at": "2026-12-15T10:30:58Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2135341",
         "content_hash": "a7934144686e9db156a1765bdc7a92fcf951202625b73104c38148544ed19530",
-        "raw_ref": "private-evidence/raw/2135341-20261208T025005Z.json"
+        "raw_ref": "private-evidence/raw/2135341-20261215T103058Z.json"
       }
     },
     {
@@ -3927,10 +3927,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:49:41Z",
+        "retrieved_at": "2026-12-15T10:30:42Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2145035",
         "content_hash": "66fc8ab36a987360d492eeb32575a041b3080dd7adaeb8d11f82c7eefe815e18",
-        "raw_ref": "private-evidence/raw/2145035-20261208T024941Z.json"
+        "raw_ref": "private-evidence/raw/2145035-20261215T103042Z.json"
       }
     },
     {
@@ -4146,10 +4146,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:49:10Z",
+        "retrieved_at": "2026-12-15T10:30:20Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2305109",
         "content_hash": "f7d9b40b94ed0c0e24be42b95b6fe8e4e970c895bfa8a146bdaeda89e5fc361c",
-        "raw_ref": "private-evidence/raw/2305109-20261208T024910Z.json"
+        "raw_ref": "private-evidence/raw/2305109-20261215T103020Z.json"
       }
     },
     {
@@ -4276,10 +4276,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:50:12Z",
+        "retrieved_at": "2026-12-15T10:31:03Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2307279",
         "content_hash": "9f81e32de149ce05b45152147419928a6dd338493f5fe01ffdd9c8e3347fa554",
-        "raw_ref": "private-evidence/raw/2307279-20261208T025012Z.json"
+        "raw_ref": "private-evidence/raw/2307279-20261215T103103Z.json"
       }
     },
     {
@@ -4394,10 +4394,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:50:09Z",
+        "retrieved_at": "2026-12-15T10:31:01Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2307541",
         "content_hash": "e2919f1cddb21f51fa527ff85ee1167337181f57c9c283c9e367b86ad55e8f5c",
-        "raw_ref": "private-evidence/raw/2307541-20261208T025009Z.json"
+        "raw_ref": "private-evidence/raw/2307541-20261215T103101Z.json"
       }
     },
     {
@@ -4709,10 +4709,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:49:04Z",
+        "retrieved_at": "2026-12-15T10:30:16Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2467827",
         "content_hash": "5d724fc4756cbaea7c71e178970499b76b7145c2685d60add703e156e4d87510",
-        "raw_ref": "private-evidence/raw/2467827-20261208T024904Z.json"
+        "raw_ref": "private-evidence/raw/2467827-20261215T103016Z.json"
       }
     },
     {
@@ -4863,10 +4863,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:50:30Z",
+        "retrieved_at": "2026-12-15T10:31:16Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2474687",
         "content_hash": "926f304833aafef03703ae8ab49f432281d4bbb5a38ac57b71667b9552fc2190",
-        "raw_ref": "private-evidence/raw/2474687-20261208T025030Z.json"
+        "raw_ref": "private-evidence/raw/2474687-20261215T103116Z.json"
       }
     },
     {
@@ -6228,10 +6228,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:47:35Z",
+        "retrieved_at": "2026-12-15T10:29:09Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2614950",
         "content_hash": "b2bd192a782a723cc177d461c48ae7da64838fbc5ae7dbff281afc06b390252b",
-        "raw_ref": "private-evidence/raw/2614950-20261208T024735Z.json"
+        "raw_ref": "private-evidence/raw/2614950-20261215T102909Z.json"
       }
     },
     {
@@ -8208,10 +8208,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:48:58Z",
+        "retrieved_at": "2026-12-15T10:30:11Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2698127",
         "content_hash": "c5fbb43d310b8fc3e3531e7fa5720553669d93d3b61ba600b0736236dc6d0e7b",
-        "raw_ref": "private-evidence/raw/2698127-20261208T024858Z.json"
+        "raw_ref": "private-evidence/raw/2698127-20261215T103011Z.json"
       }
     },
     {
@@ -9111,10 +9111,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:48:18Z",
+        "retrieved_at": "2026-12-15T10:29:42Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2731373",
         "content_hash": "00f32f50fa2147f86a71099a053c5aba59c4f68decd145a69ede2c215c61d089",
-        "raw_ref": "private-evidence/raw/2731373-20261208T024818Z.json"
+        "raw_ref": "private-evidence/raw/2731373-20261215T102942Z.json"
       }
     },
     {
@@ -9581,10 +9581,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:48:24Z",
+        "retrieved_at": "2026-12-15T10:29:46Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2893640",
         "content_hash": "a313f096910f850d6127f55c61c6f58287948dffa8020649380946c8d3def95e",
-        "raw_ref": "private-evidence/raw/2893640-20261208T024824Z.json"
+        "raw_ref": "private-evidence/raw/2893640-20261215T102946Z.json"
       }
     },
     {
@@ -9791,10 +9791,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:47:13Z",
+        "retrieved_at": "2026-12-15T10:28:53Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2910102",
         "content_hash": "919b323e8320de08f9d348a6f2c28e46e8230c35ffeb8a9bc9e2b17537e5d3a6",
-        "raw_ref": "private-evidence/raw/2910102-20261208T024713Z.json"
+        "raw_ref": "private-evidence/raw/2910102-20261215T102853Z.json"
       }
     },
     {
@@ -10260,10 +10260,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:47:57Z",
+        "retrieved_at": "2026-12-15T10:29:26Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/2934405",
         "content_hash": "c994f3a60dcda728dbdaff88bfaeec0ca08854421ef23f8d65c850a176e7dbec",
-        "raw_ref": "private-evidence/raw/2934405-20261208T024757Z.json"
+        "raw_ref": "private-evidence/raw/2934405-20261215T102926Z.json"
       }
     },
     {
@@ -10795,10 +10795,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:50:26Z",
+        "retrieved_at": "2026-12-15T10:31:13Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3002770",
         "content_hash": "a391d0d4d3b06184cb2ab70d0e9158e9d47d94dbd9b8fa758e46c8b391c85e07",
-        "raw_ref": "private-evidence/raw/3002770-20261208T025026Z.json"
+        "raw_ref": "private-evidence/raw/3002770-20261215T103113Z.json"
       }
     },
     {
@@ -11062,10 +11062,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:49:53Z",
+        "retrieved_at": "2026-12-15T10:30:51Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3037742",
         "content_hash": "5aa932f06408b88d2ea63693dc685aa857577966a283d31f5807a514cdcfb05e",
-        "raw_ref": "private-evidence/raw/3037742-20261208T024953Z.json"
+        "raw_ref": "private-evidence/raw/3037742-20261215T103051Z.json"
       }
     },
     {
@@ -11233,10 +11233,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:50:18Z",
+        "retrieved_at": "2026-12-15T10:31:07Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3050928",
         "content_hash": "70b6314c7ce3a7bca93d20b23a5eed741ac30a075c50a02fb0a1a529c943f4eb",
-        "raw_ref": "private-evidence/raw/3050928-20261208T025018Z.json"
+        "raw_ref": "private-evidence/raw/3050928-20261215T103107Z.json"
       }
     },
     {
@@ -11720,10 +11720,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:46:57Z",
+        "retrieved_at": "2026-12-15T10:28:42Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3056714",
         "content_hash": "aef70e575ab37710c7e23ff1eda87ca268bd712b10f4f91a165681d1f75a9e99",
-        "raw_ref": "private-evidence/raw/3056714-20261208T024657Z.json"
+        "raw_ref": "private-evidence/raw/3056714-20261215T102842Z.json"
       }
     },
     {
@@ -11997,10 +11997,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:48:08Z",
+        "retrieved_at": "2026-12-15T10:29:34Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3083583",
         "content_hash": "8b86b4b9e3f5d49b6388eda9522871d1ae5b69a8073a9652eecc9791ba4dad06",
-        "raw_ref": "private-evidence/raw/3083583-20261208T024808Z.json"
+        "raw_ref": "private-evidence/raw/3083583-20261215T102934Z.json"
       }
     },
     {
@@ -12287,10 +12287,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:48:31Z",
+        "retrieved_at": "2026-12-15T10:29:52Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3084011",
         "content_hash": "3111f8bf8eafaa87147e1a89458f7c6f4ed18b346151f6a7b800c2e651427aa9",
-        "raw_ref": "private-evidence/raw/3084011-20261208T024831Z.json"
+        "raw_ref": "private-evidence/raw/3084011-20261215T102952Z.json"
       }
     },
     {
@@ -12433,10 +12433,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:47:39Z",
+        "retrieved_at": "2026-12-15T10:29:13Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3171916",
         "content_hash": "a3cddaae9ff6078ca8bfe42cc8d660dc9fe8c230c24d4bcb88a404fc701d5871",
-        "raw_ref": "private-evidence/raw/3171916-20261208T024739Z.json"
+        "raw_ref": "private-evidence/raw/3171916-20261215T102913Z.json"
       }
     },
     {
@@ -12530,10 +12530,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:50:32Z",
+        "retrieved_at": "2026-12-15T10:31:17Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3174111",
         "content_hash": "f27500f05a9c74ba803b4e066efadbe61d96011e9609f7b757e4c9044602354c",
-        "raw_ref": "private-evidence/raw/3174111-20261208T025032Z.json"
+        "raw_ref": "private-evidence/raw/3174111-20261215T103117Z.json"
       }
     },
     {
@@ -12638,10 +12638,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:50:14Z",
+        "retrieved_at": "2026-12-15T10:31:04Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3216307",
         "content_hash": "60f4561a0a9e4cbe307c0e8781ae7148168536b2a9d38415e8e7b0f7573905bd",
-        "raw_ref": "private-evidence/raw/3216307-20261208T025014Z.json"
+        "raw_ref": "private-evidence/raw/3216307-20261215T103104Z.json"
       }
     },
     {
@@ -12841,10 +12841,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:48:27Z",
+        "retrieved_at": "2026-12-15T10:29:49Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3217241",
         "content_hash": "9facfaf120770cd609f367acef5c455a3e0d109d1eebfc509a2c9d34eadc7d8a",
-        "raw_ref": "private-evidence/raw/3217241-20261208T024827Z.json"
+        "raw_ref": "private-evidence/raw/3217241-20261215T102949Z.json"
       }
     },
     {
@@ -12856,7 +12856,7 @@
       "source_id": "3232414",
       "url": "https://www.drupal.org/project/drupal/issues/3232414",
       "title": "Image Media thumbnail alt text cannot be changed without reuploading the image",
-      "description_html": "<h3 id=\"summary-problem-motivation\">Problem/Motivation</h3>\n<p>Media entities have base field definitions for a thumbnail, which includes alt text.</p>\n<p>For media types that use an image as their source field, they are essentially pointing at the same thing. </p>\n<p>For media types that use an image field as their base (like the default Image media type), the source field and thumbnail point to the same file, but attributes like alt are stored in two different database tables.</p>\n<p>When alt text is updated for the source field (without also changing the image), the alt text does NOT get updated on the thumbnail. This is confusing as the any view or display that renders the thumbnail will be using the original alt text that was provided, where as views or displays that render the source field will use the correct alt text.</p>\n<p>Here's why it happens:</p>\n<p>Media module has a built in mechanism for triggering an update to the thumbnail, but it's only triggered if it thinks the source field has changed:</p>\n<pre class=\"codeblock\"><code class=\"language-php\">  protected function shouldUpdateThumbnail($is_new = FALSE) {\n    // Update thumbnail if we don't have a thumbnail yet or when the source\n    // field value changes.\n    return !$this-&gt;get('thumbnail')-&gt;entity || $is_new || $this-&gt;hasSourceFieldChanged();\n  }\n\n  protected function hasSourceFieldChanged() {\n    $source = $this-&gt;getSource();\n    return isset($this-&gt;original) &amp;&amp; $source-&gt;getSourceFieldValue($this) !== $source-&gt;getSourceFieldValue($this-&gt;original);\n  }\n</code></pre><p>\nFor Image source fields, it only checks if the main property has changed, which in this case is the reference to the file entity. So, it would trigger a thumbnail update if the user uploaded a different image, but not if the alt text on the image was changed.</p>\n<p>Unfortunately, I don't even think there is a workaround available to manually refresh the thumbnail data until <span class=\"project-issue-issue-link project-issue-status-info project-issue-status-8\"><a href=\"/project/drupal/issues/2983456\" title=\"Status: Needs review\">#2983456: Expose triggering update of media metadata + thumbnail to end users</a></span> gets in.</p>\n<h4 id=\"summary-steps-reproduce\">Steps to reproduce</h4>\n<ol>\n<li>Install Media module\n</li><li>Add an Image media entity with any image file and specify alt text\n</li><li>Edit the image media entity and update the alt text and save\n</li><li>Observe that in the media table view listing, the thumbnail image alt text uses the original alt text\n</li></ol>\n<h3 id=\"summary-proposed-resolution\">Proposed resolution</h3>\n<p>What if the we leave it up to source field plugins to determine if their source field has changed? Right now the Media entity class determines this on their behalf but that doesn't seem right. Individual source plugins know best about their sources and what constitutes a change.</p>\n<p>We can introduce interfaces within the <code class=\"language-php\">MediaSourceInterface</code> such as:</p>\n<pre class=\"codeblock\"><code class=\"language-php\">\npublic function shouldUpdateThumbnail(MediaInterface $media, bool $is_new = FALSE): bool;\n\npublic function hasSourceFieldChanged(MediaInterface $media, MediaInterface $original, bool $additional_properties = FALSE): bool;\n</code></pre><p>\nThen have the Media entity delegate the appropriate checks to the Media source.</p>\n<p>The final <code class=\"language-php\">$additional_properties</code> property in <code class=\"language-php\">hasSourceFieldChanged()</code> is useful since sometimes the Media entity is <a href=\"https://git.drupalcode.org/project/drupal/-/blob/65c72ba0665be880a63dc02f45a5d694abb339ca/core/modules/media/src/Entity/Media.php#L472\" rel=\"nofollow\">only interested in if the main property's source has been updated</a>, and we don't want changes to the additional properties such as the alt text unintentionally triggering a side-effect.</p>\n<h3 id=\"summary-remaining-tasks\">Remaining tasks</h3>\n<h3 id=\"summary-ui-changes\">User interface changes</h3>\n<h3 id=\"summary-api-changes\">API changes</h3>\n<h3 id=\"summary-data-model-changes\">Data model changes</h3>\n<h3 id=\"summary-release-notes\">Release notes snippet</h3>",
+      "description_html": "<h3 id=\"summary-problem-motivation\">Problem/Motivation</h3>\n<p>Media entities have base field definitions for a thumbnail, which includes alt text.</p>\n<p>For media types that use an image as their source field, they are essentially pointing at the same thing. </p>\n<p>For media types that use an image field as their base (like the default Image media type), the source field and thumbnail point to the same file, but attributes like alt are stored in two different database tables.</p>\n<p>When alt text is updated for the source field (without also changing the image), the alt text does NOT get updated on the thumbnail. This is confusing as the any view or display that renders the thumbnail will be using the original alt text that was provided, where as views or displays that render the source field will use the correct alt text.</p>\n<p>Here's why it happens:</p>\n<p>Media module has a built in mechanism for triggering an update to the thumbnail, but it's only triggered if it thinks the source field has changed:</p>\n<pre class=\"codeblock\"><code class=\"language-php\">  protected function shouldUpdateThumbnail($is_new = FALSE) {\n    // Update thumbnail if we don't have a thumbnail yet or when the source\n    // field value changes.\n    return !$this-&gt;get('thumbnail')-&gt;entity || $is_new || $this-&gt;hasSourceFieldChanged();\n  }\n\n  protected function hasSourceFieldChanged() {\n    $source = $this-&gt;getSource();\n    return isset($this-&gt;original) &amp;&amp; $source-&gt;getSourceFieldValue($this) !== $source-&gt;getSourceFieldValue($this-&gt;original);\n  }\n</code></pre><p>\nFor Image source fields, it only checks if the main property has changed, which in this case is the reference to the file entity. So, it would trigger a thumbnail update if the user uploaded a different image, but not if the alt text on the image was changed.</p>\n<p>Unfortunately, I don't even think there is a workaround available to manually refresh the thumbnail data until <span class=\"project-issue-issue-link project-issue-status-info project-issue-status-13\"><a href=\"/project/drupal/issues/2983456\" title=\"Status: Needs work\">#2983456: Expose triggering update of media metadata + thumbnail to end users</a></span> gets in.</p>\n<h4 id=\"summary-steps-reproduce\">Steps to reproduce</h4>\n<ol>\n<li>Install Media module\n</li><li>Add an Image media entity with any image file and specify alt text\n</li><li>Edit the image media entity and update the alt text and save\n</li><li>Observe that in the media table view listing, the thumbnail image alt text uses the original alt text\n</li></ol>\n<h3 id=\"summary-proposed-resolution\">Proposed resolution</h3>\n<p>What if the we leave it up to source field plugins to determine if their source field has changed? Right now the Media entity class determines this on their behalf but that doesn't seem right. Individual source plugins know best about their sources and what constitutes a change.</p>\n<p>We can introduce interfaces within the <code class=\"language-php\">MediaSourceInterface</code> such as:</p>\n<pre class=\"codeblock\"><code class=\"language-php\">\npublic function shouldUpdateThumbnail(MediaInterface $media, bool $is_new = FALSE): bool;\n\npublic function hasSourceFieldChanged(MediaInterface $media, MediaInterface $original, bool $additional_properties = FALSE): bool;\n</code></pre><p>\nThen have the Media entity delegate the appropriate checks to the Media source.</p>\n<p>The final <code class=\"language-php\">$additional_properties</code> property in <code class=\"language-php\">hasSourceFieldChanged()</code> is useful since sometimes the Media entity is <a href=\"https://git.drupalcode.org/project/drupal/-/blob/65c72ba0665be880a63dc02f45a5d694abb339ca/core/modules/media/src/Entity/Media.php#L472\" rel=\"nofollow\">only interested in if the main property's source has been updated</a>, and we don't want changes to the additional properties such as the alt text unintentionally triggering a side-effect.</p>\n<h3 id=\"summary-remaining-tasks\">Remaining tasks</h3>\n<h3 id=\"summary-ui-changes\">User interface changes</h3>\n<h3 id=\"summary-api-changes\">API changes</h3>\n<h3 id=\"summary-data-model-changes\">Data model changes</h3>\n<h3 id=\"summary-release-notes\">Release notes snippet</h3>",
       "description_text": "Problem/Motivation\nMedia entities have base field definitions for a thumbnail, which includes alt text.\nFor media types that use an image as their source field, they are essentially pointing at the same thing.\nFor media types that use an image field as their base (like the default Image media type), the source field and thumbnail point to the same file, but attributes like alt are stored in two different database tables.\nWhen alt text is updated for the source field (without also changing the image), the alt text does NOT get updated on the thumbnail. This is confusing as the any view or display that renders the thumbnail will be using the original alt text that was provided, where as views or displays that render the source field will use the correct alt text.\nHere's why it happens:\nMedia module has a built in mechanism for triggering an update to the thumbnail, but it's only triggered if it thinks the source field has changed:\nprotected function shouldUpdateThumbnail($is_new = FALSE) {\n// Update thumbnail if we don't have a thumbnail yet or when the source\n// field value changes.\nreturn !$this->get('thumbnail')->entity || $is_new || $this->hasSourceFieldChanged();\n}\nprotected function hasSourceFieldChanged() {\n$source = $this->getSource();\nreturn isset($this->original) && $source->getSourceFieldValue($this) !== $source->getSourceFieldValue($this->original);\n}\nFor Image source fields, it only checks if the main property has changed, which in this case is the reference to the file entity. So, it would trigger a thumbnail update if the user uploaded a different image, but not if the alt text on the image was changed.\nUnfortunately, I don't even think there is a workaround available to manually refresh the thumbnail data until #2983456: Expose triggering update of media metadata + thumbnail to end users gets in.\nSteps to reproduce\nInstall Media module\nAdd an Image media entity with any image file and specify alt text\nEdit the image media entity and update the alt text and save\nObserve that in the media table view listing, the thumbnail image alt text uses the original alt text\nProposed resolution\nWhat if the we leave it up to source field plugins to determine if their source field has changed? Right now the Media entity class determines this on their behalf but that doesn't seem right. Individual source plugins know best about their sources and what constitutes a change.\nWe can introduce interfaces within the MediaSourceInterface such as:\npublic function shouldUpdateThumbnail(MediaInterface $media, bool $is_new = FALSE): bool;\npublic function hasSourceFieldChanged(MediaInterface $media, MediaInterface $original, bool $additional_properties = FALSE): bool;\nThen have the Media entity delegate the appropriate checks to the Media source.\nThe final $additional_properties property in hasSourceFieldChanged() is useful since sometimes the Media entity is only interested in if the main property's source has been updated, and we don't want changes to the additional properties such as the alt text unintentionally triggering a side-effect.\nRemaining tasks\nUser interface changes\nAPI changes\nData model changes\nRelease notes snippet",
       "labels": [
         "Accessibility",
@@ -13065,10 +13065,10 @@
           "author_id": "2876343",
           "author_url": "https://www.drupal.org/user/2876343",
           "created_at": "2023-04-07T12:57:50Z",
-          "body_html": "<p>The patch fails because there is a specific assertion in the test to ensure that changing non-main properties like the \"alt\" won't trigger an update, implemented in this issue here: <span class=\"project-issue-issue-link project-issue-status-info project-issue-status-7\"><a href=\"/project/drupal/issues/3192059\" title=\"Status: Closed (fixed)\">#3192059: Use the source field main property to determine if the source field has changed</a></span></p>\n<p>By doing this, we are going against that requirement! However, looking into and focus on the related issue here:<span class=\"project-issue-issue-link project-issue-status-info project-issue-status-8\"><a href=\"/project/drupal/issues/2983456\" title=\"Status: Needs review\">#2983456: Expose triggering update of media metadata + thumbnail to end users</a></span> would bring us closer to a more robust solution. I would say let's focus on that, since we have a workaround in <a href=\"#comment-14683685\" rel=\"nofollow\">#8</a> for the meantime. </p>",
+          "body_html": "<p>The patch fails because there is a specific assertion in the test to ensure that changing non-main properties like the \"alt\" won't trigger an update, implemented in this issue here: <span class=\"project-issue-issue-link project-issue-status-info project-issue-status-7\"><a href=\"/project/drupal/issues/3192059\" title=\"Status: Closed (fixed)\">#3192059: Use the source field main property to determine if the source field has changed</a></span></p>\n<p>By doing this, we are going against that requirement! However, looking into and focus on the related issue here:<span class=\"project-issue-issue-link project-issue-status-info project-issue-status-13\"><a href=\"/project/drupal/issues/2983456\" title=\"Status: Needs work\">#2983456: Expose triggering update of media metadata + thumbnail to end users</a></span> would bring us closer to a more robust solution. I would say let's focus on that, since we have a workaround in <a href=\"#comment-14683685\" rel=\"nofollow\">#8</a> for the meantime. </p>",
           "body_text": "The patch fails because there is a specific assertion in the test to ensure that changing non-main properties like the \"alt\" won't trigger an update, implemented in this issue here: #3192059: Use the source field main property to determine if the source field has changed\nBy doing this, we are going against that requirement! However, looking into and focus on the related issue here:#2983456: Expose triggering update of media metadata + thumbnail to end users would bring us closer to a more robust solution. I would say let's focus on that, since we have a workaround in #8 for the meantime.",
           "machine_generated": false,
-          "content_hash": "dc1ba96799b4329c76032b8fc3c08b1bb375cb097e5d252c780a8695fea90516"
+          "content_hash": "1873c27298e669266cf4ec55997c1d06cd594278abd29afbfcf6bcbb6f09825e"
         },
         {
           "id": "15029819",
@@ -13485,10 +13485,10 @@
           "author_id": "3573206",
           "author_url": "https://www.drupal.org/user/3573206",
           "created_at": "2026-05-12T11:08:13Z",
-          "body_html": "<p>Added change records and updated the issue summary.</p>\n<p>Also attached a patch that's <a href=\"https://www.drupal.org/files/issues/2026-04-15/2983456-media_update_metadata-11.3.x-172.diff\" rel=\"nofollow\">compatible with</a> <span class=\"project-issue-issue-link project-issue-status-info project-issue-status-8\"><a href=\"/project/drupal/issues/2983456\" title=\"Status: Needs review\">#2983456: Expose triggering update of media metadata + thumbnail to end users</a></span>.</p>",
+          "body_html": "<p>Added change records and updated the issue summary.</p>\n<p>Also attached a patch that's <a href=\"https://www.drupal.org/files/issues/2026-04-15/2983456-media_update_metadata-11.3.x-172.diff\" rel=\"nofollow\">compatible with</a> <span class=\"project-issue-issue-link project-issue-status-info project-issue-status-13\"><a href=\"/project/drupal/issues/2983456\" title=\"Status: Needs work\">#2983456: Expose triggering update of media metadata + thumbnail to end users</a></span>.</p>",
           "body_text": "Added change records and updated the issue summary.\nAlso attached a patch that's compatible with #2983456: Expose triggering update of media metadata + thumbnail to end users.",
           "machine_generated": false,
-          "content_hash": "087efe44e229c56c20af43aa0a5ba77b54cc739825c3afd37ec5f0bee0033574"
+          "content_hash": "f04ff8e3f230dc315ebbf0aad0f33b4e3f11956d62c12f2fc1bdac0f6b441c78"
         },
         {
           "id": "16584228",
@@ -13640,10 +13640,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:47:09Z",
+        "retrieved_at": "2026-12-15T10:28:50Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3232414",
-        "content_hash": "addaeff648024a7adcf7cd1fb0cec31c2591f93e6528e516cd8c3e70268de22c",
-        "raw_ref": "private-evidence/raw/3232414-20261208T024709Z.json"
+        "content_hash": "b65b869f4cf0f674d6b1399079ed88f91162e377322ad76c3b6302c0c6d160a8",
+        "raw_ref": "private-evidence/raw/3232414-20261215T102850Z.json"
       }
     },
     {
@@ -13762,10 +13762,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:50:20Z",
+        "retrieved_at": "2026-12-15T10:31:08Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3293673",
         "content_hash": "071be278a7d85fa0d7c3a704232c62ee53f6e2b09656d13de114e3d427537b4d",
-        "raw_ref": "private-evidence/raw/3293673-20261208T025020Z.json"
+        "raw_ref": "private-evidence/raw/3293673-20261215T103108Z.json"
       }
     },
     {
@@ -13881,10 +13881,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:49:43Z",
+        "retrieved_at": "2026-12-15T10:30:43Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/3393367",
         "content_hash": "9f3978a6c79944f73570bf414362b02cd174ea4ea4a8986e8d6bc8e5d389189c",
-        "raw_ref": "private-evidence/raw/3393367-20261208T024943Z.json"
+        "raw_ref": "private-evidence/raw/3393367-20261215T103043Z.json"
       }
     },
     {
@@ -14778,16 +14778,16 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.16.3",
-        "retrieved_at": "2026-12-08T02:47:50Z",
+        "retrieved_at": "2026-12-15T10:29:22Z",
         "source_url": "https://www.drupal.org/project/drupal/issues/893530",
         "content_hash": "e70506f15308c0c6799de6bc5eadda24becac258a7ace8f33e34492c51cc4a84",
-        "raw_ref": "private-evidence/raw/893530-20261208T024750Z.json"
+        "raw_ref": "private-evidence/raw/893530-20261215T102922Z.json"
       }
     }
   ],
   "summary": {
     "requested": 31,
-    "retrieved_at": "2026-12-08T02:50:32Z",
+    "retrieved_at": "2026-12-15T10:31:17Z",
     "collected": 31,
     "cached": 0,
     "reused": 0,
@@ -14818,5 +14818,5 @@
   },
   "manifest_digest": "e8f54003ff784f82760215d2b40e9b7d462c9012e9dacf7558e913395b8bdae0",
   "digest_scope": "sha256 over this artifact excluding generated_at and evidence_digest",
-  "evidence_digest": "7e0a1b1f312b0751559fa6ef0b00dca0f77b7674e8255fcfeee0cb68051a9b0c"
+  "evidence_digest": "93d8d918eeeba1afe4a64c974b2a08402a69ea2d490c9be1e1ed4ddcd3700d0a"
 }
