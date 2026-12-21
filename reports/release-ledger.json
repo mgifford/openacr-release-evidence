@@ -2,8 +2,8 @@
   "schema_version": "0.2.0",
   "artifact_type": "drupal-release-transition-ledger",
   "disclaimer": "Closed-fixed issue ledger only. It does not change active-issue ACR results.",
-  "generated_at": "2026-12-15T10:32:55Z",
-  "since": "2026-06-18T10:31:54Z",
+  "generated_at": "2026-12-21T21:31:42Z",
+  "since": "2026-06-24T21:30:42Z",
   "target_order": [
     "drupal-core-10.6.21",
     "drupal-core-11.4.12",
@@ -40,8 +40,8 @@
   ],
   "release_notes": "https://www.drupal.org/project/drupal/releases",
   "summary": {
-    "issues": 27,
-    "included": 23,
+    "issues": 29,
+    "included": 25,
     "not-included": 0,
     "not-established": 3,
     "removed": 1
@@ -1791,6 +1791,144 @@
       },
       "included_in": [
         "drupal-core-11.4.12",
+        "drupal-core-main"
+      ],
+      "backport_state": "included"
+    },
+    {
+      "issue_id": "drupal:3636143",
+      "source_id": "3636143",
+      "source_url": "https://www.drupal.org/node/3636143",
+      "title": "[regression] The toggle button border in the navigation sidebar has a too low color contrast in light mode",
+      "component": "Admin theme",
+      "closed_at": "2026-12-18T00:15:02Z",
+      "commits": [
+        {
+          "sha": "debcfa919f671e9a2e6f3d9b2081e78fcc450392",
+          "title": "fix: #3636143 [regression] The toggle button border in the navigation sidebar has a too low color contrast in light mode",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "11.5.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "b3bb54861b2b76814afc0d439546b362e8a725ec",
+          "title": "fix: #3636143 [regression] The toggle button border in the navigation sidebar has a too low color contrast in light mode",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "11.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "1f8c04345cefae6b368ee2e690115366e199ce71",
+          "title": "fix: #3636143 [regression] The toggle button border in the navigation sidebar has a too low color contrast in light mode",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "12.0.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "3cf3fb0a456f6cc8f8dd9e37744f1d2503a379ce",
+          "title": "fix: #3636143 [regression] The toggle button border in the navigation sidebar has a too low color contrast in light mode",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "main"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": true
+          }
+        }
+      ],
+      "targets": {
+        "drupal-core-10.6.21": "not-included",
+        "drupal-core-11.4.12": "not-included",
+        "drupal-core-12.0.0-alpha1": "not-included",
+        "drupal-core-12.0.0-beta2": "not-included",
+        "drupal-core-main": "included"
+      },
+      "included_in": [
+        "drupal-core-main"
+      ],
+      "backport_state": "included"
+    },
+    {
+      "issue_id": "drupal:3637273",
+      "source_id": "3637273",
+      "source_url": "https://www.drupal.org/node/3637273",
+      "title": "The background of long text fields is white for basic and full HTML text formats in dark mode",
+      "component": "Admin theme",
+      "closed_at": "2026-12-16T16:40:03Z",
+      "commits": [
+        {
+          "sha": "d95ddf8a8c41c97bdaaa02c391f89479da7d039f",
+          "title": "fix: #3637273 The background of long text fields is white for basic and full HTML text formats in dark mode",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "12.0.x"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": false
+          }
+        },
+        {
+          "sha": "54f8838c76386db2f6e1cdeb708f4141f29521c1",
+          "title": "fix: #3637273 The background of long text fields is white for basic and full HTML text formats in dark mode",
+          "web_url": null,
+          "tags": [],
+          "branches": [
+            "main"
+          ],
+          "targets": {
+            "drupal-core-10.6.21": false,
+            "drupal-core-11.4.12": false,
+            "drupal-core-12.0.0-alpha1": false,
+            "drupal-core-12.0.0-beta2": false,
+            "drupal-core-main": true
+          }
+        }
+      ],
+      "targets": {
+        "drupal-core-10.6.21": "not-included",
+        "drupal-core-11.4.12": "not-included",
+        "drupal-core-12.0.0-alpha1": "not-included",
+        "drupal-core-12.0.0-beta2": "not-included",
+        "drupal-core-main": "included"
+      },
+      "included_in": [
         "drupal-core-main"
       ],
       "backport_state": "included"
