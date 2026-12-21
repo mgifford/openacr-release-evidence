@@ -2,19 +2,19 @@
   "schema_version": "0.2.0",
   "artifact_type": "issue-component-provenance",
   "disclaimer": "Source-code association from public merge-request file paths. This is not release applicability, a reproduction or a conformance result.",
-  "generated_at": "2026-12-10T03:25:12Z",
+  "generated_at": "2026-12-15T10:31:18Z",
   "method": "GitLab merge-request changes API; only public core/ file paths are retained. Associations ignore test-only paths so a test edit does not assign the issue to every module it touches. Raw diffs and file contents are not stored.",
   "sources": {
-    "collection_digest": "5e55ae212730bbda7eae48cd5a628d949c1e11ba074573b5bdd32495692dfd6b",
+    "collection_digest": "73a5e282a75bfb1a07de26adcaa1d30a53c9d39b0f9a8add17dac4c628a66785",
     "gitlab_project": "https://git.drupalcode.org/project/drupal"
   },
   "summary": {
-    "issues_with_merge_requests": 52,
-    "merge_requests": 73,
-    "issues_with_changed_paths": 52,
+    "issues_with_merge_requests": 55,
+    "merge_requests": 77,
+    "issues_with_changed_paths": 55,
     "by_level": {
       "strong-candidate": 5,
-      "verified-source-code": 47
+      "verified-source-code": 50
     },
     "errors": [],
     "levels": [
@@ -37,7 +37,7 @@
           "state": "opened",
           "title": "Issue #2279111: consolidate and expand non-labelable label handling",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16464",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormPreprocess.php",
             "core/lib/Drupal/Core/Render/Element/Item.php",
@@ -62,7 +62,7 @@
           "state": "opened",
           "title": "Do not use label elements in item render elements",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16441",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormPreprocess.php",
             "core/lib/Drupal/Core/Render/Element/Item.php",
@@ -278,7 +278,7 @@
           "state": "opened",
           "title": "Issue #953034: Add render visibility resolver and pre-computed region visibility",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17049",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/system/css/system.admin.css",
             "core/modules/system/src/Form/ModulesListForm.php",
@@ -386,7 +386,7 @@
           "state": "opened",
           "title": "support for #states for managed_file",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/7305",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/misc/states.js",
             "core/modules/file/src/Element/ManagedFile.php",
@@ -490,7 +490,7 @@
           "state": "opened",
           "title": "Resolve #2848307 \"Table inline errors\"",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17981",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/inline_form_errors/src/FormErrorHandler.php",
             "core/modules/inline_form_errors/src/Hook/InlineFormErrorsThemeHooks.php",
@@ -513,7 +513,7 @@
           "state": "opened",
           "title": "Resolve #2848307 \"Inline errors not\"",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16355",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/inline_form_errors/src/FormErrorHandler.php",
             "core/modules/inline_form_errors/tests/src/Unit/FormErrorHandlerTest.php"
@@ -627,7 +627,7 @@
           "state": "opened",
           "title": "Issue #2921627 by duaelfr, sutharsan, vsujeetkumar, ranjith_kumar_k_u,...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/15924",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormBuilder.php",
             "core/lib/Drupal/Core/Render/Element/FormElementBase.php",
@@ -651,7 +651,7 @@
           "state": "closed",
           "title": "Issue #2921627 by duaelfr, sutharsan, vsujeetkumar, ranjith_kumar_k_u,...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/12981",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/misc/states.js",
             "core/modules/datetime/tests/src/Functional/DateTimeFieldTest.php",
@@ -890,7 +890,7 @@
           "state": "opened",
           "title": "Issue #2942404: Add a consolidated System messages landmark",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17968",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/misc/message.js",
             "core/modules/big_pipe/tests/modules/big_pipe_test/src/BigPipePlaceholderTestCases.php",
@@ -913,7 +913,7 @@
           "state": "opened",
           "title": "2942404 Messages should have role=status instead of role=contentinfo",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/6112",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/big_pipe/tests/modules/big_pipe_test/src/BigPipePlaceholderTestCases.php",
             "core/modules/big_pipe/tests/src/Functional/BigPipeTest.php",
@@ -934,7 +934,7 @@
           "state": "opened",
           "title": "Messages should have role=status instead of role=contentinfo",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/6058",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/big_pipe/tests/modules/big_pipe_test/src/BigPipePlaceholderTestCases.php",
             "core/modules/big_pipe/tests/src/FunctionalJavascript/BigPipeRegressionTest.php",
@@ -1169,7 +1169,7 @@
           "state": "opened",
           "title": "feat: #2951317 Radios element missing required attribute",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/15536",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormPreprocess.php",
             "core/lib/Drupal/Core/Render/Element/Radios.php",
@@ -1188,7 +1188,7 @@
           "state": "opened",
           "title": "Issue #2951317: Radios element missing \"required\" attribute",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/7341",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormPreprocess.php",
             "core/lib/Drupal/Core/Render/Element/Radios.php",
@@ -1206,7 +1206,7 @@
           "state": "opened",
           "title": "Issue #2951317: Radios element missing \"required\" attribute",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/3092",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Render/Element/Radios.php",
             "core/modules/system/tests/modules/form_test/form_test.routing.yml",
@@ -1312,7 +1312,7 @@
           "state": "opened",
           "title": "Convey AJAX progress messages to assistive technology. - #2973140",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/4913",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/core.libraries.yml",
             "core/misc/ajax.js",
@@ -1423,7 +1423,7 @@
           "state": "closed",
           "title": "#144",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/8529",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/media/config/install/system.action.media_update_metadata.yml",
             "core/modules/media/config/schema/media.schema.yml",
@@ -1448,7 +1448,7 @@
           "state": "opened",
           "title": "Issue #2983456: Expose triggering update of media metadata + thumbnail to end users",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/3037",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/.phpstan-baseline.php",
             "core/modules/media/config/optional/system.action.media_update_metadata.yml",
@@ -1650,7 +1650,7 @@
           "state": "closed",
           "title": "Issue #3056714: Provide a FieldType and FieldWidget to represent a WebVTT file for the HTML track element",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/2443",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/misc/cspell/dictionary.txt",
             "core/modules/file/config/schema/file.schema.yml",
@@ -1668,7 +1668,7 @@
           "state": "closed",
           "title": "Issue #3056714: Provide a FieldType and FieldWidget to represent a WebVTT file for the HTML track element",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/725",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/file/file.module",
             "core/modules/file/src/Plugin/Field/FieldFormatter/FileMediaFormatterBase.php",
@@ -1809,7 +1809,7 @@
           "state": "opened",
           "title": "Issue #3338664: Automated Axe tests in PHPUnit",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/11075",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/navigation/tests/src/FunctionalJavascript/AccessibilityTest.php",
             "core/modules/navigation/tests/src/Nightwatch/Tests/a11yTest.js",
@@ -1833,7 +1833,7 @@
           "state": "closed",
           "title": "Issue #3338664: Automated A11y tests in PHPUnit",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/3371",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/package.json",
             "core/tests/Drupal/Tests/AxeCoreTestTrait.php",
@@ -1930,7 +1930,7 @@
           "state": "opened",
           "title": "Update pager ellipsis aria attributes",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/5245",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/system/templates/pager.html.twig",
             "core/modules/system/tests/modules/pager_test/pager_test.info.yml",
@@ -2054,7 +2054,7 @@
           "state": "opened",
           "title": "#3354876: Media thumbnail formatter alt & title fix.",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16410",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/media/src/Plugin/Field/FieldFormatter/MediaThumbnailFormatter.php",
             "core/modules/media/tests/src/Kernel/MediaThumbnailFormatterTest.php"
@@ -2065,7 +2065,7 @@
           "state": "closed",
           "title": "Issue #3354876: Media Thumbnail Formatter: alt and title null after upgrade D9",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/4291",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/media/src/Plugin/Field/FieldFormatter/MediaThumbnailFormatter.php"
           ]
@@ -2180,7 +2180,7 @@
           "state": "opened",
           "title": "Issue #3415961: [drupalMedia] Using the Insert Media button causes the window...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/12348",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/ckeditor5/tests/src/FunctionalJavascript/MediaLibraryTest.php",
             "core/modules/media_library/src/Plugin/views/field/MediaLibrarySelectForm.php"
@@ -2327,7 +2327,7 @@
           "state": "opened",
           "title": "Issue #3419891: Expand alternative text field and reset height after cancel",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18019",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/ckeditor5/css/image.css",
             "core/modules/ckeditor5/js/build/drupalImage.js",
@@ -2343,7 +2343,7 @@
           "state": "opened",
           "title": "bug: #3419891 Make the CKEditor 5 image alternative text field wrap and grow",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16984",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/ckeditor5/css/image.css",
             "core/modules/ckeditor5/js/build/drupalImage.js",
@@ -2508,7 +2508,7 @@
           "state": "opened",
           "title": "Issue #3426468: Make the active menu item visually stand out more",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/8446",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/navigation/css/base/variables.css",
             "core/modules/navigation/css/base/variables.pcss.css",
@@ -2632,6 +2632,272 @@
       "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
     },
     {
+      "issue_id": "drupal:3426798",
+      "source_url": "https://www.drupal.org/project/drupal/issues/3426798",
+      "title": "CKEditor 5 text area doesn't have appropriate aria-label for screen reader",
+      "tracker_component": "ckeditor5.module",
+      "merge_requests": [
+        {
+          "iid": 7170,
+          "state": "opened",
+          "title": "Issue #3426798: CKEditor5 text area doesn't have appropriate aria-label for screen reader",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/7170",
+          "retrieved_at": "2026-12-15T10:31:18Z",
+          "changed_paths": [
+            "core/modules/ckeditor5/js/ckeditor5.js",
+            "core/modules/ckeditor5/tests/src/FunctionalJavascript/CKEditor5Test.php"
+          ]
+        },
+        {
+          "iid": 6983,
+          "state": "closed",
+          "title": "Issue #3426798: CKEditor5 text area doesn't have appropriate aria-label for screen reader",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/6983",
+          "retrieved_at": "2026-12-15T10:31:18Z",
+          "changed_paths": [
+            "core/.phpstan-baseline.php",
+            "core/assets/scaffold/files/gitattributes",
+            "core/lib/Drupal/Component/Annotation/Doctrine/StaticReflectionParser.php",
+            "core/lib/Drupal/Core/Form/FormBuilder.php",
+            "core/lib/Drupal/Core/Queue/QueueDatabaseFactory.php",
+            "core/lib/Drupal/Core/Queue/QueueFactoryInterface.php",
+            "core/lib/Drupal/Core/Validation/Plugin/Validation/Constraint/UniqueFieldValueValidator.php",
+            "core/misc/details.js",
+            "core/modules/ckeditor5/css/editor.css",
+            "core/modules/ckeditor5/css/essentials.admin.css",
+            "core/modules/ckeditor5/css/language.admin.css",
+            "core/modules/ckeditor5/css/style.admin.css",
+            "core/modules/ckeditor5/js/ckeditor5.js",
+            "core/modules/ckeditor5/tests/src/FunctionalJavascript/CKEditor5Test.php",
+            "core/modules/content_translation/content_translation.admin.js",
+            "core/modules/content_translation/tests/src/FunctionalJavascript/ContentTranslationConfigUITest.php",
+            "core/modules/language/tests/src/Unit/Plugin/LanguageNegotiation/LanguageNegotiationContentEntityTest.php",
+            "core/modules/layout_builder/src/Plugin/Layout/MultiWidthLayoutBase.php",
+            "core/modules/media_library/tests/src/Unit/MediaLibrarySelectFormTest.php",
+            "core/modules/system/tests/modules/form_test/form_test.routing.yml",
+            "core/modules/system/tests/modules/form_test/src/Form/FormTestDetailsContainsRequiredTextfieldForm.php",
+            "core/modules/system/tests/src/Functional/Theme/NodeTitleTestBase.php",
+            "core/modules/toolbar/js/toolbar.anti-flicker.js",
+            "core/modules/workspaces/src/WorkspaceListBuilder.php",
+            "core/modules/workspaces/tests/src/Functional/WorkspaceTest.php",
+            "core/package.json",
+            "core/phpcs.xml.dist",
+            "core/phpstan-baseline.neon",
+            "core/phpstan.neon.dist",
+            "core/scripts/dev/commit-code-check.sh",
+            "core/tests/Drupal/FunctionalJavascriptTests/Core/Form/FormGroupingElementsTest.php",
+            "core/tests/Drupal/KernelTests/Core/Validation/UniqueValuesConstraintValidatorTest.php",
+            "core/tests/Drupal/Tests/Component/Annotation/Doctrine/Fixtures/Attribute/Nonexistent.php",
+            "core/tests/Drupal/Tests/Component/Annotation/Doctrine/Fixtures/ExtraAttributes/ExampleAttribute.php",
+            "core/tests/Drupal/Tests/Component/Annotation/Doctrine/Fixtures/ExtraAttributes/ExampleParentAttribute.php",
+            "core/tests/Drupal/Tests/Component/Annotation/Doctrine/StaticReflectionParserTest.php",
+            "core/tests/Drupal/Tests/Composer/Plugin/Scaffold/Functional/ManageGitIgnoreTest.php",
+            "core/tests/Drupal/Tests/Core/Logger/LoggerChannelTest.php",
+            "core/tests/Drupal/Tests/Core/Routing/ContentTypeHeaderMatcherTest.php",
+            "core/tests/Drupal/Tests/Core/StackMiddleware/NegotiationMiddlewareTest.php",
+            "core/themes/claro/css/components/tableselect.css",
+            "core/themes/claro/css/components/tableselect.pcss.css",
+            "core/themes/claro/tests/src/Functional/NodeTitleTest.php",
+            "core/themes/olivero/templates/content/page-title.html.twig",
+            "core/themes/olivero/tests/src/Functional/NodeTitleTest.php"
+          ]
+        }
+      ],
+      "changed_paths": [
+        "core/.phpstan-baseline.php",
+        "core/assets/scaffold/files/gitattributes",
+        "core/lib/Drupal/Component/Annotation/Doctrine/StaticReflectionParser.php",
+        "core/lib/Drupal/Core/Form/FormBuilder.php",
+        "core/lib/Drupal/Core/Queue/QueueDatabaseFactory.php",
+        "core/lib/Drupal/Core/Queue/QueueFactoryInterface.php",
+        "core/lib/Drupal/Core/Validation/Plugin/Validation/Constraint/UniqueFieldValueValidator.php",
+        "core/misc/details.js",
+        "core/modules/ckeditor5/css/editor.css",
+        "core/modules/ckeditor5/css/essentials.admin.css",
+        "core/modules/ckeditor5/css/language.admin.css",
+        "core/modules/ckeditor5/css/style.admin.css",
+        "core/modules/ckeditor5/js/ckeditor5.js",
+        "core/modules/ckeditor5/tests/src/FunctionalJavascript/CKEditor5Test.php",
+        "core/modules/content_translation/content_translation.admin.js",
+        "core/modules/content_translation/tests/src/FunctionalJavascript/ContentTranslationConfigUITest.php",
+        "core/modules/language/tests/src/Unit/Plugin/LanguageNegotiation/LanguageNegotiationContentEntityTest.php",
+        "core/modules/layout_builder/src/Plugin/Layout/MultiWidthLayoutBase.php",
+        "core/modules/media_library/tests/src/Unit/MediaLibrarySelectFormTest.php",
+        "core/modules/system/tests/modules/form_test/form_test.routing.yml",
+        "core/modules/system/tests/modules/form_test/src/Form/FormTestDetailsContainsRequiredTextfieldForm.php",
+        "core/modules/system/tests/src/Functional/Theme/NodeTitleTestBase.php",
+        "core/modules/toolbar/js/toolbar.anti-flicker.js",
+        "core/modules/workspaces/src/WorkspaceListBuilder.php",
+        "core/modules/workspaces/tests/src/Functional/WorkspaceTest.php",
+        "core/package.json",
+        "core/phpcs.xml.dist",
+        "core/phpstan-baseline.neon",
+        "core/phpstan.neon.dist",
+        "core/scripts/dev/commit-code-check.sh",
+        "core/tests/Drupal/FunctionalJavascriptTests/Core/Form/FormGroupingElementsTest.php",
+        "core/tests/Drupal/KernelTests/Core/Validation/UniqueValuesConstraintValidatorTest.php",
+        "core/tests/Drupal/Tests/Component/Annotation/Doctrine/Fixtures/Attribute/Nonexistent.php",
+        "core/tests/Drupal/Tests/Component/Annotation/Doctrine/Fixtures/ExtraAttributes/ExampleAttribute.php",
+        "core/tests/Drupal/Tests/Component/Annotation/Doctrine/Fixtures/ExtraAttributes/ExampleParentAttribute.php",
+        "core/tests/Drupal/Tests/Component/Annotation/Doctrine/StaticReflectionParserTest.php",
+        "core/tests/Drupal/Tests/Composer/Plugin/Scaffold/Functional/ManageGitIgnoreTest.php",
+        "core/tests/Drupal/Tests/Core/Logger/LoggerChannelTest.php",
+        "core/tests/Drupal/Tests/Core/Routing/ContentTypeHeaderMatcherTest.php",
+        "core/tests/Drupal/Tests/Core/StackMiddleware/NegotiationMiddlewareTest.php",
+        "core/themes/claro/css/components/tableselect.css",
+        "core/themes/claro/css/components/tableselect.pcss.css",
+        "core/themes/claro/tests/src/Functional/NodeTitleTest.php",
+        "core/themes/olivero/templates/content/page-title.html.twig",
+        "core/themes/olivero/tests/src/Functional/NodeTitleTest.php"
+      ],
+      "associations": [
+        {
+          "type": "module",
+          "component": "ckeditor5",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/modules/ckeditor5/css/editor.css",
+            "path:core/modules/ckeditor5/css/essentials.admin.css",
+            "path:core/modules/ckeditor5/css/language.admin.css",
+            "path:core/modules/ckeditor5/css/style.admin.css",
+            "path:core/modules/ckeditor5/js/ckeditor5.js",
+            "description:ckeditor5"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "content_translation",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/modules/content_translation/content_translation.admin.js"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "module",
+          "component": "editor",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:editor"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "field",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:field"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "layout_builder",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/modules/layout_builder/src/Plugin/Layout/MultiWidthLayoutBase.php"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "text",
+          "level": "strong-candidate",
+          "basis": "title-mention",
+          "evidence": [
+            "title:text"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "toolbar",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/modules/toolbar/js/toolbar.anti-flicker.js"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "module",
+          "component": "user",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:user"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "workspaces",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/modules/workspaces/src/WorkspaceListBuilder.php"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "claro",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/claro/css/components/tableselect.css",
+            "path:core/themes/claro/css/components/tableselect.pcss.css"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "olivero",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/olivero/templates/content/page-title.html.twig"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        }
+      ],
+      "primary": {
+        "type": "module",
+        "component": "ckeditor5",
+        "level": "verified-source-code",
+        "basis": "changed-path",
+        "evidence": [
+          "path:core/modules/ckeditor5/css/editor.css",
+          "path:core/modules/ckeditor5/css/essentials.admin.css",
+          "path:core/modules/ckeditor5/css/language.admin.css",
+          "path:core/modules/ckeditor5/css/style.admin.css",
+          "path:core/modules/ckeditor5/js/ckeditor5.js",
+          "description:ckeditor5"
+        ]
+      },
+      "multiple": true,
+      "level": "verified-source-code",
+      "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
+    },
+    {
       "issue_id": "drupal:3459246",
       "source_url": "https://www.drupal.org/project/drupal/issues/3459246",
       "title": "Add a '#select_all' option for checkboxes element",
@@ -2642,7 +2908,7 @@
           "state": "opened",
           "title": "Issue #3459246: Add a '#selectall' option for checkboxes element",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/8985",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/config/schema/core.entity.schema.yml",
             "core/core.libraries.yml",
@@ -2664,7 +2930,7 @@
           "state": "opened",
           "title": "Issue #3459246: Add a '#selectall' option for checkboxes element",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/8678",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/core.libraries.yml",
             "core/lib/Drupal/Core/Render/Element/Checkboxes.php",
@@ -2763,7 +3029,7 @@
           "state": "opened",
           "title": "Issue #3466040: Fix modal resizing with observer lifecycle management",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18014",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/misc/dialog/dialog.position.js",
             "core/modules/system/tests/modules/dialog_renderer_test/dialog_renderer_test.routing.yml",
@@ -2776,7 +3042,7 @@
           "state": "opened",
           "title": "Issue #3466040: Dialog button/inputs not visible when open details element",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/9088",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/misc/dialog/dialog.position.js",
             "core/modules/system/tests/modules/dialog_renderer_test/dialog_renderer_test.routing.yml",
@@ -2861,7 +3127,7 @@
           "state": "closed",
           "title": "Draft: [#3517033] feat: Add a style utility API. Style definition class. Style plugin...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17481",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/assets/schemas/v1/style.schema.json",
             "core/core.services.yml",
@@ -2929,7 +3195,7 @@
           "state": "closed",
           "title": "Draft: [#3517033] feat: Add a style utility API. Style definition class. Style plugin...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/13379",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/assets/schemas/v1/style.schema.json",
             "core/core.services.yml",
@@ -3265,7 +3531,7 @@
           "state": "opened",
           "title": "Issue #3530304: Views exposed forms should use SEARCH html element or aria role = search",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/12401",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/search/src/Form/SearchBlockForm.php",
             "core/modules/search/src/Form/SearchPageForm.php"
@@ -3339,7 +3605,7 @@
           "state": "opened",
           "title": "Resolve #3534229 \"Ckeditor config buttons\"",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18007",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/ckeditor5/css/alignment.admin.css",
             "core/modules/ckeditor5/css/basic.admin.css",
@@ -3499,7 +3765,7 @@
           "state": "opened",
           "title": "Resolve #3545814 \"Numeric filter value field missing name\"",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/13201",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/views/src/Plugin/views/filter/FilterPluginBase.php",
             "core/modules/views/src/Plugin/views/filter/NumericFilter.php",
@@ -3599,7 +3865,7 @@
           "state": "opened",
           "title": "Use Attribute ID",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16520",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/inline_form_errors/src/FormErrorHandler.php",
             "core/modules/inline_form_errors/tests/src/Unit/FormErrorHandlerTest.php"
@@ -3610,7 +3876,7 @@
           "state": "closed",
           "title": "Issue #3557245 by gease: Use $form_element['#attributes']['id] instead of...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/13771",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/inline_form_errors/src/FormErrorHandler.php"
           ]
@@ -3725,7 +3991,7 @@
           "state": "opened",
           "title": "First work.",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17498",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/tables.css",
             "core/themes/default_admin/css/components/tables.pcss.css",
@@ -3853,7 +4119,7 @@
           "state": "opened",
           "title": "Fix NavigationUserBlockTest test",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17640",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/.phpstan-baseline.php",
             "core/modules/navigation/src/Hook/NavigationHooks.php",
@@ -3970,7 +4236,7 @@
           "state": "opened",
           "title": "Issue #3594809: Use standard checkboxes in Default Admin",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17995",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/profiles/demo_umami/tests/src/FunctionalJavascript/MultipleRequestsPerformanceTestAssertions/umamiNodeAddEditor.yml",
             "core/profiles/standard/tests/src/FunctionalJavascript/StandardPerformanceTestAssertions/testAdmin.yml",
@@ -3984,7 +4250,7 @@
           "state": "opened",
           "title": "removing checkbox toggle",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16770",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/form--checkbox-toggle.css",
             "core/themes/default_admin/css/components/form--checkbox-toggle.pcss.css",
@@ -4084,7 +4350,7 @@
           "state": "opened",
           "title": "Implement dark-mode (color-scheme) settings per user",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16432",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/core.services.yml",
             "core/lib/Drupal/Core/EventSubscriber/ColorSchemeCookieSubscriber.php",
@@ -4378,7 +4644,7 @@
           "state": "opened",
           "title": "Issue #3611419: Start the accessible name of Media Library tabs with the visible label",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17996",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/ckeditor5/tests/src/FunctionalJavascript/MediaLibraryTest.php",
             "core/modules/media_library/js/media_library.ui.js",
@@ -4500,7 +4766,7 @@
           "state": "opened",
           "title": "fix: #3611425 Navigation admin \"Extend\" button has hidden text before menu title",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17335",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/navigation/components/toolbar-button/toolbar-button.twig",
             "core/modules/navigation/templates/navigation-menu.html.twig",
@@ -4598,7 +4864,7 @@
           "state": "opened",
           "title": "fix: #3611428 Add distinguishable aria-labels to Edit links on the comment admin page",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17989",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/comment/src/Form/CommentAdminOverview.php",
             "core/modules/comment/tests/src/Functional/CommentAdminTest.php"
@@ -4725,7 +4991,7 @@
           "state": "opened",
           "title": "Issue #3614747: Attach item list styles when the inline form errors summary is shown",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17931",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/inline_form_errors/templates/inline-form-errors-summary.html.twig",
             "core/modules/inline_form_errors/tests/src/Functional/FormErrorHandlerFileUploadTest.php"
@@ -4795,7 +5061,7 @@
           "state": "opened",
           "title": "Issue #3619127: Open sidebar for error links using native JavaScript",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18016",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/migration/js/sidebar.js",
             "core/themes/default_admin/tests/src/FunctionalJavascript/AdminInlineFormErrorsTest.php"
@@ -4806,7 +5072,7 @@
           "state": "opened",
           "title": "Open sidebar when URL fragment changes",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16895",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/default_admin.libraries.yml",
             "core/themes/default_admin/migration/js/sidebar.js",
@@ -4935,7 +5201,7 @@
           "state": "opened",
           "title": "Sidebar toggle fixes",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16911",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/profiles/demo_umami/tests/src/FunctionalJavascript/MultipleRequestsPerformanceTestAssertions/umamiNodeAddEditor.yml",
             "core/themes/default_admin/components/sidebar-toggle/sidebar-toggle.component.yml",
@@ -5143,7 +5409,7 @@
           "state": "opened",
           "title": "Add error indicator to sidebar toggle",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17013",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/sidebar.css",
             "core/themes/default_admin/css/components/sidebar.pcss.css",
@@ -5295,7 +5561,7 @@
           "state": "opened",
           "title": "feat: #3630208 Add a theme setting for sticky action buttons to Default Admin",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17628",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/config/install/default_admin.settings.yml",
             "core/themes/default_admin/config/schema/default_admin.schema.yml",
@@ -5385,7 +5651,7 @@
           "state": "opened",
           "title": "test: #3630425 Add test coverage for the operations column header",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17622",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Field/FieldPreprocess.php",
             "core/modules/field/tests/src/Functional/FormTest.php"
@@ -5396,7 +5662,7 @@
           "state": "opened",
           "title": "fix: #3630425 Multi-value field widget table renders an empty th for the actions column",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17421",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Field/FieldPreprocess.php"
           ]
@@ -5487,7 +5753,7 @@
           "state": "opened",
           "title": "fix: #3633792 Prevent AJAX dialogs from jumping after opening",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17617",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/core.libraries.yml",
             "core/lib/Drupal/Core/Ajax/OpenDialogCommand.php",
@@ -5598,7 +5864,7 @@
           "state": "opened",
           "title": "Issue #3634270: Empty h1 heading from the 'Promoted Content' view",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18198",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/node/config/optional/views.view.promoted_content.yml"
           ]
@@ -5723,7 +5989,7 @@
           "state": "opened",
           "title": "fix: #3635418 Inline form error summary link is broken on textarea/textfield widgets",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17698",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/text/src/Plugin/Field/FieldWidget/TextareaWidget.php",
             "core/modules/text/src/Plugin/Field/FieldWidget/TextfieldWidget.php",
@@ -5843,7 +6109,7 @@
           "state": "opened",
           "title": "Lets try a ✅",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17873",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/settings.css",
             "core/themes/default_admin/css/components/settings.pcss.css"
@@ -5854,7 +6120,7 @@
           "state": "opened",
           "title": "Issue #3636028: Indicate selected accent color",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17724",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/settings.css",
             "core/themes/default_admin/css/components/settings.pcss.css"
@@ -5917,7 +6183,7 @@
           "state": "opened",
           "title": "Issue #3636128: Ensure switch component styling and color contrast meet SC 1.4.11 in Default Admin theme",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17739",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/css/_variables/variables-color-semantic.css",
             "core/themes/default_admin/css/_variables/variables-color-semantic.pcss.css",
@@ -5978,6 +6244,89 @@
       "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
     },
     {
+      "issue_id": "drupal:3636640",
+      "source_url": "https://www.drupal.org/project/drupal/issues/3636640",
+      "title": "Text color on hover has a too low color contrast on the full and mini page component",
+      "tracker_component": "Admin theme",
+      "merge_requests": [
+        {
+          "iid": 17754,
+          "state": "opened",
+          "title": "Issue #3636640: Fix low contrast pager link text on hover in Default Admin",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17754",
+          "retrieved_at": "2026-12-15T10:31:18Z",
+          "changed_paths": [
+            "core/themes/default_admin/css/components/pager.css",
+            "core/themes/default_admin/css/components/pager.pcss.css"
+          ]
+        }
+      ],
+      "changed_paths": [
+        "core/themes/default_admin/css/components/pager.css",
+        "core/themes/default_admin/css/components/pager.pcss.css"
+      ],
+      "associations": [
+        {
+          "type": "module",
+          "component": "text",
+          "level": "strong-candidate",
+          "basis": "title-mention",
+          "evidence": [
+            "title:text"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "user",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:user"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "views",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:views"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "theme",
+          "component": "default_admin",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/default_admin/css/components/pager.css",
+            "path:core/themes/default_admin/css/components/pager.pcss.css"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        }
+      ],
+      "primary": {
+        "type": "theme",
+        "component": "default_admin",
+        "level": "verified-source-code",
+        "basis": "changed-path",
+        "evidence": [
+          "path:core/themes/default_admin/css/components/pager.css",
+          "path:core/themes/default_admin/css/components/pager.pcss.css"
+        ]
+      },
+      "multiple": true,
+      "level": "verified-source-code",
+      "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
+    },
+    {
       "issue_id": "drupal:3636986",
       "source_url": "https://www.drupal.org/project/drupal/issues/3636986",
       "title": "The caret on details elements is invisible on hover and expansion in forced color mode",
@@ -5988,7 +6337,7 @@
           "state": "opened",
           "title": "fix: #3636986 Details caret is invisible on hover and expansion in forced color mode",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18062",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/details.css",
             "core/themes/default_admin/css/components/details.pcss.css"
@@ -6060,7 +6409,7 @@
           "state": "opened",
           "title": "Issue #3636987: Prevent duplicate select carets in forced-colors mode",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18015",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/form--select.css",
             "core/themes/default_admin/css/components/form--select.pcss.css"
@@ -6121,7 +6470,7 @@
           "state": "opened",
           "title": "Issue #3637163: Validate custom accent and focus colors",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17965",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/migration/js/accent.js",
             "core/themes/default_admin/migration/js/settings.js",
@@ -6222,7 +6571,7 @@
           "state": "opened",
           "title": "Using loud color settings for navigation block title to maintain contrast specifications",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17774",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/navigation/css/components/toolbar-block.css",
             "core/modules/navigation/css/components/toolbar-block.pcss.css"
@@ -6233,7 +6582,7 @@
           "state": "closed",
           "title": "changes dark theme text color for contrast specifications",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17773",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/navigation/css/components/toolbar-block.css",
             "core/modules/navigation/css/components/toolbar-block.pcss.css"
@@ -6340,7 +6689,7 @@
           "state": "opened",
           "title": "fix: #3637246 Update the CKEditor 5 toolbar configuration colors to match light and dark modes",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17909",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/ckeditor5/css/toolbar.admin.css"
           ]
@@ -6463,7 +6812,7 @@
           "state": "opened",
           "title": "Issue #3637339: Skip to main content link is not using the selected focus color",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17818",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/skip-link.css",
             "core/themes/default_admin/css/components/skip-link.pcss.css"
@@ -6527,17 +6876,113 @@
       "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
     },
     {
+      "issue_id": "drupal:3641874",
+      "source_url": "https://www.drupal.org/project/drupal/issues/3641874",
+      "title": "The entity moderation form of the content moderation module has no styling in dark mode ",
+      "tracker_component": "Admin theme",
+      "merge_requests": [
+        {
+          "iid": 18220,
+          "state": "opened",
+          "title": "fix: #3641874 Fix the content moderation form background in dark mode",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18220",
+          "retrieved_at": "2026-12-15T10:31:18Z",
+          "changed_paths": [
+            "core/themes/default_admin/css/components/form.css",
+            "core/themes/default_admin/css/components/form.pcss.css"
+          ]
+        }
+      ],
+      "changed_paths": [
+        "core/themes/default_admin/css/components/form.css",
+        "core/themes/default_admin/css/components/form.pcss.css"
+      ],
+      "associations": [
+        {
+          "type": "module",
+          "component": "config",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:config"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "node",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:node"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "user",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:user"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "workflows",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:workflows"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "default_admin",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/default_admin/css/components/form.css",
+            "path:core/themes/default_admin/css/components/form.pcss.css",
+            "description:default_admin"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        }
+      ],
+      "primary": {
+        "type": "theme",
+        "component": "default_admin",
+        "level": "verified-source-code",
+        "basis": "changed-path",
+        "evidence": [
+          "path:core/themes/default_admin/css/components/form.css",
+          "path:core/themes/default_admin/css/components/form.pcss.css",
+          "description:default_admin"
+        ]
+      },
+      "multiple": true,
+      "level": "verified-source-code",
+      "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
+    },
+    {
       "issue_id": "drupal:3642290",
       "source_url": "https://www.drupal.org/project/drupal/issues/3642290",
       "title": "The toggle button on the navigation sidebar has barely visible on hover",
-      "tracker_component": "Admin theme",
+      "tracker_component": "navigation.module",
       "merge_requests": [
         {
           "iid": 18008,
           "state": "opened",
           "title": "add the hover style from the top level menu items to the expand/collapse toggle",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18008",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/navigation/css/components/admin-toolbar.css",
             "core/modules/navigation/css/components/admin-toolbar.pcss.css"
@@ -6622,7 +7067,7 @@
           "state": "opened",
           "title": "Issue #3642292: Improve sticky action progress indicators",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18010",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/more-actions.css",
             "core/themes/default_admin/css/components/more-actions.pcss.css",
@@ -6735,7 +7180,7 @@
           "state": "opened",
           "title": "Issue #3642584: Contextual links button shows HTML entities in its label",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18033",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/contextual/js/contextual.js",
             "core/modules/contextual/tests/src/FunctionalJavascript/ContextualLinksTest.php"
@@ -6873,7 +7318,7 @@
           "state": "opened",
           "title": "Issue #3643847: Improve field selection contrast in Default Admin",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18192",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/modules/field_ui/css/field_ui_add_field.module.css",
             "core/modules/field_ui/css/field_ui_add_field.module.pcss.css",
@@ -6977,7 +7422,7 @@
           "state": "opened",
           "title": "Issue #953034: Add render visibility resolver and pre-computed region visibility",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17047",
-          "retrieved_at": "2026-12-10T03:25:12Z",
+          "retrieved_at": "2026-12-15T10:31:18Z",
           "changed_paths": [
             "core/core.services.yml",
             "core/lib/Drupal/Core/Render/RenderVisibilityResolver.php",
@@ -7098,7 +7543,7 @@
     }
   ],
   "digest_scope": "sha256 over this artifact excluding generated_at and evidence_digest",
-  "evidence_digest": "4df1174107bf079ca9d4fb13c2775014c9ecc5c25e32396aa6366094c19d241c",
+  "evidence_digest": "43046855094e9a9b33431abdec9144eabff02939a145120ae5d0a04ed8a8173e",
   "target": {
     "assessment_id": "drupal-core-12.0.0-beta2",
     "product": "Drupal Core",
