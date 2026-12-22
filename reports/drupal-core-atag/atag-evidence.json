@@ -4,7 +4,7 @@
   "atag_version": "2.0",
   "product": "Drupal Core",
   "release": "11.4.12",
-  "generated_at": "2026-12-15T10:28:15Z",
+  "generated_at": "2026-12-21T21:26:16Z",
   "source": {
     "tag": "atag",
     "tag_tid": "5050",
@@ -28,7 +28,7 @@
     {
       "issue_id": "drupal:1291262",
       "title": "Add 'alt' and 'title' tokenized text options for image formatters, and a 'title' option for the generic file formatter",
-      "url": "https://www.drupal.org/project/drupal/issues/1291262",
+      "url": "https://classic.drupal.org/project/drupal/issues/1291262",
       "component": "image.module",
       "status": "Active",
       "issue_kind": "issue",
@@ -49,7 +49,7 @@
     {
       "issue_id": "drupal:1323338",
       "title": "[meta] Conform to WCAG Success Criterion 3.1.2: Language of Parts",
-      "url": "https://www.drupal.org/project/drupal/issues/1323338",
+      "url": "https://classic.drupal.org/project/drupal/issues/1323338",
       "component": "language system",
       "status": "Active",
       "issue_kind": "meta",
@@ -70,7 +70,7 @@
     {
       "issue_id": "drupal:1899236",
       "title": "Add new Splitbutton render element to eventually replace Dropbutton",
-      "url": "https://www.drupal.org/project/drupal/issues/1899236",
+      "url": "https://classic.drupal.org/project/drupal/issues/1899236",
       "component": "theme system",
       "status": "Needs work",
       "issue_kind": "issue",
@@ -91,7 +91,7 @@
     {
       "issue_id": "drupal:2034909",
       "title": "[meta] Track progress in ATAG 2.0 conformance",
-      "url": "https://www.drupal.org/project/drupal/issues/2034909",
+      "url": "https://classic.drupal.org/project/drupal/issues/2034909",
       "component": "other",
       "status": "Active",
       "issue_kind": "meta",
@@ -112,7 +112,7 @@
     {
       "issue_id": "drupal:2135341",
       "title": "Views should provide a means to add arbitrary attributes (such as aria-* attributes) to a view's wrapping element",
-      "url": "https://www.drupal.org/project/drupal/issues/2135341",
+      "url": "https://classic.drupal.org/project/drupal/issues/2135341",
       "component": "views.module",
       "status": "Active",
       "issue_kind": "issue",
@@ -133,7 +133,7 @@
     {
       "issue_id": "drupal:2145035",
       "title": "Discourage use of duplicate Menu link title & Description in Menu Items",
-      "url": "https://www.drupal.org/project/drupal/issues/2145035",
+      "url": "https://classic.drupal.org/project/drupal/issues/2145035",
       "component": "menu system",
       "status": "Needs work",
       "issue_kind": "issue",
@@ -154,7 +154,7 @@
     {
       "issue_id": "drupal:2305109",
       "title": "Figure/Figcaption for Image Widget",
-      "url": "https://www.drupal.org/project/drupal/issues/2305109",
+      "url": "https://classic.drupal.org/project/drupal/issues/2305109",
       "component": "image system",
       "status": "Needs work",
       "issue_kind": "issue",
@@ -175,7 +175,7 @@
     {
       "issue_id": "drupal:2307279",
       "title": "Restrict options for alternative text",
-      "url": "https://www.drupal.org/project/drupal/issues/2307279",
+      "url": "https://classic.drupal.org/project/drupal/issues/2307279",
       "component": "image system",
       "status": "Active",
       "issue_kind": "issue",
@@ -196,7 +196,7 @@
     {
       "issue_id": "drupal:2307541",
       "title": "Text Filter should prompt for headings on long text",
-      "url": "https://www.drupal.org/project/drupal/issues/2307541",
+      "url": "https://classic.drupal.org/project/drupal/issues/2307541",
       "component": "filter.module",
       "status": "Active",
       "issue_kind": "issue",
@@ -217,7 +217,7 @@
     {
       "issue_id": "drupal:2467827",
       "title": "[META] W3C validation for Drupal Core",
-      "url": "https://www.drupal.org/project/drupal/issues/2467827",
+      "url": "https://classic.drupal.org/project/drupal/issues/2467827",
       "component": "ajax system",
       "status": "Active",
       "issue_kind": "meta",
@@ -238,7 +238,7 @@
     {
       "issue_id": "drupal:2474687",
       "title": "Make it Easier for Views with Images & Links to be Accessible",
-      "url": "https://www.drupal.org/project/drupal/issues/2474687",
+      "url": "https://classic.drupal.org/project/drupal/issues/2474687",
       "component": "views.module",
       "status": "Active",
       "issue_kind": "issue",
@@ -259,7 +259,7 @@
     {
       "issue_id": "drupal:2614950",
       "title": "Add option for visually-hidden block titles",
-      "url": "https://www.drupal.org/project/drupal/issues/2614950",
+      "url": "https://classic.drupal.org/project/drupal/issues/2614950",
       "component": "block.module",
       "status": "Needs work",
       "issue_kind": "issue",
@@ -280,7 +280,7 @@
     {
       "issue_id": "drupal:2698127",
       "title": "Extend site information page to generate a manifest.json file",
-      "url": "https://www.drupal.org/project/drupal/issues/2698127",
+      "url": "https://classic.drupal.org/project/drupal/issues/2698127",
       "component": "base system",
       "status": "Needs work",
       "issue_kind": "issue",
@@ -301,7 +301,7 @@
     {
       "issue_id": "drupal:2731373",
       "title": "[upstream] Include an accessibility tester in CKEditor (axe, Tota11y, HTML Code Sniffer)",
-      "url": "https://www.drupal.org/project/drupal/issues/2731373",
+      "url": "https://classic.drupal.org/project/drupal/issues/2731373",
       "component": "ckeditor5.module",
       "status": "Active",
       "issue_kind": "issue",
@@ -322,7 +322,7 @@
     {
       "issue_id": "drupal:2893640",
       "title": "Modernize ARIA usage, in line with ARIA 1.1 and the ARIA Authoring Practices guide.",
-      "url": "https://www.drupal.org/project/drupal/issues/2893640",
+      "url": "https://classic.drupal.org/project/drupal/issues/2893640",
       "component": "markup",
       "status": "Active",
       "issue_kind": "issue",
@@ -343,7 +343,7 @@
     {
       "issue_id": "drupal:2910102",
       "title": "Improve icon color contrast for WCAG 2.1",
-      "url": "https://www.drupal.org/project/drupal/issues/2910102",
+      "url": "https://classic.drupal.org/project/drupal/issues/2910102",
       "component": "other",
       "status": "Active",
       "issue_kind": "issue",
@@ -364,7 +364,7 @@
     {
       "issue_id": "drupal:2934405",
       "title": "[META] Improve workflows for image alternative text",
-      "url": "https://www.drupal.org/project/drupal/issues/2934405",
+      "url": "https://classic.drupal.org/project/drupal/issues/2934405",
       "component": "image system",
       "status": "Active",
       "issue_kind": "meta",
@@ -385,7 +385,7 @@
     {
       "issue_id": "drupal:3002770",
       "title": "Provide authors with tools to manage transcripts and captions/subtitles for local video and audio",
-      "url": "https://www.drupal.org/project/drupal/issues/3002770",
+      "url": "https://classic.drupal.org/project/drupal/issues/3002770",
       "component": "media system",
       "status": "Active",
       "issue_kind": "issue",
@@ -406,7 +406,7 @@
     {
       "issue_id": "drupal:3037742",
       "title": "The toggle that makes Contextual Links visible at all times might not be sufficiently discoverable",
-      "url": "https://www.drupal.org/project/drupal/issues/3037742",
+      "url": "https://classic.drupal.org/project/drupal/issues/3037742",
       "component": "layout_builder.module",
       "status": "Active",
       "issue_kind": "issue",
@@ -427,7 +427,7 @@
     {
       "issue_id": "drupal:3050928",
       "title": "Allow content authors to define location for long description in CKEditor image plugin",
-      "url": "https://www.drupal.org/project/drupal/issues/3050928",
+      "url": "https://classic.drupal.org/project/drupal/issues/3050928",
       "component": "editor.module",
       "status": "Active",
       "issue_kind": "issue",
@@ -448,7 +448,7 @@
     {
       "issue_id": "drupal:3056714",
       "title": "Provide a FieldType and FieldWidget to represent a WebVTT file for the HTML track element",
-      "url": "https://www.drupal.org/project/drupal/issues/3056714",
+      "url": "https://classic.drupal.org/project/drupal/issues/3056714",
       "component": "file system",
       "status": "Needs work",
       "issue_kind": "issue",
@@ -469,7 +469,7 @@
     {
       "issue_id": "drupal:3083583",
       "title": "[META] Discourage non-inclusive use of the HTML title attribute",
-      "url": "https://www.drupal.org/project/drupal/issues/3083583",
+      "url": "https://classic.drupal.org/project/drupal/issues/3083583",
       "component": "markup",
       "status": "Active",
       "issue_kind": "meta",
@@ -490,7 +490,7 @@
     {
       "issue_id": "drupal:3084011",
       "title": "The source of alt text in embedded image media is not clear",
-      "url": "https://www.drupal.org/project/drupal/issues/3084011",
+      "url": "https://classic.drupal.org/project/drupal/issues/3084011",
       "component": "media system",
       "status": "Active",
       "issue_kind": "issue",
@@ -511,7 +511,7 @@
     {
       "issue_id": "drupal:3171916",
       "title": "Add Help for Image Fields",
-      "url": "https://www.drupal.org/project/drupal/issues/3171916",
+      "url": "https://classic.drupal.org/project/drupal/issues/3171916",
       "component": "image.module",
       "status": "Active",
       "issue_kind": "issue",
@@ -532,7 +532,7 @@
     {
       "issue_id": "drupal:3174111",
       "title": "Automatically enable the language toolbar button on multilingual sites",
-      "url": "https://www.drupal.org/project/drupal/issues/3174111",
+      "url": "https://classic.drupal.org/project/drupal/issues/3174111",
       "component": "language system",
       "status": "Active",
       "issue_kind": "issue",
@@ -553,7 +553,7 @@
     {
       "issue_id": "drupal:3216307",
       "title": "Build in simple page and site-wide accessibility reporting",
-      "url": "https://www.drupal.org/project/drupal/issues/3216307",
+      "url": "https://classic.drupal.org/project/drupal/issues/3216307",
       "component": "base system",
       "status": "Active",
       "issue_kind": "issue",
@@ -574,7 +574,7 @@
     {
       "issue_id": "drupal:3217241",
       "title": "Incorporate simple Plain Language checker for content",
-      "url": "https://www.drupal.org/project/drupal/issues/3217241",
+      "url": "https://classic.drupal.org/project/drupal/issues/3217241",
       "component": "base system",
       "status": "Active",
       "issue_kind": "issue",
@@ -595,7 +595,7 @@
     {
       "issue_id": "drupal:3232414",
       "title": "Image Media thumbnail alt text cannot be changed without reuploading the image",
-      "url": "https://www.drupal.org/project/drupal/issues/3232414",
+      "url": "https://classic.drupal.org/project/drupal/issues/3232414",
       "component": "media system",
       "status": "Needs work",
       "issue_kind": "issue",
@@ -616,7 +616,7 @@
     {
       "issue_id": "drupal:3293673",
       "title": "[ATAG] Text editor should alert user when headings are out of order",
-      "url": "https://www.drupal.org/project/drupal/issues/3293673",
+      "url": "https://classic.drupal.org/project/drupal/issues/3293673",
       "component": "filter.module",
       "status": "Active",
       "issue_kind": "issue",
@@ -637,7 +637,7 @@
     {
       "issue_id": "drupal:3393367",
       "title": "Add a section to the user profile to store accessibility preferences",
-      "url": "https://www.drupal.org/project/drupal/issues/3393367",
+      "url": "https://classic.drupal.org/project/drupal/issues/3393367",
       "component": "user.module",
       "status": "Active",
       "issue_kind": "issue",
@@ -658,7 +658,7 @@
     {
       "issue_id": "drupal:893530",
       "title": "Multi level (multirow) header for table FAPI element",
-      "url": "https://www.drupal.org/project/drupal/issues/893530",
+      "url": "https://classic.drupal.org/project/drupal/issues/893530",
       "component": "theme system",
       "status": "Needs work",
       "issue_kind": "issue",
@@ -679,5 +679,5 @@
   ],
   "review_status": "unreviewed",
   "notes": "ATAG is separate from WCAG/OpenACR. No ATAG conformance values are populated.",
-  "evidence_digest": "4f5b33390954109b8401d15574c04ac6d05d29c2b7033af85528b8ea13da85ae"
+  "evidence_digest": "700e83df772a31407c6104191706d777049c5b841ab7edf4f09134484c2a61b8"
 }

@@ -7,7 +7,7 @@
   "release": "12.0.0-alpha1",
   "target_id": "drupal-core-12.0.0-alpha1",
   "target_ref": "12.0.0-alpha1",
-  "generated_at": "2026-12-15T10:33:13Z",
+  "generated_at": "2026-12-21T21:32:03Z",
   "disclaimer": "Reported issue evidence and narrow behavioural claims only. No conformance result is assigned. Supports and Not Applicable require human-reviewed evidence.",
   "summary": {
     "criteria": 182,
@@ -4644,7 +4644,7 @@
             },
             {
               "issue_id": "drupal:3426798",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3426798",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3426798",
               "title": "CKEditor 5 text area doesn't have appropriate aria-label for screen reader",
               "component": "ckeditor5.module",
               "tracker_status": "Needs work",
@@ -5400,13 +5400,13 @@
             },
             {
               "issue_id": "drupal:3218877",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3218877",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3218877",
               "title": "Labels do not have correct 'for' attribute if 'id' set in #attributes",
               "component": "forms system",
-              "tracker_status": "Needs work",
-              "evidence_status": "inventory",
-              "release_applicability": "unknown",
-              "public_label": "Not yet determined",
+              "tracker_status": "Needs review",
+              "evidence_status": "full",
+              "release_applicability": "likely-affected",
+              "public_label": "Probably affects this target — correction not established",
               "verification": {
                 "code_inclusion": "not-identified",
                 "behavioural": "not-verified",
@@ -6302,7 +6302,7 @@
           "issues": [
             {
               "issue_id": "drupal:3636640",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3636640",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3636640",
               "title": "Text color on hover has a too low color contrast on the full and mini page component",
               "component": "Admin theme",
               "tracker_status": "Needs work",
@@ -6322,7 +6322,7 @@
             },
             {
               "issue_id": "drupal:3637163",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3637163",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3637163",
               "title": "The custom accent color field is in lack of a form validation check",
               "component": "Admin theme",
               "tracker_status": "Needs work",
@@ -6342,7 +6342,7 @@
             },
             {
               "issue_id": "drupal:3637233",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3637233",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3637233",
               "title": "The navigation block title has a too low color contrast in dark mode",
               "component": "Admin theme",
               "tracker_status": "Needs work",
@@ -6361,31 +6361,11 @@
               "fix_included_in_target": false
             },
             {
-              "issue_id": "drupal:3641874",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3641874",
-              "title": "The entity moderation form of the content moderation module has no styling in dark mode ",
-              "component": "Admin theme",
-              "tracker_status": "Active",
-              "evidence_status": "full",
-              "release_applicability": "unknown",
-              "public_label": "Not yet determined",
-              "verification": {
-                "code_inclusion": "not-identified",
-                "behavioural": "not-verified",
-                "regression_sensitivity": "not-recorded",
-                "installation": "not-assessed",
-                "installation_note": null,
-                "review": "unreviewed"
-              },
-              "surface": "authoring",
-              "fix_included_in_target": false
-            },
-            {
               "issue_id": "drupal:3643847",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3643847",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3643847",
               "title": "Some border colors and text colors are either too low and inconsistent between step one and two of adding a field",
               "component": "Admin theme",
-              "tracker_status": "Needs review",
+              "tracker_status": "Needs work",
               "evidence_status": "full",
               "release_applicability": "unknown",
               "public_label": "Not yet determined",
@@ -7057,11 +7037,11 @@
             },
             {
               "issue_id": "drupal:3631335",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3631335",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3631335",
               "title": "The red accent color is too close to the error color",
               "component": "Admin theme",
               "tracker_status": "Active",
-              "evidence_status": "inventory",
+              "evidence_status": "full",
               "release_applicability": "unknown",
               "public_label": "Not yet determined",
               "verification": {
@@ -7097,11 +7077,11 @@
             },
             {
               "issue_id": "drupal:3636027",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3636027",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3636027",
               "title": "The active primary local task has a too low color contrast and shapeshifting compared to the active secondary local task",
               "component": "Admin theme",
               "tracker_status": "Active",
-              "evidence_status": "inventory",
+              "evidence_status": "full",
               "release_applicability": "unknown",
               "public_label": "Not yet determined",
               "verification": {
@@ -7117,7 +7097,7 @@
             },
             {
               "issue_id": "drupal:3636028",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3636028",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3636028",
               "title": "The active accent color is not communicated",
               "component": "Admin theme",
               "tracker_status": "Needs work",
@@ -7137,7 +7117,7 @@
             },
             {
               "issue_id": "drupal:3636128",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3636128",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3636128",
               "title": "In dark mode the switch component has a too low color contrast for most of the accent colors and is inconsistent to the light mode",
               "component": "Admin theme",
               "tracker_status": "Needs work",
@@ -7157,7 +7137,7 @@
             },
             {
               "issue_id": "drupal:3637163",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3637163",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3637163",
               "title": "The custom accent color field is in lack of a form validation check",
               "component": "Admin theme",
               "tracker_status": "Needs work",
@@ -7181,26 +7161,6 @@
               "title": "The styling of ckeditor buttons in the toolbar configuration field set has a too low color contrast and/or breaking style",
               "component": "ckeditor5.module",
               "tracker_status": "Needs work",
-              "evidence_status": "full",
-              "release_applicability": "unknown",
-              "public_label": "Not yet determined",
-              "verification": {
-                "code_inclusion": "not-identified",
-                "behavioural": "not-verified",
-                "regression_sensitivity": "not-recorded",
-                "installation": "not-assessed",
-                "installation_note": null,
-                "review": "unreviewed"
-              },
-              "surface": "authoring",
-              "fix_included_in_target": false
-            },
-            {
-              "issue_id": "drupal:3641874",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3641874",
-              "title": "The entity moderation form of the content moderation module has no styling in dark mode ",
-              "component": "Admin theme",
-              "tracker_status": "Active",
               "evidence_status": "full",
               "release_applicability": "unknown",
               "public_label": "Not yet determined",
@@ -7323,9 +7283,9 @@
           "issues": [
             {
               "issue_id": "drupal:3623836",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3623836",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3623836",
               "title": "Page title ellipsis accessibility issue",
-              "component": "Admin theme",
+              "component": "navigation.module",
               "tracker_status": "Active",
               "evidence_status": "inventory",
               "release_applicability": "unknown",
@@ -8218,11 +8178,31 @@
             },
             {
               "issue_id": "drupal:3636643",
-              "source_url": "https://www.drupal.org/project/drupal/issues/3636643",
-              "title": "The Default Admin theme is not meeting the minimum target size of at least 24x24px",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3636643",
+              "title": "[Meta] The Default Admin theme is not meeting the minimum target size of at least 24x24px",
               "component": "Admin theme",
               "tracker_status": "Active",
-              "evidence_status": "inventory",
+              "evidence_status": "full",
+              "release_applicability": "unknown",
+              "public_label": "Not yet determined",
+              "verification": {
+                "code_inclusion": "not-identified",
+                "behavioural": "not-verified",
+                "regression_sensitivity": "not-recorded",
+                "installation": "not-assessed",
+                "installation_note": null,
+                "review": "unreviewed"
+              },
+              "surface": "authoring",
+              "fix_included_in_target": false
+            },
+            {
+              "issue_id": "drupal:3647799",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/3647799",
+              "title": "The help icon has a target size of 16x16px",
+              "component": "Admin theme",
+              "tracker_status": "Needs work",
+              "evidence_status": "full",
               "release_applicability": "unknown",
               "public_label": "Not yet determined",
               "verification": {
@@ -9145,10 +9125,10 @@
           "issues": [
             {
               "issue_id": "drupal:2973140",
-              "source_url": "https://www.drupal.org/project/drupal/issues/2973140",
+              "source_url": "https://classic.drupal.org/project/drupal/issues/2973140",
               "title": "Convey AJAX progress messages to assistive technology.",
               "component": "ajax system",
-              "tracker_status": "Needs review",
+              "tracker_status": "Needs work",
               "evidence_status": "full",
               "release_applicability": "likely-affected",
               "public_label": "Probably affects this target — correction not established",
