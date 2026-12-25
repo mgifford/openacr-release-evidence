@@ -4,6 +4,14 @@ OpenACR Release Evidence
 The MIT licence in LICENSE applies to the source code and original
 documentation in this repository.
 
+Methodological inspiration for source provenance, claim-level verification,
+contradictory evidence, independent review and revalidation comes from Dan
+Goodwin's Research Archive (https://github.com/dcgoodwin2112/research-archive-template),
+revision 540083ad27bf6714876650100b4e146f596f823e, MIT licensed,
+Copyright (c) 2026 Dan Goodwin. No Research Archive source file is copied into
+this repository; the adaptation is methodological. The private CivicActions
+Drupal AI Sprint Kit is not quoted or reused.
+
 Public Drupal.org issue titles, excerpts and comments quoted in
 reports/ and tests/fixtures/ are third-party content. They are reproduced for
 evidence and regression testing with source links and author attribution. They
@@ -11,6 +19,11 @@ remain subject to Drupal.org's terms and their authors' rights, and are not
 relicensed under the MIT licence.
 
 WCAG criterion titles are from the W3C WCAG 2.2 Recommendation.
+
+The WCAG 2.2 pictogram sprite (`src/acr_evidence/static/wcag22_icons.svg`) and
+mapping (`config/wcag22-icons.json`) were supplied for this project. Criterion
+numbers, titles and URLs remain W3C WCAG 2.2 content. The pictograms are used
+decoratively and are not conformance evidence.
 
 The vendored OpenACR schema and catalog in
 `src/acr_evidence/standards/openacr/` are from CivicActions/openacr (fork of

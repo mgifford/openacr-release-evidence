@@ -32,7 +32,20 @@ More specific `AGENTS.md` files under `src/`, `src/acr_evidence/adapters/`,
     `TODO`, `CHANGEME`) are rejected unless `"synthetic": true` is explicit.
 13. Commit inclusion is evidence of code inclusion only. `confirmed-fixed`
     requires a contained fix commit and a closed-fixed tracker, remains
-    `unreviewed`, and must carry the behavioural-verification caveat.
+    `unreviewed`, and must carry the behavioural-verification caveat. Public
+    labels must say "fix code included", not "fixed".
+14. A criterion claim is a narrow observation, never a criterion result. It
+    carries typed evidence stances (`supports`, `challenges`, `informs`,
+    `not-applicable`, `insufficient-evidence`) and `conformance_result: null`.
+15. A review decision is bound to the claim digest and the material digest of
+    every cited evidence record. A material change marks only dependent claims
+    `stale`; formatting-only or unrelated changes must not invalidate them.
+16. Imported external evidence never becomes target verification automatically.
+    An exact commit match still requires a reviewer, installation, scenario and
+    limitation check. Matching an issue or release number is not evidence.
+17. `publication-check` is separate from `openacr-validate --strict`. Never
+    describe structural validity, a green readiness check or a digest as
+    independent accessibility approval or legal compliance.
 
 ## Engineering conventions
 
@@ -59,10 +72,16 @@ The package uses a `src/` layout. Run from the repository root:
 python3 -m pip install -e '.[openacr]'   # or: export PYTHONPATH=src
 python3 -m unittest discover -s tests -v
 python3 -m compileall -q src
+acr-evidence evidence-check --analysis reports/drupal-core-11.4.12/evidence.json
 ```
+
+`publication-check` is expected to fail on the committed draft; do not make it
+pass by removing review requirements.
 
 If `python` is absent on your platform, use `python3`. Do not document a check
 that fails on a clean checkout.
+
+External reproduction evidence (for example Drupal Core Lab) must remain separate from target verification and conformance. A record is `target_verified` only after exact target/config/result review. Guidepup and axe coverage are partial evidence, never automatic Supports.
 
 The separate release-transition ledger may collect recently closed-fixed issues. It never changes active-issue counts or criterion results. A fix is `included` only when a commit is contained in that exact target; otherwise use `not-included`, `not-established` or `removed`. Never describe a Drupal 12 fix as a Drupal 10/11 fix without containment evidence.
 
@@ -81,11 +100,15 @@ For Pages changes, keep the publication allowlist minimal and never add raw
 evidence or `collection.json`/`analysis.json` to it. The workflow must continue
 to reject private paths and client-side scripts.
 
-The ACR narrative must not convert an issue tag into a conformance result. Web
-and Authoring Tool remain `Not Evaluated`; Electronic Documents and Software may
-be Not Applicable only from documented product scope. Issue-tagged and untagged
-criteria remain `Not Evaluated` until a human assessment exists. Absence is never
-evidence of support. The criterion-evidence ledger records reported barriers,
+The ACR must not derive adherence from issue-queue presence or absence. A
+reported issue is not a reproduction, so it does not produce `Partially Supports`.
+An empty queue is not evidence of support, so it does not produce `Supports`.
+Documented feature absence may produce `Not Applicable`; `Does Not Support`
+requires explicit broad-failure evidence and is not emitted automatically. Every
+other criterion remains `Not Evaluated` in the narrative, and its OpenACR
+adherence value is left unset for a human reviewer. The policy and its
+project-asserted basis live in `config/surface-assessments.json`. See
+`docs/REPORT-TERMINOLOGY.md`. The criterion-evidence ledger records reported barriers,
 candidate mappings, verification gaps and unreviewed relationships separately. Mark every derived value as draft, state
 that no issue was reproduced against the target, and require human confirmation.
 `/admin`, Drupal `/user` login paths, the component mapping in
@@ -98,6 +121,8 @@ overrides for mixed components such as `taxonomy.module` or `javascript`. All `/
 `/user/1`, are authoring/account surfaces. Never infer Supports from an empty
 issue queue, never remove the draft disclaimer.
 
+Accessibility impact data lives in `data/accessibility-impact/`. It is proposed editorial synthesis with source links, not conformance evidence. Do not promote `proposed` records to `reviewed` without human review, and do not treat a missing standards crosswalk as proof of no impact.
+
 ATAG evidence is separate from WCAG/OpenACR. The `atag` tag marks a reported
 authoring-tool issue, not an ATAG result. Do not infer Part A/B from a component
 name or issue title: only an explicit ATAG Part tag or a documented human-reviewed
@@ -105,10 +130,9 @@ mapping may assign a Part. Do not populate ATAG results automatically, and do no
 inherit ATAG conclusions into OpenACR (or the reverse). The WAI ATAG Report Tool
 JSON must keep every criterion `Not checked` until a human reviewer edits it.
 
-OpenACR exports must remain valid against the pinned schema and catalog. They must
-not assign `partially-supports` from an issue tag. Leave Web/Authoring adherence
-unset until a human assessment exists; do not use `not-evaluated` for A/AA. Mark
-the file draft and require human confirmation; do not replace the placeholder
+OpenACR exports must remain valid against the pinned schema and catalog. They
+apply the same surface-assessment policy, mark the file draft, and require human
+confirmation; do not use `not-evaluated` for A/AA. Do not replace the placeholder
 reviewer until a human has reviewed the file.
 Keep the vendored standards pinned and attributed.
 

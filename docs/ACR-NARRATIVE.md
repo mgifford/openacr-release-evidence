@@ -13,10 +13,11 @@ reviewer actions, limitations and sources.
 ## What it does not do
 
 It uses a **draft issue-queue evaluation**. Criteria with active tagged issues
-remain `Not Evaluated` for Web and Authoring Tool; criteria
-without a tagged issue remain `Not Evaluated`. No issue is treated as reproduced
-against an installed target. The four component results are draft proposals for
-human confirmation.
+leave Web and Authoring Tool at `Not Evaluated` unless a reviewer records
+reviewed evidence. No issue is treated as reproduced
+against an installed target. The four component entries describe scope: Web and
+Authoring Tool are Not Evaluated, Electronic Documents and Software are Not
+Applicable with a documented basis.
 
 The narrative does **not** claim:
 
@@ -63,10 +64,11 @@ The narrative does **not** claim:
 - Anchors use native fragment navigation, `scroll-margin`, and the existing
   skip link. No SkipTo JavaScript is required or published; the static heading
   index provides the same section/heading jump function without client scripts.
-   - issue-tagged and untagged criteria remain `Not Evaluated`; issue evidence
-     remain `Not Evaluated`.
-8. **AAA table** — outside the declared AA target; issue-tagged criteria use the
-   same draft rule; untagged criteria remain `Not Evaluated`.
+   - reported issues are listed as potential barriers; they do not produce a
+     conformance result, and an empty queue does not produce `Supports`.
+8. **AAA table** — outside the declared AA target; issue-tagged criteria remain
+   Not Evaluated; no `Does Not Support` is emitted without broad-failure
+   evidence.
 9. **References** — every cited issue grouped by criterion, with public links.
 10. **Functional performance, hardware, software and support documentation** —
    outside the web issue-evidence method’s coverage; reviewer must evaluate or
@@ -135,18 +137,46 @@ narrative is not a conformance claim.
    generated draft.
 7. Remove the draft statement only after independent review and sign-off.
 
+## Criterion user impact
+
+The Criteria column includes:
+
+- **People who may be affected** — controlled-vocabulary impact groups;
+- **Potential barrier** — a concise description of the likely barrier;
+- **W3C Understanding** — a link to the criterion's authoritative guidance.
+
+This information comes from `data/accessibility-impact/` and is independent of
+Drupal release evidence. It is proposed editorial synthesis, not a conformance
+result, severity ranking or substitute for testing with disabled people.
+
+## Beyond WCAG
+
+A separate bottom-of-report box records non-WCAG accessibility considerations:
+EN 301 549 user preferences, visually induced motion sickness, reduced motion and
+forced-colors/high-contrast modes. These are review gaps, not conformance terms,
+and they are not included in OpenACR.
+
+## Why these accessibility issues matter
+
+The ACR includes a dedicated human-impact section immediately before References.
+It explains why barriers matter, presents WHO global context with source dates and
+limitations, maps representative functional needs, explains shared-component
+remediation, and documents methodology and review status. The section does not
+assign conformance results or Drupal user counts.
+
 ## References grouping
 
 References are grouped into collapsible POUR sections: Perceivable, Operable,
 Understandable and Robust. The groups are open by default so criterion reference
 anchors remain visible; they can be collapsed for scanning.
 
-## Not Evaluated and positive evidence
+## Surface assessment and positive evidence
 
-A criterion with no active tagged issue remains Not Evaluated. That is not a
-claim that it does not apply, and it is not evidence of Supports. Supports and
-Not Applicable require separate human-reviewed evidence with a source and date,
-or a documented product-scope decision.
+The declared Drupal surface assessment describes the product scope, not the
+result. Reported issues are potential barriers; the narrative does not assign a
+conformance result. Every non-`Not Applicable` criterion remains Not Evaluated
+until a reviewer records reviewed evidence. Not Applicable requires documented
+feature absence. Does Not Support requires explicit broad-failure evidence.
 
 ## References
 

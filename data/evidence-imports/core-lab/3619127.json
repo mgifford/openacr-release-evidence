@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.1.0",
+  "source": {
+    "id": "drupal-core-lab",
+    "repository": "https://github.com/mgifford/drupal-core-lab",
+    "revision": "528734178bdd528f4ea6acb40e3f46918219872d",
+    "retrieved_at": "2026-12-09"
+  },
+  "records": [
+    {
+      "issue_id": "drupal:3619127",
+      "artifact": "reports/issues/3619127/playwright/2026-11-25T18-24-01-577Z-chromium-light-480x900/results.json",
+      "artifact_sha256": "4601f5f7c815628c73296527a7b154bd3fbfc031938f69e7561a0345c5c842ad",
+      "status_artifact": "reports/issues/3619127/status.json",
+      "status_sha256": "5aa0edc77c15d36df0dce72e748078eab1d5ef88d2cb9fc1fd6f5376641a75d6",
+      "evidence_documents": [
+        {
+          "path": "reports/issues/3619127/REPRODUCE.md",
+          "sha256": "88958a484e607693490b94b814c54258e914ffc67253288934fa0cfe21d96d8e"
+        },
+        {
+          "path": "reports/issues/3619127/EVIDENCE.md",
+          "sha256": "7256a186c2a63d7d349db5ca0220cc8cc003138b5bd03d979561734ccd4bfbe9"
+        },
+        {
+          "path": "reports/issues/3619127/REVIEW-2026-11-25.md",
+          "sha256": "5f8bf6856bd1dab4c8b7707bbd7c060124b8f4c8898d7ee04eafff0d50db5627"
+        },
+        {
+          "path": "reports/issues/3619127/COVERAGE.md",
+          "sha256": "1835b1b9dece36661db6c923c80dc4911b3ae0e9da466e624336969ca30bc865"
+        }
+      ],
+      "criterion": "3.3.3",
+      "criterion_candidates": ["2.4.3", "2.4.7", "2.4.11", "3.3.1", "3.3.3"],
+      "tested_release": "12.0-dev",
+      "expected": "After activating the Inline Form Errors link for the URL alias field, the Default Admin sidebar opens, the field is in the viewport and receives focus, for mouse and keyboard input, without changing the saved sidebar preference.",
+      "regression_sensitivity": {
+        "status": "reported-by-source",
+        "source": "reports/issues/3619127/EVIDENCE.md",
+        "phpunit": {
+          "test": "AdminInlineFormErrorsTest",
+          "before": "Failed at the field-visibility assertion after 10 assertions.",
+          "after": "Passed with 13 assertions."
+        },
+        "reverse_mutation": {
+          "mutation": "Restore the persisting showSidebar() call in the fragment handler (omit the non-persisting argument).",
+          "expected_failure": "The localStorage assertion fails.",
+          "observed": "The test fails at the localStorage assertion, so that assertion detects the preference regression.",
+          "status": "reported-by-source"
+        },
+        "note": "The source reports these results as actual runs. OpenACR Release Evidence did not execute them and does not derive criterion conformance from them."
+      },
+      "limitations": [
+        "The result was executed by Drupal Core Lab, not by OpenACR Release Evidence.",
+        "The tested stack is the MR plus patch-0 and patch-1, not the merge-request head alone.",
+        "Only Chromium-class automation and one narrow viewport are recorded in this machine-readable result; no real VoiceOver or NVDA pass was done.",
+        "Only the Default Admin theme and the Article URL alias field scenario were exercised.",
+        "The source report is a DRAFT until a person reviews it; the issue remains Needs review and the MR has changes requested.",
+        "The tested commit d29add7e is a 12.0-dev commit, not the exact commit of any declared 11.4.x or 12.0.x release target."
+      ],
+      "review_status": "unreviewed",
+      "synthetic": false
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "provider": "huggingface",
   "provider_name": "auto",
   "model": "Qwen/Qwen2.5-7B-Instruct",
-  "generated_at": "2026-11-10T17:46:24Z",
+  "generated_at": "2026-12-21T21:30:41Z",
   "criteria": {
     "1.1.1": {
       "input_sha256": "3ee99c1c04b8efb697c6cc0ba324296036b9c9fb02ba16044d3223d998a939a0",
@@ -17,7 +17,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "1.2.2": {
-      "input_sha256": "9d2dd005ab5dc120c86ea37016fc30667cf031ffedadc85ad9246413a23b949f",
+      "input_sha256": "66849f0da44e52ec15ec766c304b6d34743fba3e5ac578ecc58a5d0516a30da6",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -27,7 +27,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "1.3.1": {
-      "input_sha256": "af108ac612682c2cf1bb0ef7416d0f77c5519425d21639cf0c0cca7f59a4b679",
+      "input_sha256": "f769ea1206c32ec7171b6d2adf049df41f21978e194e9a055f4828380809a2e2",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -67,7 +67,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "1.4.1": {
-      "input_sha256": "86c18fd97cf9da70c4fcacdeb61c079c27b6bdb9cd4cdb49065f797fab117098",
+      "input_sha256": "9d173c823dc3d47266a1571fe71a567c42da30c32ec743f734ade2296af21bb7",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -77,7 +77,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "1.4.10": {
-      "input_sha256": "6c2748f80adf9724f4e9cc3efa004b5632af4ab0764423aae9cfad9e46759396",
+      "input_sha256": "d947f06d42873457dc8dd1108d13e27c6a70d2c454ba5949c80a4b2986c904f0",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -87,7 +87,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "1.4.11": {
-      "input_sha256": "b6170d0efdf90c064fe749be3f6d761a3b9f6a678555de9c7d3156becb714a88",
+      "input_sha256": "510667d9bad4d28ff05f281d9322f6b270863ffc00f2b77f2f93f6a3eb751312",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -97,7 +97,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "1.4.12": {
-      "input_sha256": "6d2004c07bbfcb82fea5fc9d9ecdce5262e3269899809ad2b07e29d140583d06",
+      "input_sha256": "66d4075ed31d2750803d075bb291002b4db77799ef89630f1bfa9350283fb7da",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -117,7 +117,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "1.4.3": {
-      "input_sha256": "a383caa139e01ebfe3813c3f5b0df53ca8855f3a4724f29ecc77ba093375c994",
+      "input_sha256": "ef09c46aac691f06b3c3e3cadae22967c9e352ebb9708ab2f1f5077bd979ea67",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -137,7 +137,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "2.1.1": {
-      "input_sha256": "fdd0c049118bde7c13dd09f579833248b2a6496c48307c8d853bf90462079803",
+      "input_sha256": "c867030fc0500736d7afb4914018b94e2a8405bbc3561bc9e18726ec19938961",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -167,7 +167,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "2.4.1": {
-      "input_sha256": "298156bd4e07bca449ce1cce7848475c7822e0dfd5a022fd6788b506d7b8ccbd",
+      "input_sha256": "b266d8d3019a13f9b755aaad182d7edd7e00550aab296eca03c523dc5892b2b1",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -237,7 +237,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "2.4.7": {
-      "input_sha256": "fc4868e015ed4ddf6e9e47cf77db2d1e0a35ff171199ca8068ceffb5e55a2d78",
+      "input_sha256": "ac11cfce002dc06982a343e80d5fdf1875d6e7347a017067b4c98d6796407fa6",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -277,7 +277,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "2.5.3": {
-      "input_sha256": "7ff2b61e3ab4f76add5032094f12fc321703087deeb813582d2769b123d5046f",
+      "input_sha256": "56d8eb3c41d89991fe256a62f5812ebd82c09e377aa2494be896c41fcc29a621",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -287,7 +287,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "2.5.8": {
-      "input_sha256": "f484703d05f350d072fe04ff06c8d778d2628f3d7e412b2e3dffd77a68bd7314",
+      "input_sha256": "dee4d3c0673b484a84d01cb5383d2687c09424a7dc05d359b7c6e16ff6f39e06",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -297,7 +297,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "3.1.2": {
-      "input_sha256": "60b2d9b0e44198d6c9db0071cf0ca3b92539825dbd33ae21e958a54be6bd0b89",
+      "input_sha256": "db975436ebe47aff374d806b50190c73a9152c9fc3565e049bf4a4ea833c6f01",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -326,16 +326,6 @@
       "authoring": "",
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
-    "3.2.5": {
-      "input_sha256": "88c7a0f499bdc3b8b0f3c96ce986b3d86c73d4f18a6f9e86b6b60d591dbfa783",
-      "provider": "huggingface",
-      "model": "Qwen/Qwen2.5-7B-Instruct",
-      "prompt_version": "acr-criterion-v2",
-      "status": "failed",
-      "web": "",
-      "authoring": "",
-      "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
-    },
     "3.2.7": {
       "input_sha256": "e0cb7fe50ce214a2fdca83c0ab9f7660056a38bfadd592f05e845475f29630f8",
       "provider": "huggingface",
@@ -347,7 +337,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "3.3.1": {
-      "input_sha256": "28283b87c564f89f5d35cd49a0ef3f5ea419c774459ef7b79c6ccbb4c4bd47be",
+      "input_sha256": "5002dcf5c28e1ea271f91bf3a2fd1efac95a115fe0508b4b069670bf4ea5169d",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -357,7 +347,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "3.3.2": {
-      "input_sha256": "b725ef2bf53b2b675f4c0fc0d766a93255deedd197c17dadddab2582f8e8c90e",
+      "input_sha256": "80ac22c7876ca8962fac7c077d7f291c00a0acd656dbc6b1b916272601dbc8b2",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -367,7 +357,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "3.3.3": {
-      "input_sha256": "8e6d6411cd5d7a0f8ef89b2c86b33a2b1f72bc35fe48d67b5ace4b4e1c14dec0",
+      "input_sha256": "d45dc016731bb1bdfb11778cdb78fe68d8ec8740809c9108a43771525a7aa199",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",
@@ -377,7 +367,7 @@
       "error": "ValueError: Provider 'huggingface' not supported. Available values: 'auto' or any provider from ['black-forest-labs', 'cerebras', 'clarifai', 'cohere', 'fal-ai', 'featherless-ai', 'fireworks-ai', 'groq', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'nscale', 'openai', 'publicai', 'replicate', '"
     },
     "4.1.2": {
-      "input_sha256": "9430c428aa3db313a0acb14b3d1861b204c1bd72cb2b4e8d1a5433e99190bf15",
+      "input_sha256": "01b09b31f388afcf6291a0fc9f378796c702e7de741a7a7188133d0fa1383727",
       "provider": "huggingface",
       "model": "Qwen/Qwen2.5-7B-Instruct",
       "prompt_version": "acr-criterion-v2",

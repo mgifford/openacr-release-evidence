@@ -1,0 +1,99 @@
+{
+  "variant": "9999999-pinned",
+  "issue": "9999999",
+  "when": "2026-11-25T18:24:06.165Z",
+  "environment": {
+    "browser": "chromium",
+    "browserVersion": "159.0.0",
+    "colorScheme": "light",
+    "forcedColors": false,
+    "viewport": {"width": 480, "height": 900},
+    "os": "test"
+  },
+  "core": {
+    "url": "https://git.drupalcode.org/project/drupal.git",
+    "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "patches": ["reports/issues/9999999/fix.patch"],
+  "patchState": {
+    "before": {"recorded": null},
+    "after": {
+      "recorded": {
+        "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "patches": [
+          {"path": "reports/issues/9999999/fix.patch", "sha256": "1111111111111111111111111111111111111111111111111111111111111111"}
+        ],
+        "footprint": "2222222222222222222222222222222222222222222222222222222222222222"
+      }
+    }
+  },
+  "identity": {"pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "problems": []},
+  "commits": {"before": "aaaaaaaa 2026-09-30", "after": "aaaaaaaa 2026-09-30"},
+  "observability": {"enabled": false},
+  "sides": {
+    "before": {
+      "side": "before",
+      "site": {
+        "php": "8.5.0",
+        "drupal": "12.0-dev",
+        "profile": "standard",
+        "theme": {"default": "default_admin", "admin": "default_admin"},
+        "themes": ["default_admin"],
+        "modules": ["node", "inline_form_errors"],
+        "defaultLangcode": "en"
+      },
+      "runs": {
+        "mouse": {
+          "prepared": {"axe": {"total": 0}},
+          "afterUse": {
+            "state": {"sidebarOpen": false, "aliasFieldFocused": false, "aliasFieldInViewport": false},
+            "axe": {"total": 0}
+          }
+        },
+        "keyboard": {
+          "prepared": {"axe": {"total": 0}},
+          "afterUse": {
+            "state": {"sidebarOpen": false, "aliasFieldFocused": false, "aliasFieldInViewport": false},
+            "axe": {"total": 0}
+          }
+        }
+      },
+      "jsErrors": [],
+      "speech": {}
+    },
+    "after": {
+      "side": "after",
+      "site": {
+        "php": "8.5.0",
+        "drupal": "12.0-dev",
+        "profile": "standard",
+        "theme": {"default": "default_admin", "admin": "default_admin"},
+        "themes": ["default_admin"],
+        "modules": ["node", "inline_form_errors"],
+        "defaultLangcode": "en"
+      },
+      "runs": {
+        "mouse": {
+          "prepared": {"axe": {"total": 0}},
+          "afterUse": {
+            "state": {"sidebarOpen": true, "aliasFieldFocused": true, "aliasFieldInViewport": true},
+            "axe": {"total": 0}
+          }
+        },
+        "keyboard": {
+          "prepared": {"axe": {"total": 0}},
+          "afterUse": {
+            "state": {"sidebarOpen": true, "aliasFieldFocused": true, "aliasFieldInViewport": true},
+            "axe": {"total": 0}
+          }
+        }
+      },
+      "jsErrors": [],
+      "speech": {}
+    }
+  },
+  "playwrightTraces": {"before": null, "after": null},
+  "unexpected": 0,
+  "verdict": "reproduced-and-fixed",
+  "schema": 2
+}

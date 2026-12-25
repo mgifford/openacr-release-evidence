@@ -93,8 +93,23 @@ class PagesTests(unittest.TestCase):
             self.assertIn('href="./acr.html"', html)
             self.assertIn("report-actions", html)
             self.assertIn("section-nav", html)
-            self.assertIn("criterion-index", html)
-            self.assertIn("issue-index", html)
+            for page in ("issues.html", "criteria.html", "sources.html", "method.html", "claims.html"):
+                self.assertTrue((directory / page).is_file(), f"{directory.name}/{page}")
+                self.assertIn(f'href="./{page}"', html)
+            self.assertTrue((directory / "wcag22_icons.svg").is_file())
+            self.assertTrue((directory / "issue-provenance.json").is_file())
+            self.assertIn("issue-provenance.json", (directory / "index.html").read_text(encoding="utf-8"))
+            self.assertIn("wcag22_icons.svg", (directory / "criteria.html").read_text(encoding="utf-8"))
+            issues = (directory / "issues.html").read_text(encoding="utf-8")
+            criteria = (directory / "criteria.html").read_text(encoding="utf-8")
+            sources = (directory / "sources.html").read_text(encoding="utf-8")
+            claims = (directory / "claims.html").read_text(encoding="utf-8")
+            self.assertIn("issue-index", issues)
+            self.assertIn("component-index", issues)
+            self.assertIn("criterion-index", criteria)
+            self.assertNotIn('id="reproduction"', sources)
+            self.assertIn('id="reproduction"', claims)
+            self.assertIn('id="claims"', claims)
             self.assertTrue((directory / "openacr.yaml").is_file())
             self.assertTrue((directory / "acr.html").is_file())
             self.assertTrue((directory / "acr.md").is_file())
@@ -128,6 +143,35 @@ class PagesTests(unittest.TestCase):
         for issue in evidence["issues"]:
             self.assertTrue(issue["atag"]["is_atag"])
 
+    def test_split_report_links_and_fragments_resolve(self):
+        for directory in sorted(REPORTS.glob("drupal-core-*")):
+            if not directory.is_dir() or not (directory / "index.html").exists():
+                continue
+            pages = ["index.html", "issues.html", "criteria.html", "sources.html", "method.html", "claims.html", "acr.html"]
+            ids = {
+                page: set(re.findall(r'id="([^"]+)"', (directory / page).read_text(encoding="utf-8")))
+                for page in pages if (directory / page).exists()
+            }
+            for page in pages:
+                path = directory / page
+                if not path.exists():
+                    continue
+                for href in re.findall(r'<a\b[^>]*href="([^"]+)"', path.read_text(encoding="utf-8")):
+                    if href.startswith(("http://", "https://", "mailto:", "javascript:")):
+                        continue
+                    target, _, fragment = href.partition("#")
+                    if not target:
+                        continue
+                    destination = directory / target
+                    self.assertTrue(destination.exists(), f"{path}: missing {href}")
+                    if fragment:
+                        self.assertIn(fragment, ids.get(target, set()), f"{path}: missing fragment {href}")
+
+    def test_pages_workflow_publishes_split_report_pages(self):
+        workflow = WORKFLOW.read_text(encoding="utf-8")
+        for page in ("issues.html", "criteria.html", "sources.html", "method.html", "claims.html", "wcag22_icons.svg"):
+            self.assertIn(page, workflow)
+
     def test_workflows_use_node24_actions(self):
         expected = {
             "actions/checkout@v7",
@@ -156,6 +200,7 @@ class PagesTests(unittest.TestCase):
         self.assertIn("workflow_dispatch:", weekly)
         self.assertIn("acr-evidence multi", weekly)
         self.assertIn("acr-evidence atag-report", weekly)
+        self.assertIn("acr-evidence issue-provenance", weekly)
         self.assertIn("acr-evidence weekly-summary", weekly)
         self.assertIn("HF_TOKEN", weekly)
         self.assertIn("reports/weekly", weekly)

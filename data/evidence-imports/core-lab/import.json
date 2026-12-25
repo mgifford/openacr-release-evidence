@@ -1,0 +1,369 @@
+{
+  "schema_version": "0.1.0",
+  "artifact_type": "external-behavioural-evidence-import",
+  "source": {
+    "id": "drupal-core-lab",
+    "repository": "https://github.com/mgifford/drupal-core-lab",
+    "revision": "528734178bdd528f4ea6acb40e3f46918219872d",
+    "retrieved_at": "2026-12-09"
+  },
+  "disclaimer": "Imported external execution evidence. It never becomes target verification or a conformance result without an explicit, bound human review.",
+  "summary": {
+    "records": 1,
+    "executed_by_source": 1,
+    "synthetic": 0,
+    "target_resolutions": {
+      "inapplicable": 2,
+      "requires-revalidation": 3
+    },
+    "target_verified": 0
+  },
+  "records": [
+    {
+      "id": "core-lab:3619127:20261125T182406:chromium:480x900",
+      "evidence_type": "executed-behavioural-scenario",
+      "source_id": "drupal-core-lab",
+      "source_repository": "https://github.com/mgifford/drupal-core-lab",
+      "source_revision": "528734178bdd528f4ea6acb40e3f46918219872d",
+      "source_url": "https://github.com/mgifford/drupal-core-lab/blob/528734178bdd528f4ea6acb40e3f46918219872d/reports/issues/3619127/playwright/2026-11-25T18-24-01-577Z-chromium-light-480x900/results.json",
+      "source_status_url": "https://github.com/mgifford/drupal-core-lab/blob/528734178bdd528f4ea6acb40e3f46918219872d/reports/issues/3619127/status.json",
+      "artifact": {
+        "path": "reports/issues/3619127/playwright/2026-11-25T18-24-01-577Z-chromium-light-480x900/results.json",
+        "sha256": "4601f5f7c815628c73296527a7b154bd3fbfc031938f69e7561a0345c5c842ad"
+      },
+      "status_artifact": {
+        "path": "reports/issues/3619127/status.json",
+        "sha256": "5aa0edc77c15d36df0dce72e748078eab1d5ef88d2cb9fc1fd6f5376641a75d6"
+      },
+      "evidence_documents": [
+        {
+          "path": "reports/issues/3619127/REPRODUCE.md",
+          "sha256": "88958a484e607693490b94b814c54258e914ffc67253288934fa0cfe21d96d8e"
+        },
+        {
+          "path": "reports/issues/3619127/EVIDENCE.md",
+          "sha256": "7256a186c2a63d7d349db5ca0220cc8cc003138b5bd03d979561734ccd4bfbe9"
+        },
+        {
+          "path": "reports/issues/3619127/REVIEW-2026-11-25.md",
+          "sha256": "5f8bf6856bd1dab4c8b7707bbd7c060124b8f4c8898d7ee04eafff0d50db5627"
+        },
+        {
+          "path": "reports/issues/3619127/COVERAGE.md",
+          "sha256": "1835b1b9dece36661db6c923c80dc4911b3ae0e9da466e624336969ca30bc865"
+        }
+      ],
+      "issue_id": "drupal:3619127",
+      "source_issue_url": "https://www.drupal.org/project/drupal/issues/3619127",
+      "criterion": "3.3.3",
+      "criterion_candidates": [
+        "2.4.3",
+        "2.4.7",
+        "2.4.11",
+        "3.3.1",
+        "3.3.3"
+      ],
+      "tested_source": {
+        "repository": "https://git.drupalcode.org/project/drupal.git",
+        "commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+        "commit_short": "d29add7e",
+        "date": "d29add7e 2026-09-30"
+      },
+      "product": "Drupal Core",
+      "release": "12.0-dev",
+      "installation": {
+        "drupal_version": "12.0-dev",
+        "php_version": "8.5.7",
+        "profile": "standard",
+        "themes": [
+          "default_admin"
+        ],
+        "theme": {
+          "default": "default_admin",
+          "admin": "default_admin"
+        },
+        "enabled_modules": [
+          "announcements_feed",
+          "automated_cron",
+          "big_pipe",
+          "block",
+          "block_content",
+          "breakpoint",
+          "ckeditor5",
+          "config",
+          "contextual",
+          "core_lab_observability",
+          "datetime",
+          "dblog",
+          "dynamic_page_cache",
+          "editor",
+          "field",
+          "field_ui",
+          "file",
+          "filter",
+          "help",
+          "image",
+          "inline_form_errors",
+          "layout_builder",
+          "layout_discovery",
+          "link",
+          "menu_link_content",
+          "menu_ui",
+          "navigation",
+          "node",
+          "options",
+          "page_cache",
+          "path",
+          "path_alias",
+          "sqlite",
+          "standard",
+          "system",
+          "taxonomy",
+          "text",
+          "update",
+          "user",
+          "views",
+          "views_ui"
+        ],
+        "language": "en",
+        "user_role": "not-recorded"
+      },
+      "environment": {
+        "browser": "chromium",
+        "browser_version": "159.0.8154.6",
+        "os": "darwin arm64",
+        "viewport": {
+          "width": 480,
+          "height": 900
+        },
+        "color_scheme": "light",
+        "forced_colors": false,
+        "assistive_technology": []
+      },
+      "scenario": {
+        "id": "3619127-pinned",
+        "version": 2,
+        "executed_at": "2026-11-25T18:24:06.165Z",
+        "input_methods": [
+          "keyboard",
+          "mouse"
+        ]
+      },
+      "patch_stack": {
+        "base_commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+        "footprint": "671f0bf72fe0ce116388bc1f2144733de0c69fca8c5662f6b5a3bb63fa37755a",
+        "patches": [
+          {
+            "path": "reports/issues/3619127/branches/3619127-forms-sidebar-with-ife.patch",
+            "sha256": "fe90ecc44366d998fda08fef35ec7f0cbf1415714a29988ac00c922f3c79ee33"
+          },
+          {
+            "path": "reports/issues/3619127/patch-0-vanilla-js-no-jquery.patch",
+            "sha256": "177ff83f2fc6aacb0f03919c2ebbb8e65b75fdf5e426cb52f440c88ef7d41564"
+          },
+          {
+            "path": "reports/issues/3619127/patch-1-no-persist-and-waits.patch",
+            "sha256": "63d1437ceea177e935b64f441d82998d0a9772a5f374ac6c4bc4d2394cb1eb5d"
+          }
+        ]
+      },
+      "expected": "After activating the Inline Form Errors link for the URL alias field, the Default Admin sidebar opens, the field is in the viewport and receives focus, for mouse and keyboard input, without changing the saved sidebar preference.",
+      "observed": {
+        "before": {
+          "mouse": {
+            "sidebarOpen": false,
+            "aliasFieldFocused": false,
+            "aliasFieldInViewport": false,
+            "focused": "body",
+            "savedMobilePreference": "false",
+            "path": "/node/add/article"
+          },
+          "keyboard": {
+            "sidebarOpen": false,
+            "aliasFieldFocused": false,
+            "aliasFieldInViewport": false,
+            "focused": "body",
+            "savedMobilePreference": "false",
+            "path": "/node/add/article"
+          }
+        },
+        "after": {
+          "mouse": {
+            "sidebarOpen": true,
+            "aliasFieldFocused": true,
+            "aliasFieldInViewport": true,
+            "focused": "input[name=path[0][alias]]",
+            "savedMobilePreference": "false",
+            "path": "/node/add/article"
+          },
+          "keyboard": {
+            "sidebarOpen": true,
+            "aliasFieldFocused": true,
+            "aliasFieldInViewport": true,
+            "focused": "input[name=path[0][alias]]",
+            "savedMobilePreference": "false",
+            "path": "/node/add/article"
+          }
+        }
+      },
+      "assertions": {
+        "verdict": "reproduced-and-fixed",
+        "unexpected": 0,
+        "axe_violations": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "javascript_errors": {
+          "before": 0,
+          "after": 0
+        }
+      },
+      "outcome": "reproduced-and-fixed",
+      "methods": [
+        "browser-automation",
+        "keyboard-input",
+        "axe-core",
+        "virtual-screen-reader"
+      ],
+      "regression_sensitivity": {
+        "status": "reported-by-source",
+        "source": "reports/issues/3619127/EVIDENCE.md",
+        "phpunit": {
+          "test": "AdminInlineFormErrorsTest",
+          "before": "Failed at the field-visibility assertion after 10 assertions.",
+          "after": "Passed with 13 assertions."
+        },
+        "reverse_mutation": {
+          "mutation": "Restore the persisting showSidebar() call in the fragment handler (omit the non-persisting argument).",
+          "expected_failure": "The localStorage assertion fails.",
+          "observed": "The test fails at the localStorage assertion, so that assertion detects the preference regression.",
+          "status": "reported-by-source"
+        },
+        "note": "The source reports these results as actual runs. OpenACR Release Evidence did not execute them and does not derive criterion conformance from them."
+      },
+      "limitations": [
+        "The result was executed by Drupal Core Lab, not by OpenACR Release Evidence.",
+        "The tested stack is the MR plus patch-0 and patch-1, not the merge-request head alone.",
+        "Only Chromium-class automation and one narrow viewport are recorded in this machine-readable result; no real VoiceOver or NVDA pass was done.",
+        "Only the Default Admin theme and the Article URL alias field scenario were exercised.",
+        "The source report is a DRAFT until a person reviews it; the issue remains Needs review and the MR has changes requested.",
+        "The tested commit d29add7e is a 12.0-dev commit, not the exact commit of any declared 11.4.x or 12.0.x release target.",
+        "No real screen-reader pass is recorded in the machine-readable result."
+      ],
+      "executed_by_source": true,
+      "executed_here": false,
+      "review_status": "unreviewed",
+      "synthetic": false,
+      "targets": {
+        "drupal-core-10.6.21": {
+          "target_id": "drupal-core-10.6.21",
+          "product": "Drupal Core",
+          "release": "10.6.21",
+          "ref": "10.6.21",
+          "target_commit": "d2200d9289fe999185260efe81002bed70c5c76d",
+          "tested_commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+          "target_applicability": "not-established",
+          "target_verified": false,
+          "target_verification": {
+            "status": "not-established",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "reuse_classification": "inapplicable",
+          "reasons": [
+            "The tested administration theme 'default_admin' is not enabled in drupal-core-10.6.21."
+          ]
+        },
+        "drupal-core-11.4.12": {
+          "target_id": "drupal-core-11.4.12",
+          "product": "Drupal Core",
+          "release": "11.4.12",
+          "ref": "11.4.12",
+          "target_commit": "aa556ff13046baca57d5f69fac25c96fc30b4f43",
+          "tested_commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+          "target_applicability": "not-established",
+          "target_verified": false,
+          "target_verification": {
+            "status": "not-established",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "reuse_classification": "requires-revalidation",
+          "reasons": [
+            "The result was executed on a different release line. The scenario and method can inform this target, but the behaviour must be re-executed on the exact target commit and configuration before it is treated as target evidence."
+          ]
+        },
+        "drupal-core-12.0.0-alpha1": {
+          "target_id": "drupal-core-12.0.0-alpha1",
+          "product": "Drupal Core",
+          "release": "12.0.0-alpha1",
+          "ref": "12.0.0-alpha1",
+          "target_commit": "7fc0c4407fa792b57b8666bdb1f10e8978f8cfec",
+          "tested_commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+          "target_applicability": "not-established",
+          "target_verified": false,
+          "target_verification": {
+            "status": "not-established",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "reuse_classification": "inapplicable",
+          "reasons": [
+            "The tested administration theme 'default_admin' is not enabled in drupal-core-12.0.0-alpha1."
+          ]
+        },
+        "drupal-core-12.0.0-beta2": {
+          "target_id": "drupal-core-12.0.0-beta2",
+          "product": "Drupal Core",
+          "release": "12.0.0-beta2",
+          "ref": "12.0.0-beta2",
+          "target_commit": "3df2505fcc974c13a1bc28edbdd763a4df7d5a93",
+          "tested_commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+          "target_applicability": "not-established",
+          "target_verified": false,
+          "target_verification": {
+            "status": "not-established",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "reuse_classification": "requires-revalidation",
+          "reasons": [
+            "The result was executed on a different commit in the same release line; behaviour must be re-executed on the exact target commit and configuration."
+          ]
+        },
+        "drupal-core-main": {
+          "target_id": "drupal-core-main",
+          "product": "Drupal Core",
+          "release": "12.0.x-dev",
+          "ref": "main",
+          "target_commit": "bb7ec01312c5efed03c7a04e9fa9ebab79b1fb57",
+          "tested_commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+          "target_applicability": "not-established",
+          "target_verified": false,
+          "target_verification": {
+            "status": "not-established",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "reuse_classification": "requires-revalidation",
+          "reasons": [
+            "The result was executed on a different commit in the same release line; behaviour must be re-executed on the exact target commit and configuration."
+          ]
+        }
+      },
+      "material_digest": "22a7a5a5960a640db6de1842e2eec29f3a0c81b4dbf562500ad7f8757572a305",
+      "content_digest": "e72c8e4fdbf24f47908ed74f0667e1b78d204a8cd4c2758535031bf2c691382a"
+    }
+  ],
+  "evidence_digest": "b9eb1bc732ed4402012e2e532b7ba886e67456d4c6f2ecf17b1c5be08d9ab356"
+}

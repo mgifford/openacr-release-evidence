@@ -9,18 +9,19 @@ product:
 author:
   name: Unassigned reviewer (draft)
   email: reviewer@example.invalid
-report_date: '2026-11-11'
-last_modified_date: '2026-11-11'
+report_date: '2026-12-21'
+last_modified_date: '2026-12-21'
 version: 1
 notes: 'DRAFT OpenACR skeleton for Drupal Core 11.4.12 (tag 11.4.12). Evidence report:
-  index.html. Machine-readable evidence: evidence.json. Evidence digest: f27d6b6f5b3576153c84831329d8f38466b197c51834b652670b7b7ce9899a3a.
-  Component scope: Web and Authoring Tool remain Not Evaluated; Electronic Documents
-  and Software are Not Applicable from documented product scope. No issue tag is promoted
-  to a conformance term. Evidence scope: active/review-relevant issues only (Active,
-  Needs review, Needs work, RTBC, Patch); fixed and closed issues are excluded. Some
-  active issues are metadata-only inventory records; complete comments/merge-request
-  evidence was collected only for a review-priority subset. Issue-tagged and untagged
-  criteria remain unset at criterion level; issue evidence is recorded in criterion-evidence.json.
+  index.html. Machine-readable evidence: evidence.json. Evidence digest: b38a96408b81752845b92cae948b03cab3a0c7c5afbd182a4d8c992e16076dd3.
+  Component scope: Web and Authoring Tool use the declared Drupal surface assessment
+  and known-barrier register; Electronic Documents and Software are Not Applicable
+  from documented product scope. No Does Not Support value is recorded. Evidence scope:
+  active/review-relevant issues only (Active, Needs review, Needs work, RTBC, Patch);
+  fixed and closed issues are excluded. Some active issues are metadata-only inventory
+  records; complete comments/merge-request evidence was collected only for a review-priority
+  subset. No adherence value is inferred from issue presence or absence. Unassessed
+  criteria are left unset; issue evidence is recorded in criterion-evidence.json.
   Electronic Documents and Software are marked not-applicable for Drupal Core. The
   author is a placeholder; a human reviewer must replace it, confirm every value and
   explanation, and run `acr-evidence openacr-validate --file openacr.yaml --strict`
@@ -30,10 +31,11 @@ notes: 'DRAFT OpenACR skeleton for Drupal Core 11.4.12 (tag 11.4.12). Evidence r
   file has not been round-tripped through the Civicactions/GSA ACR editor.'
 evaluation_methods_used: No WCAG-EM sample was evaluated; this is an issue-queue-based
   draft, not a completed ACR. Public Drupal.org issue-queue evidence collection, commit/tag
-  containment analysis, and explicit WCAG candidate tag grouping were used. Open issue
-  reports are treated as proposed barrier evidence; no issue was reproduced against
-  this release. No manual keyboard, screen-reader or assistive-technology testing
-  was performed. A human reviewer must confirm the draft values.
+  containment analysis, and explicit WCAG candidate tag grouping were used. Reported
+  issues are listed as potential barriers; no issue was reproduced against this release.
+  No adherence value is derived from report presence or absence. No manual keyboard,
+  screen-reader or assistive-technology testing was performed. A human reviewer must
+  evaluate the criteria and complete the unresolved values.
 legal_disclaimer: DRAFT for human review. This is not a final Accessibility Conformance
   Report, does not certify conformance, and must not be published as a vendor ACR
   until reviewed and approved.
@@ -42,9 +44,10 @@ feedback: https://github.com/mgifford/openacr-release-evidence/issues
 catalog: 2.5-edition-wcag-2.2-508-en
 component_scope:
   web:
-    review_status: not-assessed
-    notes: Front-end issue evidence exists, but no conformance result is assigned;
-      a reviewer must assess it.
+    proposed_result: unassessed
+    review_status: unassessed
+    notes: No conformance result is assigned from the issue queue. Reported issues
+      are listed separately; a reviewer must complete the evaluation.
   electronic-docs:
     proposed_result: not-applicable
     review_status: proposed
@@ -55,14 +58,16 @@ component_scope:
     notes: Drupal Core is web software; no separate packaged/non-web software product
       is in scope.
   authoring-tool:
-    review_status: not-assessed
-    notes: Authoring/admin issue evidence exists, but no conformance result is assigned;
-      a reviewer must assess it.
+    proposed_result: unassessed
+    review_status: unassessed
+    notes: No conformance result is assigned from the issue queue. Reported issues
+      are listed separately; a reviewer must complete the evaluation.
 chapters:
   success_criteria_level_a:
-    notes: 'DRAFT: no criterion-level adherence values are assigned from issue tags.
-      Issue evidence is in criterion-evidence.json and the ACR narrative; a reviewer
-      must complete the assessment.'
+    notes: 'DRAFT: no adherence value is assigned from the issue queue. Reported issues
+      are listed in the evidence report but are not reproduced conformance findings.
+      Documented feature absence may be Not Applicable; every other criterion is left
+      unset for a human reviewer to evaluate.'
     criteria:
     - num: 1.1.1
       components:
@@ -195,6 +200,10 @@ chapters:
     - num: 1.4.2
       components:
       - name: web
+        adherence:
+          level: not-applicable
+          notes: 'Not present: Drupal Core has no native audio playback or automatic
+            audio feature to control; evaluate contrib media players separately.'
       - name: electronic-docs
         adherence:
           level: not-applicable
@@ -206,6 +215,10 @@ chapters:
           notes: 'Not present: Drupal Core is a web CMS; this is not a standalone
             electronic-document or packaged software product.'
       - name: authoring-tool
+        adherence:
+          level: not-applicable
+          notes: 'Not present: Drupal Core has no native audio playback or automatic
+            audio feature to control; evaluate contrib media players separately.'
     - num: 2.1.1
       components:
       - name: web
@@ -529,9 +542,10 @@ chapters:
             electronic-document or packaged software product.'
       - name: authoring-tool
   success_criteria_level_aa:
-    notes: 'DRAFT: no criterion-level adherence values are assigned from issue tags.
-      Issue evidence is in criterion-evidence.json and the ACR narrative; a reviewer
-      must complete the assessment.'
+    notes: 'DRAFT: no adherence value is assigned from the issue queue. Reported issues
+      are listed in the evidence report but are not reproduced conformance findings.
+      Documented feature absence may be Not Applicable; every other criterion is left
+      unset for a human reviewer to evaluate.'
     criteria:
     - num: 1.2.4
       components:
@@ -886,9 +900,10 @@ chapters:
             electronic-document or packaged software product.'
       - name: authoring-tool
   success_criteria_level_aaa:
-    notes: 'DRAFT: no criterion-level adherence values are assigned from issue tags.
-      Issue evidence is in criterion-evidence.json and the ACR narrative; a reviewer
-      must complete the assessment.'
+    notes: 'DRAFT: no adherence value is assigned from the issue queue. Reported issues
+      are listed in the evidence report but are not reproduced conformance findings.
+      Documented feature absence may be Not Applicable; every other criterion is left
+      unset for a human reviewer to evaluate.'
     criteria:
     - num: 1.2.6
       components:
@@ -1325,9 +1340,10 @@ chapters:
             electronic-document or packaged software product.'
       - name: authoring-tool
   functional_performance_criteria:
-    notes: 'DRAFT: no criterion-level adherence values are assigned from issue tags.
-      Issue evidence is in criterion-evidence.json and the ACR narrative; a reviewer
-      must complete the assessment.'
+    notes: 'DRAFT: no adherence value is assigned from the issue queue. Reported issues
+      are listed in the evidence report but are not reproduced conformance findings.
+      Documented feature absence may be Not Applicable; every other criterion is left
+      unset for a human reviewer to evaluate.'
     criteria:
     - num: '302.1'
       components:
@@ -1357,9 +1373,10 @@ chapters:
       components:
       - name: none
   hardware:
-    notes: 'DRAFT: no criterion-level adherence values are assigned from issue tags.
-      Issue evidence is in criterion-evidence.json and the ACR narrative; a reviewer
-      must complete the assessment.'
+    notes: 'DRAFT: no adherence value is assigned from the issue queue. Reported issues
+      are listed in the evidence report but are not reproduced conformance findings.
+      Documented feature absence may be Not Applicable; every other criterion is left
+      unset for a human reviewer to evaluate.'
     criteria:
     - num: 402.2.1
       components:
@@ -1527,9 +1544,10 @@ chapters:
       components:
       - name: none
   software:
-    notes: 'DRAFT: no criterion-level adherence values are assigned from issue tags.
-      Issue evidence is in criterion-evidence.json and the ACR narrative; a reviewer
-      must complete the assessment.'
+    notes: 'DRAFT: no adherence value is assigned from the issue queue. Reported issues
+      are listed in the evidence report but are not reproduced conformance findings.
+      Documented feature absence may be Not Applicable; every other criterion is left
+      unset for a human reviewer to evaluate.'
     criteria:
     - num: 502.2.1
       components:
@@ -1610,9 +1628,10 @@ chapters:
       components:
       - name: none
   support_documentation_and_services:
-    notes: 'DRAFT: no criterion-level adherence values are assigned from issue tags.
-      Issue evidence is in criterion-evidence.json and the ACR narrative; a reviewer
-      must complete the assessment.'
+    notes: 'DRAFT: no adherence value is assigned from the issue queue. Reported issues
+      are listed in the evidence report but are not reproduced conformance findings.
+      Documented feature absence may be Not Applicable; every other criterion is left
+      unset for a human reviewer to evaluate.'
     criteria:
     - num: '602.2'
       components:
@@ -1639,7 +1658,7 @@ target:
   release_line: 11.4.x
   parent_project: null
   assessment_id: drupal-core-11.4.12
-  evidence_digest: f27d6b6f5b3576153c84831329d8f38466b197c51834b652670b7b7ce9899a3a
+  evidence_digest: b38a96408b81752845b92cae948b03cab3a0c7c5afbd182a4d8c992e16076dd3
   evidence_report: index.html
 standard_source:
   repository: https://github.com/Civicactions/openacr

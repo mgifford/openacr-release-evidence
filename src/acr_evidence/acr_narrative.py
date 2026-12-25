@@ -12,6 +12,11 @@ from pathlib import Path
 from .criterion_summaries import PROMPT_VERSION as CRITERION_PROMPT_VERSION
 from .criterion_evidence import automation_for_criterion
 from .openacr_export import load_catalog
+from .fpc import summarize as summarize_fpc
+from .impact import get_criterion_impact, load_global_stats
+from .icons import copy_sprite, icon_markup
+from .non_wcag import load_considerations
+from .surface_assessment import assessment_note, component_results, criterion_results
 
 DRAFT_TERM = "Not Evaluated (draft — reviewer must select an ACR result)"
 COMPONENTS = (
@@ -36,6 +41,10 @@ CORE_SCOPE = {
     "1.2.5": (
         "Drupal Core does not provide a video player or audio-description feature. Proposed Not Applicable "
         "for Core; audio/video caption and description support belongs to contrib Video or AblePlayer."
+    ),
+    "1.4.2": (
+        "Drupal Core does not provide native audio playback or automatic audio to control; "
+        "contrib media players are separate products."
     ),
 }
 STATUS_ORDER = ("Active", "Needs review", "Needs work", "Reviewed & tested by the community", "Patch")
@@ -134,6 +143,21 @@ class Permalink:
         self.url = url
 
 
+class Break:
+    pass
+
+
+class Small:
+    def __init__(self, text):
+        self.text = "" if text is None else str(text)
+
+
+class Icon:
+    """A decorative WCAG pictogram; it is omitted from Markdown output."""
+    def __init__(self, criterion):
+        self.criterion = str(criterion)
+
+
 def _heading_with_permalink(level, text, heading_id):
     label = "Permalink to " + str(text)
     return (
@@ -155,6 +179,9 @@ class Doc:
 
     def h2(self, text):
         self.blocks.append(("h2", text))
+
+    def h2_anchor(self, text, anchor):
+        self.blocks.append(("h2a", (text, anchor)))
 
     def h3(self, text):
         self.blocks.append(("h3", text))
@@ -184,6 +211,8 @@ class Doc:
                 out.extend([f"# {value}", ""])
             elif kind == "h2":
                 out.extend([f"## {value}", ""])
+            elif kind == "h2a":
+                out.extend([f"## {value[0]}", ""])
             elif kind == "h3":
                 out.extend([f"### {value}", ""])
             elif kind == "p":
@@ -219,6 +248,8 @@ class Doc:
         for index, (kind, value) in enumerate(self.blocks):
             if kind in {"h2", "h3"}:
                 base = _slug(value)
+            elif kind == "h2a":
+                base = value[1]
             elif kind == "heading":
                 base = value[1]
             else:
@@ -228,7 +259,7 @@ class Doc:
             heading_ids[index] = base if count == 0 else f"{base}-{count + 1}"
         h2_indexes = [
             index for index, (kind, _value) in enumerate(self.blocks)
-            if kind == "h2"
+            if kind in {"h2", "h2a"}
         ]
         parts = [
             "<!doctype html>",
@@ -257,13 +288,13 @@ class Doc:
         nav_groups = []
         current_group = None
         for index, (kind, value) in enumerate(self.blocks):
-            if kind == "h2":
+            if kind in {"h2", "h2a"}:
                 current_group = [index, []]
                 nav_groups.append(current_group)
             elif kind in {"h3", "heading"} and current_group is not None:
                 current_group[1].append(index)
         for index, children in nav_groups:
-            heading = self.blocks[index][1]
+            heading = self.blocks[index][1][0] if self.blocks[index][0] == "h2a" else self.blocks[index][1]
             parts.append(f'<li><a href="#{heading_ids[index]}">{escape(heading)}</a>')
             if children:
                 parts.append('<ol>')
@@ -281,6 +312,8 @@ class Doc:
                 parts.append(f"<h2>{escape(value)}</h2>")
             elif kind == "h2":
                 parts.append(_heading_with_permalink("2", value, heading_ids[index]))
+            elif kind == "h2a":
+                parts.append(_heading_with_permalink("2", value[0], heading_ids[index]))
             elif kind == "h3":
                 parts.append(_heading_with_permalink("3", value, heading_ids[index]))
             elif kind == "p":
@@ -353,6 +386,12 @@ def _md(value):
                 rendered.append("<br>".join(bullets))
             elif isinstance(part, Permalink):
                 rendered.append(f"[#]({part.url})")
+            elif isinstance(part, Break):
+                rendered.append("<br>")
+            elif isinstance(part, Small):
+                rendered.append(part.text.replace("|", "\\|"))
+            elif isinstance(part, Icon):
+                continue
             elif isinstance(part, Cell):
                 rendered.append(_md(part))
             else:
@@ -391,6 +430,12 @@ def _html_cell(value):
                     f'<span aria-hidden="true">#</span>'
                     f'<span class="visually-hidden">{escape(part.label)}</span></a>'
                 )
+            elif isinstance(part, Break):
+                rendered.append("<br>")
+            elif isinstance(part, Small):
+                rendered.append(f'<span class="criterion-disability">{escape(part.text)}</span>')
+            elif isinstance(part, Icon):
+                rendered.append(icon_markup(part.criterion))
             elif isinstance(part, Cell):
                 rendered.append(_html_cell(part))
             else:
@@ -453,18 +498,12 @@ def _criterion_remark(criterion, issues):
 
 
 def _criterion_levels(criterion, issues):
-    if criterion in CORE_SCOPE:
-        return {
-            "Web": "Not Applicable",
-            "Electronic Documents": "Not Applicable",
-            "Software": "Not Applicable",
-            "Authoring Tool": "Not Applicable",
-        }
+    results = criterion_results(criterion, issues)
     return {
-        "Web": "Not Evaluated",
-        "Electronic Documents": "Not Applicable",
-        "Software": "Not Applicable",
-        "Authoring Tool": "Not Evaluated",
+        "Web": results["web"],
+        "Electronic Documents": results["electronic-docs"],
+        "Software": results["software"],
+        "Authoring Tool": results["authoring-tool"],
     }
 
 
@@ -503,8 +542,8 @@ def _barrier_summary(items, surface):
     label = "web" if surface == "web" else "authoring"
     if not items:
         return (
-            f"No {label}-classified issue is tagged in this snapshot; the "
-            f"{'Web' if surface == 'web' else 'Authoring Tool'} component remains Not Evaluated."
+            f"No {label}-classified issue is known in this snapshot. No conformance result is assigned: "
+            "an empty queue is not evidence that the criterion is met."
         )
     titles = []
     for item in items[:6]:
@@ -564,6 +603,14 @@ def _remarks_cell(criterion, issues, ai_summary=None):
                 Gap(),
                 Bold("Authoring Tool:"), " Drupal Core doesn't support audio/video authoring out of the box.",
             )
+        if criterion == "1.4.2":
+            return RichCell(
+                Bold("Web:"), " Drupal Core has no native audio playback or automatic audio feature to control. ",
+                ("Able Player", "https://www.drupal.org/project/ableplayer"),
+                " and other contrib media players are separate products.",
+                Gap(),
+                Bold("Authoring Tool:"), " Drupal Core does not provide native audio playback or automatic audio authoring controls.",
+            )
         if criterion == "1.2.3":
             return RichCell(
                 Bold("Web:"), " Drupal Core doesn't support audio description or media alternatives out of the box. Consider ",
@@ -579,12 +626,14 @@ def _remarks_cell(criterion, issues, ai_summary=None):
         )
     web = _surface_items(issues, "web")
     authoring = _surface_items(issues, "authoring")
+    levels = _criterion_levels(criterion, issues)
     ai_summary = ai_summary or {}
     if not issues:
+        levels = _criterion_levels(criterion, issues)
         return RichCell(
-            Bold("Web:"), " No active tagged issue; remains Not Evaluated. Absence is not evidence of support.",
+            Bold("Web:"), f" {levels['Web']}. {assessment_note(criterion, 'Web', levels['Web'])}",
             Gap(),
-            Bold("Authoring Tool:"), " No active tagged issue; remains Not Evaluated. Absence is not evidence of support.",
+            Bold("Authoring Tool:"), f" {levels['Authoring Tool']}. {assessment_note(criterion, 'Authoring Tool', levels['Authoring Tool'])}",
             Gap(),
             _automation_text(criterion),
         )
@@ -593,9 +642,9 @@ def _remarks_cell(criterion, issues, ai_summary=None):
         Gap(),
         _automation_text(criterion),
         Gap(),
-        Bold("Web:"), " ", ai_summary.get("web") or _barrier_summary(web, "web"),
+        Bold("Web:"), f" {levels['Web']}. ", ai_summary.get("web") or _barrier_summary(web, "web"),
         Gap(),
-        Bold("Authoring Tool:"), " ", ai_summary.get("authoring") or _barrier_summary(authoring, "authoring"),
+        Bold("Authoring Tool:"), f" {levels['Authoring Tool']}. ", ai_summary.get("authoring") or _barrier_summary(authoring, "authoring"),
         Gap(),
         Bold("Evidence:"), " ", _evidence_text(issues),
         Gap(),
@@ -611,6 +660,14 @@ def _remarks_cell(criterion, issues, ai_summary=None):
             (f"{criterion} reference list", f"#ref-{_slug(criterion)}"),
         ])
     return RichCell(*parts)
+
+
+def _format_population(value):
+    if value >= 1_000_000_000:
+        return f"{value / 1_000_000_000:.1f} billion"
+    if value >= 1_000_000:
+        return f"{value / 1_000_000:.0f} million"
+    return f"{value:,}"
 
 
 def _table_number(level):
@@ -656,11 +713,11 @@ def render_acr_narrative(analysis, output_dir):
     title = f"{product} {release} — Draft Accessibility Conformance Report (ACR) Narrative"
     doc = Doc(
         title,
-        "Issue evidence is reported without assigning a conformance result; "
-        "criteria remain Not Evaluated until human review.",
+        "Issue evidence is summarized as reported barriers. No ACR result is assigned automatically: "
+        "reported issues are not reproductions, and an empty queue is not evidence of support.",
     )
 
-    doc.p("This document converts active issue evidence into an ACR narrative. It is deliberately not a completed ACR: issue-tagged and untagged criteria remain Not Evaluated until a reviewer completes the assessment. No issue was reproduced against this release, and a named reviewer must approve the report.")
+    doc.p("This document describes reported accessibility issues for one release. It is deliberately not a completed ACR: every criterion remains Not Evaluated until a named reviewer records reviewed evidence. No issue was reproduced against this release, and an unreproduced report is not a conformance finding.")
     doc.h2("Product information")
     doc.table("Product and report identification", ["Field", "Value"], [
         ["Product", Cell(product)],
@@ -678,21 +735,24 @@ def render_acr_narrative(analysis, output_dir):
         surface = (finding.get("surface") or {}).get("surface", "web")
         if surface in surface_counts:
             surface_counts[surface] += 1
-    doc.h2("Component scope and evidence status")
-    doc.p("No component-level conformance result is assigned. Web and Authoring Tool have reported issue evidence but remain Not Evaluated; Electronic Documents and Software have documented product-scope exclusions.")
+    doc.h2("Component scope and proposed result")
+    doc.p("Web and Authoring Tool are the assessed surfaces. Reported issues are listed as potential barriers, but they do not produce a conformance result. No Supports, Partially Supports or Does Not Support value is assigned automatically.")
     component_rows = []
+    component_policy = component_results(findings)
     for component, proposed, component_id in COMPONENTS:
+        proposed = component_policy.get(component_id, proposed)
         if component_id == "web":
             evidence = f"{surface_counts['web']} active findings classified as front-end/web"
             rationale = (
-                "Reported front-end barriers exist in the issue queue, but no component-level conformance "
-                "result is assigned. Reproduction and human review are still required."
+                "Active front-end issue reports exist. They are listed as potential barriers, but they are not "
+                "reproductions and do not establish a conformance result. This is not a WCAG-EM audit."
             )
         elif component_id == "authoring-tool":
             evidence = f"{surface_counts['authoring']} active findings classified as authoring/admin UI"
             rationale = (
-                "Reported authoring-interface barriers exist, but no component-level conformance result is "
-                "assigned. The /admin and /user-path classification is itself draft and needs review."
+                "Active authoring-interface issue reports exist. They are listed as potential barriers, but they "
+                "are not reproductions and do not establish a conformance result. The /admin and /user-path "
+                "classification remains draft and needs review."
             )
         elif component_id == "electronic-docs":
             evidence = "No core electronic-document product"
@@ -712,21 +772,31 @@ def render_acr_narrative(analysis, output_dir):
         ["Component", "Conformance result", "Evidence", "Rationale"],
         component_rows,
     )
-    doc.p("Supports, Partially Supports, Does Not Support and Not Applicable are conformance labels. This report does not assign them from issue tags. The ACR template records the structure for a later human assessment.")
-    doc.p("Reading the tables: Open issue reports are treated as reported barrier evidence; no issue was reproduced against this release. Inventory records have no comments, merge requests or commit analysis. Issue-tagged criteria remain Not Evaluated and carry an evidence summary. Electronic Documents and Software are Not Applicable only because Drupal Core does not ship a standalone electronic-document or packaged software product in this scope.")
+    doc.p("Supports, Partially Supports, Does Not Support and Not Applicable are conformance labels. This draft does not assign them from the issue queue. It does not use a clean automated scan as a pass and does not record Does Not Support without explicit broad-failure evidence.")
+    doc.p("Reading the tables: open issue reports are treated as reported barriers; no issue was reproduced against this release. Inventory records have no comments, merge requests or commit analysis. A criterion with no known issue remains Not Evaluated; an empty queue is not evidence of support.")
     doc.p("Surface counts are draft classification evidence. Inventory-only records have no collected descriptions/comments and default to Web; add explicit issue-queue guidance or tags to improve the authoring/web split. A Web result can include barriers that also affect the authoring interface; the per-component remarks identify the classified evidence.")
     if ai_summaries:
         doc.p("Some Web/Authoring paragraphs are model-assisted draft summaries generated from the cited issue evidence. They are suggestions for human review, not conformance conclusions; the issue list, statistics and references remain the source record.")
     else:
         doc.p("No accepted AI summary cache is present for this build. The Web/Authoring paragraphs are deterministic extracts from issue titles; add the optional criterion-summary step to enable model-assisted draft summaries.")
+    doc.h2("Not Applicable claim review")
+    doc.p("Electronic Documents and Software are Not Applicable for every criterion in this report. Drupal Core does not ship a standalone electronic-document product or packaged non-web software; uploaded documents are delivered as web content. Individual remarks therefore do not repeat this component-level exclusion.")
+    doc.p("These N/A claims are product-scope decisions, not outcomes inferred from an empty issue queue. Procurement reviewers should test them against the declared product, not accept them as silent exclusions.")
+    total_criteria = sum(len(chapter.get("criteria") or []) for chapter in catalog.get("chapters") or [])
+    doc.table("N/A claims and rationale", ["Component", "Criteria", "Factual basis", "Review state"], [
+        [Cell("Electronic Documents"), Cell(f"All {total_criteria}"), Cell("No standalone electronic-document product. Uploaded documents are delivered as web content."), Cell("Project-asserted; human confirmation required")],
+        [Cell("Software"), Cell(f"All {total_criteria}"), Cell("No packaged non-web software product. Drupal Core is web software."), Cell("Project-asserted; human confirmation required")],
+        [Cell("Web and Authoring Tool"), Cell("1.2.1, 1.2.3, 1.2.4, 1.2.5, 1.4.2"), Cell("No native audio/video playback, live audio/video, audio-description player, media-alternative feature or automatic audio control in Core. Contrib media players are separate products."), Cell("Project-asserted; human confirmation required")],
+    ])
+    doc.p("N/A is never used merely because no active issue is tagged. Any future N/A claim needs the same documented feature-absence basis and human review.")
     doc.h2("Draft status and ACR result terms")
-    doc.p("ACR result terms are defined here so the draft uses the same vocabulary as a completed ACR. No criterion result is assigned from an issue tag; issue-tagged and untagged criteria remain Not Evaluated until a reviewer completes the assessment.")
+    doc.p("ACR result terms are defined here so the draft uses the same vocabulary as a completed ACR. Results are proposed from the declared surface assessment and the known-barrier register; a reviewer must confirm every term and explanation.")
     doc.table("ACR result terms used in review", ["Term", "Meaning"], [
         ["Supports", "The product has at least one method of meeting the criterion, and the reviewer has evidence that it works for the evaluated scope."],
         ["Partially Supports", "Some product functionality meets the criterion; other functionality does not, and the reviewer can explain the boundary."],
         ["Does Not Support", "The majority of product functionality does not meet the criterion."],
         ["Not Applicable", "The criterion is not relevant to the product, and the reviewer records why."],
-        ["Not Evaluated", "No active tagged issue and no other evidence supports a per-criterion term. Absence of a tagged issue is not evidence of support."],
+        ["Not Evaluated", "No reviewed conformance evidence has been recorded. Reported issues do not decide this term, and absence of a tagged issue is not evidence of support."],
     ])
     doc.h2("Scope and evaluation method")
     doc.p(f"The evidence collection covers active, review-relevant Drupal Core Accessibility issues: Active, Needs review, Needs work, RTBC and Patch. Fixed, closed and postponed issues are excluded. The snapshot contains {len(findings)} active {_plural(len(findings), 'finding')}, of which {tagged} {_plural(tagged, 'carries', 'carry')} at least one explicit WCAG issue tag.")
@@ -751,11 +821,11 @@ def render_acr_narrative(analysis, output_dir):
             note += f" Removed in this line: {removed}."
         note += (" The core collection does not include the theme project queues; a theme's own ACR must cover those issues.")
         doc.p(note)
-    doc.h2("What Not Evaluated means")
-    doc.p("A Not Evaluated row means this issue-queue method has no positive evidence for that criterion. It is not a claim that the criterion does not apply, and the absence of an active tagged issue is not Supports.")
-    doc.p("This build does not assign Supports. A Supports or Not Applicable result requires a separate, human-reviewed evidence record: a test or code audit with a source and date, or a documented product-scope decision. The issue queue can establish reported barriers; it cannot establish that a criterion is met.")
-    doc.p("For example, 2.2.1 Timing Adjustable, 2.2.2 Pause, Stop, Hide and 2.3.1 Three Flashes or Below Threshold remain Not Evaluated when no active issue is tagged. That is a review gap, not a claim that Drupal does not need those criteria.")
-    doc.p("The media criteria 1.2.1, 1.2.3, 1.2.4 and 1.2.5 are different: they are Not Applicable because Drupal Core does not provide the relevant audio/video player or live-media feature. They are not Not Applicable because the queue is empty.")
+    doc.h2("How the draft results are assigned")
+    doc.p("The declared Drupal surface assessment is the baseline. Web and Authoring Tool are assessed surfaces. The active accessibility issue queue is the known-barrier register for those surfaces.")
+    doc.p("No conformance term is derived from issue presence or absence. Reported issues are listed separately as potential barriers. Does Not Support is not recorded because there is no explicit broad-failure evidence. Not Applicable is used only for documented feature absence. Every other criterion remains Not Evaluated until a reviewer records reviewed evidence.")
+    doc.p("This is an issue-queue attestation, not a WCAG-EM audit. A reported issue does not prove a barrier in this release, and an empty queue does not prove support. Automated coverage is partial and is reported separately.")
+    doc.p("The media criteria 1.2.1, 1.2.3, 1.2.4, 1.2.5 and 1.4.2 are Not Applicable because Drupal Core does not provide the relevant audio/video player, live-media feature or automatic audio control. They are not Not Applicable because the queue is empty.")
     doc.h2("Why this ACR is different")
     doc.p("A VPAT is a template; a completed report is an ACR. Most vendor ACRs are periodic, sample-based snapshots reviewed by legal or product management, with the vendor's issue queue kept separate. This report is an issue-queue attestation: it is generated from the full active Drupal Core Accessibility queue and keeps every cited issue linked.")
     doc.table("Conventional vendor ACR and this issue-queue attestation", ["Dimension", "Conventional vendor ACR", "This ACR"], [
@@ -838,16 +908,32 @@ def render_acr_narrative(analysis, output_dir):
         row_ids = []
         for criterion in chapter.get("criteria") or []:
             criterion_id = str(criterion.get("id"))
+            if criterion_id == "4.1.1":
+                continue
             items = by_criterion.get(criterion_id, [])
             alt_id = criterion.get("alt_id") or ""
             criterion_url = f"https://www.w3.org/TR/WCAG22/#{alt_id}" if alt_id else "https://www.w3.org/TR/WCAG22/"
             row_id = f"criterion-{_slug(criterion_id)}"
             row_ids.append(row_id)
+            impact = get_criterion_impact(criterion_id)
             rows.append([
                 RichCell(
+                    Icon(criterion_id),
                     Cell(f"{criterion_id} {criterion.get('handle') or ''}", criterion_url),
                     " ",
                     Permalink(f"Permalink to criterion {criterion_id} {criterion.get('handle') or ''}", f"#{row_id}"),
+                    *([Break(), Small("Introduced in WCAG " + impact["introduced_in"])] if impact and impact.get("introduced_in") in {"2.1", "2.2"} else []),
+                    Break(),
+                    Small("Affects: " + (impact or {}).get("affects_short", "")),
+                    Break(),
+                    Small("Barrier: " + (impact or {}).get("barrier_short", "")),
+                    Break(),
+                    (("Why this matters", "#human-impact")),
+                    Break(),
+                    Cell(
+                        "W3C Understanding",
+                        ((impact or {}).get("sources") or [{}])[0].get("url"),
+                    ) if impact else Small("User-impact description pending review."),
                 ),
                 _levels_cell(criterion_id, items),
                 _remarks_cell(criterion_id, items, ai_summaries.get(criterion_id)),
@@ -860,15 +946,49 @@ def render_acr_narrative(analysis, output_dir):
             row_ids=row_ids,
         )
 
-    doc.h2("Functional performance, hardware, software and support documentation")
+    results_by_criterion = {}
+    for chapter in (chapter_a, chapter_aa, chapter_aaa):
+        for criterion in (chapter or {}).get("criteria") or []:
+            criterion_id = str(criterion.get("id"))
+            results_by_criterion[criterion_id] = criterion_results(
+                criterion_id, by_criterion.get(criterion_id, [])
+            )
+    fpc = summarize_fpc(results_by_criterion)
+    doc.h2("Functional Performance Criteria (mapped)")
+    doc.p("These are mapped summaries of the WCAG evidence by functional impact. They are not an independent functional-performance evaluation and are not OpenACR FPC values. The OpenACR FPC chapter remains Not Evaluated.")
+    fpc_rows = []
+    for row in fpc["rows"]:
+        criteria = ", ".join(row["criteria"]) if len(row["criteria"]) <= 8 else ", ".join(row["criteria"][:8]) + "…"
+        basis = f"Mapped from {len(row['criteria'])} WCAG criteria; see the mapping source."
+        fpc_rows.append([Cell(row["label"]), Cell(row["status"]), Cell(criteria), Cell(basis)])
+    doc.table("Functional performance summary mapped from WCAG evidence", ["Functional performance criterion", "Mapped result", "WCAG criteria", "Basis"], fpc_rows)
+    doc.p("The Without Hearing mapping remains Not Evaluated because no reviewed functional-performance test is recorded. Drupal Core's native Web surface does not require hearing and provides no native audio/video, but the authoring support for captions and transcripts (1.2.2) still requires evaluation. Contrib media players are separate products and need their own evaluation.")
+    doc.links([
+        ("CivicActions accessibility data reference / FPC mapping", "https://github.com/CivicActions/accessibility-data-reference"),
+        ("Section 508 functional performance criteria", "https://www.access-board.gov/ict/"),
+    ])
+    doc.h2("Functional Performance, Hardware, Software and Support Documentation")
     doc.p("These Section 508/ACR chapters are not evaluated by this web issue-evidence pipeline. They are shown so the draft has the complete ACR shape; a reviewer must evaluate them or mark Not Applicable with a rationale.")
     rows = []
+    chapter_labels = {
+        "functional_performance_criteria": "Functional Performance Criteria",
+        "hardware": "Hardware",
+        "software": "Software",
+        "support_documentation_and_services": "Support Documentation and Services",
+    }
+    chapter_notes = {
+        "functional_performance_criteria": "A mapped functional-performance summary is provided above from WCAG evidence. It is not an independent FPC test; the OpenACR FPC chapter remains Not Evaluated.",
+        "hardware": "Outside the declared product scope: Drupal Core is web software with no hardware product in this assessment.",
+        "software": "Outside the declared product scope: no packaged non-web software product is included in this assessment.",
+        "support_documentation_and_services": "No separate support-documentation and services evaluation was performed for this draft.",
+    }
     for chapter in non_wcag:
+        chapter_id = chapter.get("id") or ""
         rows.append([
-            Cell(chapter.get("id") or ""),
+            Cell(chapter_labels.get(chapter_id, chapter_id.replace("_", " ").title())),
             Cell(str(len(chapter.get("criteria") or []))),
             Cell("Not Evaluated"),
-            Cell("Outside the web issue-evidence method's coverage. The pipeline collected issue/commit evidence only; no hardware, packaged software, functional-performance or support-documentation testing was performed."),
+            Cell(chapter_notes.get(chapter_id, "Not evaluated by this web issue-evidence method.")),
         ])
     doc.table("Non-WCAG ACR chapters", ["Chapter", "Criteria", "Draft result", "Remarks and explanations"], rows)
 
@@ -881,7 +1001,7 @@ def render_acr_narrative(analysis, output_dir):
     doc.ul([
         "Use the generic templates/drupal-acr-template.md as the reusable ACR shell.",
         "Record scope and wording notes in context/DRUPAL.md (or the matching product context file); context is not evidence.",
-        "Open ./index.html#issues and review the active issue evidence.",
+        "Open ./issues.html and review the active issue evidence.",
         "For inventory records, read the source issue and collect the missing comments, merge requests and target evidence.",
         "Verify each criterion against the installed product; do not treat an issue count as a severity or percentage.",
         "Complete the reviewer name, organization and approval record outside this generated draft.",
@@ -898,6 +1018,70 @@ def render_acr_narrative(analysis, output_dir):
         "No reproduction, assistive-technology testing, hardware testing or packaged-software testing is claimed.",
         "The product is a declared Drupal Core configuration; it is not every Drupal site.",
         "The draft does not establish legal compliance or a procurement-safe conformance claim.",
+    ])
+    doc.h2("Beyond WCAG: non-WCAG accessibility considerations")
+    considerations = load_considerations()
+    doc.p("This box is outside WCAG and outside the OpenACR result terms. It records accessibility topics that can create real barriers without a clean WCAG 2.2 AA success criterion. These are review prompts, not findings, and no Supports, Partially Supports or Does Not Support value is assigned.")
+    non_wcag_rows = []
+    for item in considerations.get("items") or []:
+        title = Cell(item.get("title"), item.get("source_url"))
+        why = item.get("why")
+        collect = item.get("what_to_collect")
+        status = f"{item.get('evidence_state')} · {item.get('review_status')}"
+        non_wcag_rows.append([title, Cell(why), Cell(collect), Cell(status)])
+    doc.table(
+        "Non-WCAG accessibility considerations",
+        ["Topic", "Why it matters", "Evidence to collect", "Review status"],
+        non_wcag_rows,
+    )
+    doc.p("EN 301 549 user preferences and motion-sensitivity concerns are examples of best-practice accessibility work that a WCAG-only report can miss. They need separate evidence and human review before any claim.")
+    doc.links([
+        ("EN 301 549 V3.2.1 (ETSI)", "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf"),
+        ("WCAG 2.3.3 Animation from Interactions", "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html"),
+        ("prefers-reduced-motion", "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion"),
+        ("forced-colors", "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/forced-colors"),
+    ])
+    doc.h2_anchor("Why these accessibility issues matter", "human-impact")
+    doc.p("Accessibility barriers can prevent people from finding information, completing tasks, communicating and using digital services independently. The barrier arises from the interaction between a person's needs and inaccessible technology, content or environments; disability itself is not the problem.")
+    doc.h3("Accessibility is a global concern")
+    doc.p("The World Health Organization estimates that approximately 1.3 billion people, or 16% of the world's population, experience significant disability. WHO also reports at least 2.2 billion people with near or distance vision impairment, and approximately 430 million people who require rehabilitation for disabling hearing loss.")
+    doc.p("These estimates use different definitions and overlap. They are context for the scale of accessibility needs, not counts of Drupal users and not estimates of people excluded by this release.")
+    stats = load_global_stats()
+    stat_rows = []
+    for item in stats.get("statistics") or []:
+        estimate = _format_population(item["value"])
+        if item.get("percentage"):
+            estimate += f" ({item['percentage']}%)"
+        stat_rows.append([
+            Cell(item.get("organization") or "Source", item.get("source_url")),
+            Cell(item.get("measure") or ""),
+            Cell(estimate),
+            Cell(item.get("population_definition") or item.get("geography") or ""),
+            Cell(item.get("source_publication_date") or "Not recorded"),
+            Cell("; ".join(item.get("limitations") or [])),
+        ])
+    doc.table("Global disability context (WHO)", ["Source", "Measure", "Estimate", "Population and scope", "Source date", "Limitations"], stat_rows)
+    doc.p(f"Repository verification date for these figures: {stats.get('verified_at', 'not recorded')}. Definitions and dates are retained rather than combining the populations.")
+    doc.h3("How barriers affect people")
+    doc.p("The same barrier can affect several functional needs. These examples are illustrative and are not a complete crosswalk.")
+    doc.table("Functional needs and representative barriers", ["Functional need", "Example barriers", "WCAG examples"], [
+        [Cell("Access without vision"), Cell("Missing image alternatives, inaccessible controls and structure"), Cell("1.1.1, 1.3.1, 4.1.2")],
+        [Cell("Access with limited vision"), Cell("Insufficient contrast, poor reflow, restricted text enlargement"), Cell("1.4.3, 1.4.4, 1.4.10")],
+        [Cell("Access without hearing"), Cell("Audio without captions or alternatives"), Cell("1.2.2, 1.2.4")],
+        [Cell("Alternative input and limited dexterity"), Cell("Keyboard inaccessibility, dragging requirements, small targets"), Cell("2.1.1, 2.5.7, 2.5.8")],
+        [Cell("Cognitive accessibility"), Cell("Complex instructions, redundant entry, inaccessible authentication"), Cell("3.3.2, 3.3.7, 3.3.8")],
+        [Cell("Protection from seizure triggers"), Cell("Excessive flashing"), Cell("2.3.1")],
+    ])
+    doc.h3("Why remediation matters for Drupal")
+    doc.p("Drupal Core is shared software used by many sites and downstream products. A defect in a reusable component can affect multiple deployments, and a fix can benefit them together. But an issue in Core does not prove that every Drupal site contains the barrier: the component may be disabled, the site may use another theme or implementation, the issue may affect only some interactions or roles, and the reported issue may not reproduce in this release. No Drupal installation count is used to estimate affected people.")
+    doc.h3("Sources, methodology and limitations")
+    doc.p("Criterion impact descriptions are proposed editorial summaries based on W3C Understanding documents and the functional needs in this report. Section 508 FPC and EN 301 549 relationships are maintained separately; EN 301 549 clause mapping is still pending. Global statistics come from WHO and retain their source dates, definitions and limitations.")
+    doc.p("These descriptions are not conformance assessments, do not establish that a barrier occurs in a particular Drupal deployment, and do not replace testing with disabled people. The impact records are marked proposed until a human reviewer records approval. No AI model is used as an authoritative source for a description or statistic.")
+    doc.links([
+        ("WHO: Disability", "https://www.who.int/news-room/fact-sheets/detail/disability-and-health"),
+        ("WHO: Blindness and vision impairment", "https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment"),
+        ("WHO: Deafness and hearing loss", "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss"),
+        ("W3C: How People with Disabilities Use the Web", "https://www.w3.org/WAI/people-use-web/"),
     ])
     doc.h2("References")
     doc.p("Every Drupal.org issue cited in the criterion tables is listed below by WCAG principle. Each group can be collapsed; each criterion keeps a stable reference anchor. Each link goes to the public issue where the barrier is discussed.")
@@ -938,6 +1122,7 @@ def render_acr_narrative(analysis, output_dir):
 
     markdown = doc.markdown()
     html = doc.html()
+    copy_sprite(output)
     (output / "acr.md").write_text(markdown, encoding="utf-8")
     (output / "acr.html").write_text(html + "\n", encoding="utf-8")
     return {"markdown": output / "acr.md", "html": output / "acr.html"}

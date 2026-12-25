@@ -1,0 +1,99 @@
+{
+  "schema_version": "0.1.0",
+  "target_id": "drupal-core-11.4.12",
+  "standard": "WCAG 2.2 AA",
+  "claims": [
+    {
+      "claim_id": "ife-sidebar-scenario-001",
+      "criterion": "3.3.3",
+      "assessment_target": "drupal-core-11.4.12",
+      "component_scope": "authoring-tool",
+      "surface": "authoring",
+      "claim": "In the imported Drupal Core Lab configuration (Drupal 12.0-dev, core commit d29add7e, Default Admin theme, 480 by 900 viewport, Chromium), using the Inline Form Errors link for the URL alias field opened the sidebar, placed the field in the viewport and moved focus to it, for both mouse and keyboard runs.",
+      "scope": {
+        "scenario": "3619127-pinned",
+        "product": "Drupal Core",
+        "release": "12.0-dev",
+        "theme": "default_admin",
+        "profile": "standard",
+        "viewport": "480x900",
+        "input_methods": ["mouse", "keyboard"],
+        "excluded": [
+          "Drupal Core 11.4.12",
+          "Claro and Olivero admin themes",
+          "other browsers and viewports",
+          "real screen-reader users"
+        ]
+      },
+      "evidence_refs": [
+        {
+          "id": "core-lab:3619127:20261125T182406:chromium:480x900",
+          "stance": "supports",
+          "note": "The after side records sidebarOpen, aliasFieldInViewport and aliasFieldFocused as true for mouse and keyboard runs."
+        }
+      ],
+      "coverage": {
+        "method": "executed-browser-and-keyboard",
+        "browsers": ["chromium"],
+        "assistive_technology": ["virtual-screen-reader"],
+        "manual_evaluation": false,
+        "real_assistive_technology": false,
+        "automated_axe": true
+      },
+      "limitations": [
+        "This claim describes the imported Core Lab configuration, not Drupal Core 11.4.12.",
+        "The tested stack is the merge request plus patch-0 and patch-1, not the merge-request head alone.",
+        "No real VoiceOver or NVDA pass is recorded.",
+        "One theme, one viewport and one form field scenario were exercised.",
+        "The imported result has not been independently reviewed for this project."
+      ],
+      "watch": {
+        "issue_ids": ["drupal:3619127"],
+        "criteria": ["3.3.3"]
+      },
+      "review_status": "unreviewed",
+      "conformance_result": null,
+      "synthetic": false
+    },
+    {
+      "claim_id": "ife-sidebar-target-evidence-002",
+      "criterion": "3.3.3",
+      "assessment_target": "drupal-core-11.4.12",
+      "component_scope": "authoring-tool",
+      "surface": "authoring",
+      "claim": "The available executed evidence does not establish that the Inline Form Errors sidebar focus behaviour is corrected on Drupal Core 11.4.12, because the imported scenario tested a different core commit, release line and installation configuration.",
+      "scope": {
+        "scenario": "3619127-pinned",
+        "reason": "exact target applicability is not established"
+      },
+      "evidence_refs": [
+        {
+          "id": "core-lab:3619127:20261125T182406:chromium:480x900",
+          "stance": "insufficient-evidence",
+          "note": "The imported result is relevant context but was not executed on the 11.4.12 tag commit or declared installation."
+        }
+      ],
+      "coverage": {
+        "method": "evidence-applicability-review",
+        "browsers": ["chromium"],
+        "assistive_technology": [],
+        "manual_evaluation": false,
+        "real_assistive_technology": false,
+        "automated_axe": false
+      },
+      "limitations": [
+        "A different commit and release line do not prove that the barrier is present or absent in 11.4.12.",
+        "The imported result does not test the stock 11.4.12 Standard profile or its themes.",
+        "No target-specific reproduction is available in this snapshot."
+      ],
+      "watch": {
+        "issue_ids": ["drupal:3619127"],
+        "criteria": ["3.3.3"]
+      },
+      "review_status": "unreviewed",
+      "conformance_result": null,
+      "synthetic": false
+    }
+  ],
+  "review_decisions": []
+}

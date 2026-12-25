@@ -1,0 +1,906 @@
+{
+  "schema_version": "0.2.0",
+  "artifact_type": "weekly-evidence-facts",
+  "generated_at": "2026-12-08",
+  "previous_generated_at": "2026-12-01T03:27:38Z",
+  "baseline": false,
+  "scope": {
+    "product": "Drupal Core",
+    "standards": [
+      "WCAG 2.2 AA",
+      "Section 508 (revised, 2017)"
+    ],
+    "acr_format": "OpenACR 0.1.0",
+    "active_statuses": [
+      1,
+      8,
+      13,
+      14,
+      15
+    ],
+    "fixed_and_closed_excluded": true
+  },
+  "counts": {
+    "active": 440,
+    "detailed": 67,
+    "inventory": 373,
+    "statuses": {
+      "Active": 236,
+      "Needs work": 180,
+      "Needs review": 20,
+      "Reviewed & tested by the community": 4
+    },
+    "previous_active": 441,
+    "previous_statuses": {
+      "Active": 238,
+      "Needs work": 175,
+      "Needs review": 24,
+      "Reviewed & tested by the community": 4
+    },
+    "changed": 26,
+    "unchanged": 414
+  },
+  "activity": {
+    "baseline": false,
+    "changed": [
+      {
+        "id": "drupal:3614747",
+        "title": "Error summary bullet points are announced by VoiceOver",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "inline_form_errors.module",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 8,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3634270",
+        "title": "Empty h1 heading from the 'Promoted Content' view when there is no content",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "base system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Active",
+        "new_comments": 3,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3636986",
+        "title": "The caret on details elements is invisible on hover and expansion in forced color mode",
+        "status": "Reviewed & tested by the community",
+        "status_code": 14,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Active",
+        "new_comments": 7,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3354876",
+        "title": "Media Thumbnail Formatter: alt and title null after upgrade D9",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "media system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 33,
+        "new_merge_requests": 2
+      },
+      {
+        "id": "drupal:3611425",
+        "title": " Navigation admin \"Extend\" button has hidden text before menu title",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "navigation.module",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "2.5.3"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 13,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3636987",
+        "title": "The position of the caret on select elements is shifted in forced color mode",
+        "status": "Active",
+        "status_code": 1,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Active",
+        "new_comments": 8,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3637246",
+        "title": "The styling of ckeditor buttons in the toolbar configuration field set has a too low color contrast and/or breaking style",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "ckeditor5.module",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.11"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 5,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:2942404",
+        "title": "System messages should be accessible",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "markup",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.3.1"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 5,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:2983456",
+        "title": "Expose triggering update of media metadata + thumbnail to end users",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "media system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.11"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 4,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3155130",
+        "title": "\"Edit summary\" toggle on text fields has many accessibility issues",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "markup",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 11,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3338664",
+        "title": "Migrate Nightwatch Axe tests to PHPUnit",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "other",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 3,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3348552",
+        "title": "Pager template fails accessibility tests for Ellipsis (\"...\") ",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "theme system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.3.1",
+          "4.1.2"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity"
+        ],
+        "previous_status": "Reviewed & tested by the community",
+        "new_comments": 2,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3590502",
+        "title": "Move local tasks out of the more actions button into the content header on admin pages",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "navigation.module",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 1,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3619387",
+        "title": "Indicate on forms sidebar toggle button that sidebar has child element errors",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "description-changed"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 6,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3642584",
+        "title": "Contextual links button shows HTML entities like &#39; in its label when the title has an apostrophe or ampersand",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "contextual.module",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 2,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:2279111",
+        "title": "Form API 'item' elements should not use the 'for' attribute",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "forms system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 5,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:2848307",
+        "title": "Inline errors not working on form table elements",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "inline_form_errors.module",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "3.3.1"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 1,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3545814",
+        "title": "Exposed filters with exposed operators are missing accessible names",
+        "status": "Reviewed & tested by the community",
+        "status_code": 14,
+        "component": "views.module",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "4.1.2"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 3,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3594809",
+        "title": "Use standard checkboxes on forms that require submission",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.3.1"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 1,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3619154",
+        "title": "Accessibility fixes for Admin theme's node add/edit sidebar toggle control",
+        "status": "Reviewed & tested by the community",
+        "status_code": 14,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity"
+        ],
+        "previous_status": "Reviewed & tested by the community",
+        "new_comments": 2,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3630208",
+        "title": "Decide how to handle sticky actions",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 2,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3637163",
+        "title": "The custom accent color field is in lack of a form validation check",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.11",
+          "1.4.3"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 1,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:2574721",
+        "title": "Provide access to action links in the modules page on small screens",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "extension system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.10"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 3,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3611419",
+        "title": "Media Library tabs child issue HTML",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "media system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 2,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3634547",
+        "title": "Make CKEditor balloon tooltips respect Admin light or dark mode",
+        "status": "Active",
+        "status_code": 1,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.11"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments"
+        ],
+        "previous_status": "Active",
+        "new_comments": 1,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3643847",
+        "title": "Some border colors and text colors are either too low and inconsistent between step one and two of adding a field",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.3"
+        ],
+        "change_reasons": [
+          "newly-active"
+        ],
+        "previous_status": null,
+        "new_comments": 0,
+        "new_merge_requests": 0
+      }
+    ],
+    "changed_count": 26,
+    "unchanged_count": 414,
+    "truncated": false
+  },
+  "new_active": [
+    {
+      "id": "drupal:3643847",
+      "title": "Some border colors and text colors are either too low and inconsistent between step one and two of adding a field",
+      "status": "Needs review",
+      "status_code": 8,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "1.4.3"
+      ]
+    }
+  ],
+  "new_active_count": 1,
+  "no_longer_active": [
+    {
+      "id": "drupal:3636143",
+      "title": "[regression] The toggle button border in the navigation sidebar has a too low color contrast in light mode",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "1.4.11"
+      ]
+    },
+    {
+      "id": "drupal:3637273",
+      "title": "The background of long text fields is white for basic and full HTML text formats in dark mode",
+      "status": "Needs review",
+      "status_code": 8,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "1.4.3"
+      ]
+    }
+  ],
+  "no_longer_active_count": 2,
+  "status_changes": [
+    {
+      "id": "drupal:2848307",
+      "title": "Inline errors not working on form table elements",
+      "from": "Needs review",
+      "to": "Needs work",
+      "from_code": 8,
+      "to_code": 13
+    },
+    {
+      "id": "drupal:2983456",
+      "title": "Expose triggering update of media metadata + thumbnail to end users",
+      "from": "Needs review",
+      "to": "Needs work",
+      "from_code": 8,
+      "to_code": 13
+    },
+    {
+      "id": "drupal:3338664",
+      "title": "Migrate Nightwatch Axe tests to PHPUnit",
+      "from": "Needs work",
+      "to": "Needs review",
+      "from_code": 13,
+      "to_code": 8
+    },
+    {
+      "id": "drupal:3348552",
+      "title": "Pager template fails accessibility tests for Ellipsis (\"...\") ",
+      "from": "Reviewed & tested by the community",
+      "to": "Needs work",
+      "from_code": 14,
+      "to_code": 13
+    },
+    {
+      "id": "drupal:3545814",
+      "title": "Exposed filters with exposed operators are missing accessible names",
+      "from": "Needs review",
+      "to": "Reviewed & tested by the community",
+      "from_code": 8,
+      "to_code": 14
+    },
+    {
+      "id": "drupal:3590502",
+      "title": "Move local tasks out of the more actions button into the content header on admin pages",
+      "from": "Needs review",
+      "to": "Needs work",
+      "from_code": 8,
+      "to_code": 13
+    },
+    {
+      "id": "drupal:3594809",
+      "title": "Use standard checkboxes on forms that require submission",
+      "from": "Needs review",
+      "to": "Needs work",
+      "from_code": 8,
+      "to_code": 13
+    },
+    {
+      "id": "drupal:3614747",
+      "title": "Error summary bullet points are announced by VoiceOver",
+      "from": "Needs work",
+      "to": "Needs review",
+      "from_code": 13,
+      "to_code": 8
+    },
+    {
+      "id": "drupal:3619387",
+      "title": "Indicate on forms sidebar toggle button that sidebar has child element errors",
+      "from": "Needs review",
+      "to": "Needs work",
+      "from_code": 8,
+      "to_code": 13
+    },
+    {
+      "id": "drupal:3634270",
+      "title": "Empty h1 heading from the 'Promoted Content' view when there is no content",
+      "from": "Active",
+      "to": "Needs review",
+      "from_code": 1,
+      "to_code": 8
+    },
+    {
+      "id": "drupal:3636986",
+      "title": "The caret on details elements is invisible on hover and expansion in forced color mode",
+      "from": "Active",
+      "to": "Reviewed & tested by the community",
+      "from_code": 1,
+      "to_code": 14
+    },
+    {
+      "id": "drupal:3637163",
+      "title": "The custom accent color field is in lack of a form validation check",
+      "from": "Needs review",
+      "to": "Needs work",
+      "from_code": 8,
+      "to_code": 13
+    }
+  ],
+  "status_change_count": 12,
+  "rtbc": [
+    {
+      "id": "drupal:3545814",
+      "title": "Exposed filters with exposed operators are missing accessible names",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "views.module",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "4.1.2"
+      ]
+    },
+    {
+      "id": "drupal:3619154",
+      "title": "Accessibility fixes for Admin theme's node add/edit sidebar toggle control",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    },
+    {
+      "id": "drupal:3630425",
+      "title": "Multi-value field widget table renders an empty <th> for the actions (Remove) column",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "field system",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    },
+    {
+      "id": "drupal:3636986",
+      "title": "The caret on details elements is invisible on hover and expansion in forced color mode",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    }
+  ],
+  "rtbc_count": 4,
+  "new_rtbc": [
+    {
+      "id": "drupal:3545814",
+      "title": "Exposed filters with exposed operators are missing accessible names",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "views.module",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "4.1.2"
+      ]
+    },
+    {
+      "id": "drupal:3636986",
+      "title": "The caret on details elements is invisible on hover and expansion in forced color mode",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    }
+  ],
+  "new_rtbc_count": 2,
+  "criteria": [
+    {
+      "criterion": "1.4.11",
+      "current": 21,
+      "previous": 22,
+      "delta": -1
+    }
+  ],
+  "criteria_changed_count": 1,
+  "targets": {
+    "drupal-core-10.6.21": {
+      "release": "10.6.21",
+      "findings": 440,
+      "by_applicability": {
+        "likely-affected": 52,
+        "unknown": 388
+      },
+      "by_evidence_status": {
+        "full": 67,
+        "inventory": 373
+      },
+      "fix_included_in_target": 0
+    },
+    "drupal-core-11.4.12": {
+      "release": "11.4.12",
+      "findings": 440,
+      "by_applicability": {
+        "likely-affected": 52,
+        "unknown": 388
+      },
+      "by_evidence_status": {
+        "full": 67,
+        "inventory": 373
+      },
+      "fix_included_in_target": 0
+    },
+    "drupal-core-12.0.0-alpha1": {
+      "release": "12.0.0-alpha1",
+      "findings": 440,
+      "by_applicability": {
+        "likely-affected": 46,
+        "unknown": 394
+      },
+      "by_evidence_status": {
+        "full": 67,
+        "inventory": 373
+      },
+      "fix_included_in_target": 0
+    },
+    "drupal-core-12.0.0-beta2": {
+      "release": "12.0.0-beta2",
+      "findings": 440,
+      "by_applicability": {
+        "likely-affected": 48,
+        "unknown": 392
+      },
+      "by_evidence_status": {
+        "full": 67,
+        "inventory": 373
+      },
+      "fix_included_in_target": 0
+    },
+    "drupal-core-main": {
+      "release": "12.0.x-dev",
+      "findings": 440,
+      "by_applicability": {
+        "likely-affected": 67,
+        "unknown": 373
+      },
+      "by_evidence_status": {
+        "full": 67,
+        "inventory": 373
+      },
+      "fix_included_in_target": 0
+    }
+  },
+  "target_finding_deltas": {
+    "drupal-core-10.6.21": {
+      "from": 441,
+      "to": 440
+    },
+    "drupal-core-11.4.12": {
+      "from": 441,
+      "to": 440
+    },
+    "drupal-core-12.0.0-alpha1": {
+      "from": 441,
+      "to": 440
+    },
+    "drupal-core-12.0.0-beta2": {
+      "from": 441,
+      "to": 440
+    },
+    "drupal-core-main": {
+      "from": 441,
+      "to": 440
+    }
+  },
+  "atag": {
+    "issues": 31,
+    "explicit_part_a": 0,
+    "explicit_part_b": 0,
+    "candidate_part_a": 0,
+    "candidate_part_b": 0,
+    "unspecified": 26,
+    "meta_issues": 5,
+    "missing_accessibility_tag": 0
+  },
+  "atag_deltas": {},
+  "artifacts": {
+    "changed": [
+      "drupal-core-10.6.21/acr.md",
+      "drupal-core-10.6.21/openacr.yaml",
+      "drupal-core-11.4.12/acr.md",
+      "drupal-core-11.4.12/openacr.yaml",
+      "drupal-core-12.0.0-alpha1/acr.md",
+      "drupal-core-12.0.0-alpha1/openacr.yaml",
+      "drupal-core-12.0.0-beta2/acr.md",
+      "drupal-core-12.0.0-beta2/openacr.yaml",
+      "drupal-core-main/acr.md",
+      "drupal-core-main/openacr.yaml"
+    ],
+    "changed_count": 10
+  },
+  "notes": [
+    "Active issues only; fixed, closed and postponed issues are excluded.",
+    "An issue missing from the active list is 'no longer active', not proof of a fix.",
+    "Inventory issues have no comments, merge requests or commit analysis.",
+    "The weekly digest is not an ACR and must not be used as a conformance result."
+  ]
+}

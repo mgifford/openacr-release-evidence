@@ -1,0 +1,817 @@
+{
+  "schema_version": "0.1.0",
+  "artifact_type": "claim-review-request",
+  "target_id": "drupal-core-11.4.12",
+  "product": "Drupal Core",
+  "release": "11.4.12",
+  "generated_from": "2026-12-08T02:51:32Z",
+  "disclaimer": "Review request only. No decision is recorded, no reviewer is named and no conformance result is assigned. The decision template is invalid until a named human edits it and binds it to the listed evidence digests.",
+  "claims": [
+    {
+      "claim_id": "ife-sidebar-scenario-001",
+      "criterion": "3.3.3",
+      "assessment_target": "drupal-core-11.4.12",
+      "component_scope": "authoring-tool",
+      "surface": "authoring",
+      "claim": "In the imported Drupal Core Lab configuration (Drupal 12.0-dev, core commit d29add7e, Default Admin theme, 480 by 900 viewport, Chromium), using the Inline Form Errors link for the URL alias field opened the sidebar, placed the field in the viewport and moved focus to it, for both mouse and keyboard runs.",
+      "scope": {
+        "scenario": "3619127-pinned",
+        "product": "Drupal Core",
+        "release": "12.0-dev",
+        "theme": "default_admin",
+        "profile": "standard",
+        "viewport": "480x900",
+        "input_methods": [
+          "mouse",
+          "keyboard"
+        ],
+        "excluded": [
+          "Drupal Core 11.4.12",
+          "Claro and Olivero admin themes",
+          "other browsers and viewports",
+          "real screen-reader users"
+        ]
+      },
+      "coverage": {
+        "method": "executed-browser-and-keyboard",
+        "browsers": [
+          "chromium"
+        ],
+        "assistive_technology": [
+          "virtual-screen-reader"
+        ],
+        "manual_evaluation": false,
+        "real_assistive_technology": false,
+        "automated_axe": true
+      },
+      "limitations": [
+        "This claim describes the imported Core Lab configuration, not Drupal Core 11.4.12.",
+        "The tested stack is the merge request plus patch-0 and patch-1, not the merge-request head alone.",
+        "No real VoiceOver or NVDA pass is recorded.",
+        "One theme, one viewport and one form field scenario were exercised.",
+        "The imported result has not been independently reviewed for this project."
+      ],
+      "claim_digest": "2a8d364808709cd55820c022d3b33da1df34ca4a9678a801fc4bacb3814046d3",
+      "evidence": [
+        {
+          "id": "core-lab:3619127:20261125T182406:chromium:480x900",
+          "issue_id": "drupal:3619127",
+          "evidence_type": "executed-behavioural-scenario",
+          "source_id": "drupal-core-lab",
+          "source_repository": "https://github.com/mgifford/drupal-core-lab",
+          "source_revision": "528734178bdd528f4ea6acb40e3f46918219872d",
+          "source_url": "https://github.com/mgifford/drupal-core-lab/blob/528734178bdd528f4ea6acb40e3f46918219872d/reports/issues/3619127/playwright/2026-11-25T18-24-01-577Z-chromium-light-480x900/results.json",
+          "tested_source": {
+            "repository": "https://git.drupalcode.org/project/drupal.git",
+            "commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+            "commit_short": "d29add7e",
+            "date": "d29add7e 2026-09-30"
+          },
+          "product": "Drupal Core",
+          "release": "12.0-dev",
+          "installation": {
+            "drupal_version": "12.0-dev",
+            "php_version": "8.5.7",
+            "profile": "standard",
+            "themes": [
+              "default_admin"
+            ],
+            "theme": {
+              "default": "default_admin",
+              "admin": "default_admin"
+            },
+            "enabled_modules": [
+              "announcements_feed",
+              "automated_cron",
+              "big_pipe",
+              "block",
+              "block_content",
+              "breakpoint",
+              "ckeditor5",
+              "config",
+              "contextual",
+              "core_lab_observability",
+              "datetime",
+              "dblog",
+              "dynamic_page_cache",
+              "editor",
+              "field",
+              "field_ui",
+              "file",
+              "filter",
+              "help",
+              "image",
+              "inline_form_errors",
+              "layout_builder",
+              "layout_discovery",
+              "link",
+              "menu_link_content",
+              "menu_ui",
+              "navigation",
+              "node",
+              "options",
+              "page_cache",
+              "path",
+              "path_alias",
+              "sqlite",
+              "standard",
+              "system",
+              "taxonomy",
+              "text",
+              "update",
+              "user",
+              "views",
+              "views_ui"
+            ],
+            "language": "en",
+            "user_role": "not-recorded"
+          },
+          "environment": {
+            "browser": "chromium",
+            "browser_version": "159.0.8154.6",
+            "os": "darwin arm64",
+            "viewport": {
+              "width": 480,
+              "height": 900
+            },
+            "color_scheme": "light",
+            "forced_colors": false,
+            "assistive_technology": []
+          },
+          "scenario": {
+            "id": "3619127-pinned",
+            "version": 2,
+            "executed_at": "2026-11-25T18:24:06.165Z",
+            "input_methods": [
+              "keyboard",
+              "mouse"
+            ]
+          },
+          "outcome": "reproduced-and-fixed",
+          "observed": {
+            "before": {
+              "mouse": {
+                "sidebarOpen": false,
+                "aliasFieldFocused": false,
+                "aliasFieldInViewport": false,
+                "focused": "body",
+                "savedMobilePreference": "false",
+                "path": "/node/add/article"
+              },
+              "keyboard": {
+                "sidebarOpen": false,
+                "aliasFieldFocused": false,
+                "aliasFieldInViewport": false,
+                "focused": "body",
+                "savedMobilePreference": "false",
+                "path": "/node/add/article"
+              }
+            },
+            "after": {
+              "mouse": {
+                "sidebarOpen": true,
+                "aliasFieldFocused": true,
+                "aliasFieldInViewport": true,
+                "focused": "input[name=path[0][alias]]",
+                "savedMobilePreference": "false",
+                "path": "/node/add/article"
+              },
+              "keyboard": {
+                "sidebarOpen": true,
+                "aliasFieldFocused": true,
+                "aliasFieldInViewport": true,
+                "focused": "input[name=path[0][alias]]",
+                "savedMobilePreference": "false",
+                "path": "/node/add/article"
+              }
+            }
+          },
+          "assertions": {
+            "verdict": "reproduced-and-fixed",
+            "unexpected": 0,
+            "axe_violations": {
+              "before": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "after": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "javascript_errors": {
+              "before": 0,
+              "after": 0
+            }
+          },
+          "regression_sensitivity": {
+            "status": "reported-by-source",
+            "source": "reports/issues/3619127/EVIDENCE.md",
+            "phpunit": {
+              "test": "AdminInlineFormErrorsTest",
+              "before": "Failed at the field-visibility assertion after 10 assertions.",
+              "after": "Passed with 13 assertions."
+            },
+            "reverse_mutation": {
+              "mutation": "Restore the persisting showSidebar() call in the fragment handler (omit the non-persisting argument).",
+              "expected_failure": "The localStorage assertion fails.",
+              "observed": "The test fails at the localStorage assertion, so that assertion detects the preference regression.",
+              "status": "reported-by-source"
+            },
+            "note": "The source reports these results as actual runs. OpenACR Release Evidence did not execute them and does not derive criterion conformance from them."
+          },
+          "limitations": [
+            "The result was executed by Drupal Core Lab, not by OpenACR Release Evidence.",
+            "The tested stack is the MR plus patch-0 and patch-1, not the merge-request head alone.",
+            "Only Chromium-class automation and one narrow viewport are recorded in this machine-readable result; no real VoiceOver or NVDA pass was done.",
+            "Only the Default Admin theme and the Article URL alias field scenario were exercised.",
+            "The source report is a DRAFT until a person reviews it; the issue remains Needs review and the MR has changes requested.",
+            "The tested commit d29add7e is a 12.0-dev commit, not the exact commit of any declared 11.4.x or 12.0.x release target.",
+            "No real screen-reader pass is recorded in the machine-readable result."
+          ],
+          "executed_by_source": true,
+          "executed_here": false,
+          "review_status": "unreviewed",
+          "material_digest": "22a7a5a5960a640db6de1842e2eec29f3a0c81b4dbf562500ad7f8757572a305",
+          "content_digest": "e72c8e4fdbf24f47908ed74f0667e1b78d204a8cd4c2758535031bf2c691382a",
+          "compatibility": {
+            "target_id": "drupal-core-11.4.12",
+            "product": "Drupal Core",
+            "release": "11.4.12",
+            "ref": "11.4.12",
+            "target_commit": "aa556ff13046baca57d5f69fac25c96fc30b4f43",
+            "tested_commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+            "target_applicability": "not-established",
+            "target_verified": false,
+            "target_verification": {
+              "status": "not-established",
+              "reviewer": null,
+              "reviewed_at": null
+            },
+            "reuse_classification": "requires-revalidation",
+            "reasons": [
+              "The result was executed on a different release line. The scenario and method can inform this target, but the behaviour must be re-executed on the exact target commit and configuration before it is treated as target evidence."
+            ]
+          },
+          "stance": "supports",
+          "note": "The after side records sidebarOpen, aliasFieldInViewport and aliasFieldFocused as true for mouse and keyboard runs."
+        }
+      ],
+      "questions": [
+        "Does the claim state exactly what the cited evidence established, without widening it to the criterion?",
+        "Is the declared coverage sufficient for the wording, including browser, assistive technology and user preference?",
+        "Are the limitations complete enough for a reader who will not open the source artifact?",
+        "Evidence core-lab:3619127:20261125T182406:chromium:480x900 is classified requires-revalidation for this target. Is that acceptable for the claim as worded, or must the scenario be re-executed?",
+        "Evidence core-lab:3619127:20261125T182406:chromium:480x900 records no real assistive-technology session. Does the claim rely only on browser automation or a virtual screen reader?"
+      ],
+      "review_status": "unreviewed",
+      "conformance_result": null
+    },
+    {
+      "claim_id": "ife-sidebar-target-evidence-002",
+      "criterion": "3.3.3",
+      "assessment_target": "drupal-core-11.4.12",
+      "component_scope": "authoring-tool",
+      "surface": "authoring",
+      "claim": "The available executed evidence does not establish that the Inline Form Errors sidebar focus behaviour is corrected on Drupal Core 11.4.12, because the imported scenario tested a different core commit, release line and installation configuration.",
+      "scope": {
+        "scenario": "3619127-pinned",
+        "reason": "exact target applicability is not established"
+      },
+      "coverage": {
+        "method": "evidence-applicability-review",
+        "browsers": [
+          "chromium"
+        ],
+        "assistive_technology": [],
+        "manual_evaluation": false,
+        "real_assistive_technology": false,
+        "automated_axe": false
+      },
+      "limitations": [
+        "A different commit and release line do not prove that the barrier is present or absent in 11.4.12.",
+        "The imported result does not test the stock 11.4.12 Standard profile or its themes.",
+        "No target-specific reproduction is available in this snapshot."
+      ],
+      "claim_digest": "d3d516f04cc9785c4dede88c29f45b63c7efe97f23a8fb95dc73ec9dd9eb7b11",
+      "evidence": [
+        {
+          "id": "core-lab:3619127:20261125T182406:chromium:480x900",
+          "issue_id": "drupal:3619127",
+          "evidence_type": "executed-behavioural-scenario",
+          "source_id": "drupal-core-lab",
+          "source_repository": "https://github.com/mgifford/drupal-core-lab",
+          "source_revision": "528734178bdd528f4ea6acb40e3f46918219872d",
+          "source_url": "https://github.com/mgifford/drupal-core-lab/blob/528734178bdd528f4ea6acb40e3f46918219872d/reports/issues/3619127/playwright/2026-11-25T18-24-01-577Z-chromium-light-480x900/results.json",
+          "tested_source": {
+            "repository": "https://git.drupalcode.org/project/drupal.git",
+            "commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+            "commit_short": "d29add7e",
+            "date": "d29add7e 2026-09-30"
+          },
+          "product": "Drupal Core",
+          "release": "12.0-dev",
+          "installation": {
+            "drupal_version": "12.0-dev",
+            "php_version": "8.5.7",
+            "profile": "standard",
+            "themes": [
+              "default_admin"
+            ],
+            "theme": {
+              "default": "default_admin",
+              "admin": "default_admin"
+            },
+            "enabled_modules": [
+              "announcements_feed",
+              "automated_cron",
+              "big_pipe",
+              "block",
+              "block_content",
+              "breakpoint",
+              "ckeditor5",
+              "config",
+              "contextual",
+              "core_lab_observability",
+              "datetime",
+              "dblog",
+              "dynamic_page_cache",
+              "editor",
+              "field",
+              "field_ui",
+              "file",
+              "filter",
+              "help",
+              "image",
+              "inline_form_errors",
+              "layout_builder",
+              "layout_discovery",
+              "link",
+              "menu_link_content",
+              "menu_ui",
+              "navigation",
+              "node",
+              "options",
+              "page_cache",
+              "path",
+              "path_alias",
+              "sqlite",
+              "standard",
+              "system",
+              "taxonomy",
+              "text",
+              "update",
+              "user",
+              "views",
+              "views_ui"
+            ],
+            "language": "en",
+            "user_role": "not-recorded"
+          },
+          "environment": {
+            "browser": "chromium",
+            "browser_version": "159.0.8154.6",
+            "os": "darwin arm64",
+            "viewport": {
+              "width": 480,
+              "height": 900
+            },
+            "color_scheme": "light",
+            "forced_colors": false,
+            "assistive_technology": []
+          },
+          "scenario": {
+            "id": "3619127-pinned",
+            "version": 2,
+            "executed_at": "2026-11-25T18:24:06.165Z",
+            "input_methods": [
+              "keyboard",
+              "mouse"
+            ]
+          },
+          "outcome": "reproduced-and-fixed",
+          "observed": {
+            "before": {
+              "mouse": {
+                "sidebarOpen": false,
+                "aliasFieldFocused": false,
+                "aliasFieldInViewport": false,
+                "focused": "body",
+                "savedMobilePreference": "false",
+                "path": "/node/add/article"
+              },
+              "keyboard": {
+                "sidebarOpen": false,
+                "aliasFieldFocused": false,
+                "aliasFieldInViewport": false,
+                "focused": "body",
+                "savedMobilePreference": "false",
+                "path": "/node/add/article"
+              }
+            },
+            "after": {
+              "mouse": {
+                "sidebarOpen": true,
+                "aliasFieldFocused": true,
+                "aliasFieldInViewport": true,
+                "focused": "input[name=path[0][alias]]",
+                "savedMobilePreference": "false",
+                "path": "/node/add/article"
+              },
+              "keyboard": {
+                "sidebarOpen": true,
+                "aliasFieldFocused": true,
+                "aliasFieldInViewport": true,
+                "focused": "input[name=path[0][alias]]",
+                "savedMobilePreference": "false",
+                "path": "/node/add/article"
+              }
+            }
+          },
+          "assertions": {
+            "verdict": "reproduced-and-fixed",
+            "unexpected": 0,
+            "axe_violations": {
+              "before": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "after": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "javascript_errors": {
+              "before": 0,
+              "after": 0
+            }
+          },
+          "regression_sensitivity": {
+            "status": "reported-by-source",
+            "source": "reports/issues/3619127/EVIDENCE.md",
+            "phpunit": {
+              "test": "AdminInlineFormErrorsTest",
+              "before": "Failed at the field-visibility assertion after 10 assertions.",
+              "after": "Passed with 13 assertions."
+            },
+            "reverse_mutation": {
+              "mutation": "Restore the persisting showSidebar() call in the fragment handler (omit the non-persisting argument).",
+              "expected_failure": "The localStorage assertion fails.",
+              "observed": "The test fails at the localStorage assertion, so that assertion detects the preference regression.",
+              "status": "reported-by-source"
+            },
+            "note": "The source reports these results as actual runs. OpenACR Release Evidence did not execute them and does not derive criterion conformance from them."
+          },
+          "limitations": [
+            "The result was executed by Drupal Core Lab, not by OpenACR Release Evidence.",
+            "The tested stack is the MR plus patch-0 and patch-1, not the merge-request head alone.",
+            "Only Chromium-class automation and one narrow viewport are recorded in this machine-readable result; no real VoiceOver or NVDA pass was done.",
+            "Only the Default Admin theme and the Article URL alias field scenario were exercised.",
+            "The source report is a DRAFT until a person reviews it; the issue remains Needs review and the MR has changes requested.",
+            "The tested commit d29add7e is a 12.0-dev commit, not the exact commit of any declared 11.4.x or 12.0.x release target.",
+            "No real screen-reader pass is recorded in the machine-readable result."
+          ],
+          "executed_by_source": true,
+          "executed_here": false,
+          "review_status": "unreviewed",
+          "material_digest": "22a7a5a5960a640db6de1842e2eec29f3a0c81b4dbf562500ad7f8757572a305",
+          "content_digest": "e72c8e4fdbf24f47908ed74f0667e1b78d204a8cd4c2758535031bf2c691382a",
+          "compatibility": {
+            "target_id": "drupal-core-11.4.12",
+            "product": "Drupal Core",
+            "release": "11.4.12",
+            "ref": "11.4.12",
+            "target_commit": "aa556ff13046baca57d5f69fac25c96fc30b4f43",
+            "tested_commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+            "target_applicability": "not-established",
+            "target_verified": false,
+            "target_verification": {
+              "status": "not-established",
+              "reviewer": null,
+              "reviewed_at": null
+            },
+            "reuse_classification": "requires-revalidation",
+            "reasons": [
+              "The result was executed on a different release line. The scenario and method can inform this target, but the behaviour must be re-executed on the exact target commit and configuration before it is treated as target evidence."
+            ]
+          },
+          "stance": "insufficient-evidence",
+          "note": "The imported result is relevant context but was not executed on the 11.4.12 tag commit or declared installation."
+        }
+      ],
+      "questions": [
+        "Does the claim state exactly what the cited evidence established, without widening it to the criterion?",
+        "Is the declared coverage sufficient for the wording, including browser, assistive technology and user preference?",
+        "Are the limitations complete enough for a reader who will not open the source artifact?",
+        "What evidence would be needed before this claim could become a positive observation?",
+        "Evidence core-lab:3619127:20261125T182406:chromium:480x900 is classified requires-revalidation for this target. Is that acceptable for the claim as worded, or must the scenario be re-executed?",
+        "Evidence core-lab:3619127:20261125T182406:chromium:480x900 records no real assistive-technology session. Does the claim rely only on browser automation or a virtual screen reader?"
+      ],
+      "review_status": "unreviewed",
+      "conformance_result": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "core-lab:3619127:20261125T182406:chromium:480x900",
+      "issue_id": "drupal:3619127",
+      "evidence_type": "executed-behavioural-scenario",
+      "source_id": "drupal-core-lab",
+      "source_repository": "https://github.com/mgifford/drupal-core-lab",
+      "source_revision": "528734178bdd528f4ea6acb40e3f46918219872d",
+      "source_url": "https://github.com/mgifford/drupal-core-lab/blob/528734178bdd528f4ea6acb40e3f46918219872d/reports/issues/3619127/playwright/2026-11-25T18-24-01-577Z-chromium-light-480x900/results.json",
+      "tested_source": {
+        "repository": "https://git.drupalcode.org/project/drupal.git",
+        "commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+        "commit_short": "d29add7e",
+        "date": "d29add7e 2026-09-30"
+      },
+      "product": "Drupal Core",
+      "release": "12.0-dev",
+      "installation": {
+        "drupal_version": "12.0-dev",
+        "php_version": "8.5.7",
+        "profile": "standard",
+        "themes": [
+          "default_admin"
+        ],
+        "theme": {
+          "default": "default_admin",
+          "admin": "default_admin"
+        },
+        "enabled_modules": [
+          "announcements_feed",
+          "automated_cron",
+          "big_pipe",
+          "block",
+          "block_content",
+          "breakpoint",
+          "ckeditor5",
+          "config",
+          "contextual",
+          "core_lab_observability",
+          "datetime",
+          "dblog",
+          "dynamic_page_cache",
+          "editor",
+          "field",
+          "field_ui",
+          "file",
+          "filter",
+          "help",
+          "image",
+          "inline_form_errors",
+          "layout_builder",
+          "layout_discovery",
+          "link",
+          "menu_link_content",
+          "menu_ui",
+          "navigation",
+          "node",
+          "options",
+          "page_cache",
+          "path",
+          "path_alias",
+          "sqlite",
+          "standard",
+          "system",
+          "taxonomy",
+          "text",
+          "update",
+          "user",
+          "views",
+          "views_ui"
+        ],
+        "language": "en",
+        "user_role": "not-recorded"
+      },
+      "environment": {
+        "browser": "chromium",
+        "browser_version": "159.0.8154.6",
+        "os": "darwin arm64",
+        "viewport": {
+          "width": 480,
+          "height": 900
+        },
+        "color_scheme": "light",
+        "forced_colors": false,
+        "assistive_technology": []
+      },
+      "scenario": {
+        "id": "3619127-pinned",
+        "version": 2,
+        "executed_at": "2026-11-25T18:24:06.165Z",
+        "input_methods": [
+          "keyboard",
+          "mouse"
+        ]
+      },
+      "outcome": "reproduced-and-fixed",
+      "observed": {
+        "before": {
+          "mouse": {
+            "sidebarOpen": false,
+            "aliasFieldFocused": false,
+            "aliasFieldInViewport": false,
+            "focused": "body",
+            "savedMobilePreference": "false",
+            "path": "/node/add/article"
+          },
+          "keyboard": {
+            "sidebarOpen": false,
+            "aliasFieldFocused": false,
+            "aliasFieldInViewport": false,
+            "focused": "body",
+            "savedMobilePreference": "false",
+            "path": "/node/add/article"
+          }
+        },
+        "after": {
+          "mouse": {
+            "sidebarOpen": true,
+            "aliasFieldFocused": true,
+            "aliasFieldInViewport": true,
+            "focused": "input[name=path[0][alias]]",
+            "savedMobilePreference": "false",
+            "path": "/node/add/article"
+          },
+          "keyboard": {
+            "sidebarOpen": true,
+            "aliasFieldFocused": true,
+            "aliasFieldInViewport": true,
+            "focused": "input[name=path[0][alias]]",
+            "savedMobilePreference": "false",
+            "path": "/node/add/article"
+          }
+        }
+      },
+      "assertions": {
+        "verdict": "reproduced-and-fixed",
+        "unexpected": 0,
+        "axe_violations": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "javascript_errors": {
+          "before": 0,
+          "after": 0
+        }
+      },
+      "regression_sensitivity": {
+        "status": "reported-by-source",
+        "source": "reports/issues/3619127/EVIDENCE.md",
+        "phpunit": {
+          "test": "AdminInlineFormErrorsTest",
+          "before": "Failed at the field-visibility assertion after 10 assertions.",
+          "after": "Passed with 13 assertions."
+        },
+        "reverse_mutation": {
+          "mutation": "Restore the persisting showSidebar() call in the fragment handler (omit the non-persisting argument).",
+          "expected_failure": "The localStorage assertion fails.",
+          "observed": "The test fails at the localStorage assertion, so that assertion detects the preference regression.",
+          "status": "reported-by-source"
+        },
+        "note": "The source reports these results as actual runs. OpenACR Release Evidence did not execute them and does not derive criterion conformance from them."
+      },
+      "limitations": [
+        "The result was executed by Drupal Core Lab, not by OpenACR Release Evidence.",
+        "The tested stack is the MR plus patch-0 and patch-1, not the merge-request head alone.",
+        "Only Chromium-class automation and one narrow viewport are recorded in this machine-readable result; no real VoiceOver or NVDA pass was done.",
+        "Only the Default Admin theme and the Article URL alias field scenario were exercised.",
+        "The source report is a DRAFT until a person reviews it; the issue remains Needs review and the MR has changes requested.",
+        "The tested commit d29add7e is a 12.0-dev commit, not the exact commit of any declared 11.4.x or 12.0.x release target.",
+        "No real screen-reader pass is recorded in the machine-readable result."
+      ],
+      "executed_by_source": true,
+      "executed_here": false,
+      "review_status": "unreviewed",
+      "material_digest": "22a7a5a5960a640db6de1842e2eec29f3a0c81b4dbf562500ad7f8757572a305",
+      "content_digest": "e72c8e4fdbf24f47908ed74f0667e1b78d204a8cd4c2758535031bf2c691382a",
+      "compatibility": {
+        "target_id": "drupal-core-11.4.12",
+        "product": "Drupal Core",
+        "release": "11.4.12",
+        "ref": "11.4.12",
+        "target_commit": "aa556ff13046baca57d5f69fac25c96fc30b4f43",
+        "tested_commit": "d29add7ebc18954dcb88877ed38b5bd88cdbf967",
+        "target_applicability": "not-established",
+        "target_verified": false,
+        "target_verification": {
+          "status": "not-established",
+          "reviewer": null,
+          "reviewed_at": null
+        },
+        "reuse_classification": "requires-revalidation",
+        "reasons": [
+          "The result was executed on a different release line. The scenario and method can inform this target, but the behaviour must be re-executed on the exact target commit and configuration before it is treated as target evidence."
+        ]
+      },
+      "cited_by": [
+        {
+          "claim_id": "ife-sidebar-scenario-001",
+          "stance": "supports"
+        },
+        {
+          "claim_id": "ife-sidebar-target-evidence-002",
+          "stance": "insufficient-evidence"
+        }
+      ]
+    }
+  ],
+  "review_questions": [
+    "Are the limitations complete enough for a reader who will not open the source artifact?",
+    "Does the claim state exactly what the cited evidence established, without widening it to the criterion?",
+    "Evidence core-lab:3619127:20261125T182406:chromium:480x900 is classified requires-revalidation for this target. Is that acceptable for the claim as worded, or must the scenario be re-executed?",
+    "Evidence core-lab:3619127:20261125T182406:chromium:480x900 records no real assistive-technology session. Does the claim rely only on browser automation or a virtual screen reader?",
+    "Is the declared coverage sufficient for the wording, including browser, assistive technology and user preference?",
+    "What evidence would be needed before this claim could become a positive observation?"
+  ],
+  "decision_template": {
+    "review_decisions": [
+      {
+        "decision_id": "REPLACE-WITH-A-STABLE-ID",
+        "claim_id": "ife-sidebar-scenario-001",
+        "decision": "REPLACE-WITH-ONE-OF: reviewed, rejected, contested, insufficient-evidence",
+        "reviewer": "REPLACE-WITH-A-NAMED-HUMAN-REVIEWER",
+        "reviewed_at": "YYYY-MM-DD",
+        "rationale": "REPLACE WITH THE REVIEW RATIONALE",
+        "limitations": [],
+        "outstanding_questions": [],
+        "revalidation_triggers": [
+          "new-contradictory-evidence",
+          "browser-change",
+          "assistive-technology-change",
+          "scenario-change"
+        ],
+        "binding": {
+          "claim_digest": "2a8d364808709cd55820c022d3b33da1df34ca4a9678a801fc4bacb3814046d3",
+          "evidence_digests": {
+            "core-lab:3619127:20261125T182406:chromium:480x900": "22a7a5a5960a640db6de1842e2eec29f3a0c81b4dbf562500ad7f8757572a305"
+          },
+          "evidence_content_digests": {
+            "core-lab:3619127:20261125T182406:chromium:480x900": "e72c8e4fdbf24f47908ed74f0667e1b78d204a8cd4c2758535031bf2c691382a"
+          }
+        }
+      },
+      {
+        "decision_id": "REPLACE-WITH-A-STABLE-ID",
+        "claim_id": "ife-sidebar-target-evidence-002",
+        "decision": "REPLACE-WITH-ONE-OF: reviewed, rejected, contested, insufficient-evidence",
+        "reviewer": "REPLACE-WITH-A-NAMED-HUMAN-REVIEWER",
+        "reviewed_at": "YYYY-MM-DD",
+        "rationale": "REPLACE WITH THE REVIEW RATIONALE",
+        "limitations": [],
+        "outstanding_questions": [],
+        "revalidation_triggers": [
+          "new-contradictory-evidence",
+          "browser-change",
+          "assistive-technology-change",
+          "scenario-change"
+        ],
+        "binding": {
+          "claim_digest": "d3d516f04cc9785c4dede88c29f45b63c7efe97f23a8fb95dc73ec9dd9eb7b11",
+          "evidence_digests": {
+            "core-lab:3619127:20261125T182406:chromium:480x900": "22a7a5a5960a640db6de1842e2eec29f3a0c81b4dbf562500ad7f8757572a305"
+          },
+          "evidence_content_digests": {
+            "core-lab:3619127:20261125T182406:chromium:480x900": "e72c8e4fdbf24f47908ed74f0667e1b78d204a8cd4c2758535031bf2c691382a"
+          }
+        }
+      }
+    ]
+  },
+  "allowed_review_states": [
+    "unreviewed",
+    "under-review",
+    "reviewed",
+    "rejected",
+    "contested",
+    "stale",
+    "superseded"
+  ],
+  "allowed_stances": [
+    "supports",
+    "challenges",
+    "informs",
+    "not-applicable",
+    "insufficient-evidence"
+  ]
+}

@@ -34,6 +34,29 @@ reviewer identity or attributable review record. A new artifact must not
 silently overwrite a reviewed decision; it should mark it `stale` and request
 re-review.
 
+## Claims, review and publication
+
+A criterion claim records a narrow observation under a declared target,
+component and coverage. It is not a criterion decision. Every claim carries
+`conformance_result: null`, and evidence references declare whether they support,
+challenge, inform or fail to establish the claim.
+
+A review decision is separate. It names a human reviewer or attributable record,
+states the rationale and limitations, and is bound to the claim digest and the
+material digest of each cited evidence record. A material evidence change makes
+the dependent claim `stale`; it does not rewrite the historical decision or
+invalidate unrelated claims.
+
+`publication-check` is not a conformance certification. It verifies that the
+structural, evidence-integrity, assessment-review and authorization layers were
+satisfied for one exact report. A passing result means those governance steps
+were documented. It does not prove the accessibility judgment is correct, and it
+does not establish legal compliance.
+
+See [`CLAIMS-AND-REVIEW.md`](CLAIMS-AND-REVIEW.md),
+[`REVALIDATION.md`](REVALIDATION.md) and
+[`PUBLICATION-READINESS.md`](PUBLICATION-READINESS.md).
+
 ## OpenACR draft export
 
 `openacr.yaml` is a **validated draft**, not a final conformance decision. It
@@ -62,10 +85,11 @@ not receive a release applicability conclusion.
 ## ACR narrative
 
 The ACR narrative uses a draft issue-queue evidence summary. Web and Authoring
-Tool remain `Not Evaluated`; Electronic Documents and Software are Not Applicable
-from documented product scope. Issue-tagged and untagged criteria remain `Not
-Evaluated`; issue reports are not release reproductions. A reviewer must assess
-the criterion-evidence ledger and sign off every term. The
+Tool remain Not Evaluated: reported issues do not produce Partially Supports and
+an empty queue does not produce Supports. Electronic Documents and Software are
+Not Applicable from documented product scope. Does Not Support requires explicit
+broad-failure evidence and is not emitted automatically. Issue reports are not
+release reproductions; a reviewer must record every conformance term. The
 narrative does not replace the OpenACR YAML and does not inherit ATAG results.
 
 ## Issue-queue attestation versus a periodic vendor ACR
@@ -110,3 +134,22 @@ restricted use. Never auto-fill `Supports`. Do not describe the current YAML
 worksheet as a valid or import-ready OpenACR.
 
 Changes to this policy require public review under `GOVERNANCE.md`.
+
+## N/A claims are audited
+
+Every Not Applicable value needs a factual product-scope explanation. The current
+claims are:
+
+- Electronic Documents: no standalone electronic-document product; uploaded
+  documents are delivered as web content.
+- Software: no packaged non-web software product.
+- Web and Authoring Tool for 1.2.1/1.2.3/1.2.4/1.2.5/1.4.2: no native
+  audio/video player, live audio/video, audio-description player,
+  media-alternative feature or automatic audio control in Core.
+
+The ACR carries a single introduction paragraph for the component-wide
+Electronic Documents/Software exclusion and a **Not Applicable claim review**
+table. It does not repeat that paragraph in every criterion row. Criterion-
+specific media N/A explanations remain in their rows. N/A is never selected
+because the issue queue is empty. The policy is project-asserted and requires human confirmation; a reviewer
+must test the absence against the declared product rather than trusting the label.

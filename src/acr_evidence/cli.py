@@ -19,11 +19,20 @@ from .weekly_summary import generate_weekly
 from .criterion_summaries import summarize_collection
 from .acr_narrative import render_acr_narrative
 from .release import analyze_collection
+from .inventory import build_inventory, compare_inventories, write_json
+from .lineage import load_lineage
+from .provenance_report import build_artifact, write_target_artifacts
 from .report import render_landing, render_report
 from .adapters.drupal import fetch_issues as fetch_drupal
 from .adapters.drupal import find_issues as find_drupal_issues
 from .release_ledger import collect_and_build_ledger
 from .adapters.drupalorg_cli import collect_issue, collect_releases, save_private_snapshot
+from .adapters.core_lab import build_import, load_manifest, targets_from_config
+from .claim_validation import validate_claims_citations
+from .criterion_claims import build_claims_report, load_claims_document
+from .evidence import load_evidence_records
+from .publication import check_publication_readiness
+from .review_packet import build_packet, load_packet_inputs, packet_digest, write_packet
 
 
 def load_json(path):
@@ -199,6 +208,32 @@ def main(argv=None):
     rep.add_argument("--output", required=True)
     rep.add_argument("--css", default=None)
 
+    ci = sub.add_parser("component-inventory", help="Extract a deterministic module/theme inventory from a checked-out Core tree")
+    ci.add_argument("--source", required=True, help="Checked-out source tree containing core/modules, core/themes and core/profiles")
+    ci.add_argument("--ref", required=True, help="Exact tag or ref represented by the checkout")
+    ci.add_argument("--ref-type", default="tag", choices=("tag", "branch"))
+    ci.add_argument("--commit", default=None, help="Exact commit SHA represented by the checkout")
+    ci.add_argument("--profile", default="standard")
+    ci.add_argument("--retrieved-at", required=True, help="ISO 8601 retrieval time recorded in the artifact")
+    ci.add_argument("--output", required=True)
+
+    cc = sub.add_parser("component-compare", help="Compare two component inventories without inferring lineage")
+    cc.add_argument("--before", required=True)
+    cc.add_argument("--after", required=True)
+    cc.add_argument("--note", default=None)
+    cc.add_argument("--output", required=True)
+
+    lc = sub.add_parser("lineage-check", help="Validate curated component lineage records")
+    lc.add_argument("--file", required=True)
+
+    ip = sub.add_parser("issue-provenance", help="Derive component associations from merge-request changed paths")
+    ip.add_argument("--collection", required=True)
+    ip.add_argument("--targets", required=True)
+    ip.add_argument("--output", required=True)
+    ip.add_argument("--inventory-dir", default="data/component-inventory")
+    ip.add_argument("--cache-dir", default=".cache/acr-evidence")
+    ip.add_argument("--refresh", action="store_true")
+
     pipe = sub.add_parser("pipeline", help="Collect, analyze and render in one reproducible run")
     pipe.add_argument("--manifest", required=True)
     pipe.add_argument("--project", default=None)
@@ -217,6 +252,31 @@ def main(argv=None):
     pipe.add_argument("--raw-dir", default="private-evidence/raw")
     pipe.add_argument("--cache-dir", default=".cache/acr-evidence")
     pipe.add_argument("--refresh", action="store_true")
+
+    rp = sub.add_parser("review-packet", help="Write a human review request for recorded claims; never records a decision")
+    rp.add_argument("--analysis", required=True)
+    rp.add_argument("--claims", default=None)
+    rp.add_argument("--evidence", action="append", default=None)
+    rp.add_argument("--output", required=True)
+
+    ei = sub.add_parser("evidence-import", help="Import one validated Core Lab executed-evidence artifact and resolve target compatibility")
+    ei.add_argument("--input", required=True, help="Curated Core Lab import manifest")
+    ei.add_argument("--targets", default="config/drupal-core-targets.json")
+    ei.add_argument("--source-root", default=None, help="Optional Core Lab checkout for offline digest verification")
+    ei.add_argument("--output", required=True)
+
+    ec = sub.add_parser("evidence-check", help="Validate claim citations, numeric derivations and review freshness")
+    ec.add_argument("--analysis", required=True)
+    ec.add_argument("--claims", default=None, help="Claims document; defaults to data/criterion-claims/<target>.json")
+    ec.add_argument("--evidence", action="append", default=None, help="Imported evidence artifact; repeatable")
+    ec.add_argument("--output", default=None)
+
+    pc = sub.add_parser("publication-check", help="Check governance readiness of a report; never certifies conformance")
+    pc.add_argument("--report-dir", required=True)
+    pc.add_argument("--claims", default=None)
+    pc.add_argument("--approval", default=None)
+    pc.add_argument("--require-independent", action="store_true")
+    pc.add_argument("--output", default=None)
 
     args = parser.parse_args(argv)
 
@@ -382,6 +442,113 @@ def main(argv=None):
         export_openacr(analysis, args.output)
         render_acr_narrative(analysis, args.output)
         print(f"Wrote static evidence report and OpenACR draft to {args.output}/")
+    elif args.command == "component-inventory":
+        artifact = build_inventory(
+            args.source,
+            ref=args.ref,
+            ref_type=args.ref_type,
+            commit=args.commit,
+            profile=args.profile,
+            retrieved_at=args.retrieved_at,
+        )
+        write_json(args.output, artifact)
+        counts = artifact["counts"]
+        print(
+            f"Inventory {args.ref}: {counts['modules_bundled']} modules, {counts['themes_bundled']} themes, "
+            f"{counts['modules_installed_by_standard_profile']} modules installed by {args.profile}. Wrote {args.output}"
+        )
+    elif args.command == "component-compare":
+        comparison = compare_inventories(load_json(args.before), load_json(args.after), note=args.note)
+        write_json(args.output, comparison)
+        print(
+            f"Comparison: {len(comparison['added'])} added, {len(comparison['removed'])} removed, "
+            f"{len(comparison['changed'])} changed. Package membership only. Wrote {args.output}"
+        )
+    elif args.command == "lineage-check":
+        document = load_lineage(args.file)
+        print(f"Validated {len(document['records'])} lineage record(s) in {args.file}")
+    elif args.command == "issue-provenance":
+        artifact = build_artifact(
+            load_json(args.collection),
+            inventory_dir=args.inventory_dir,
+            cache_dir=args.cache_dir,
+            refresh=args.refresh,
+        )
+        written = write_target_artifacts(
+            artifact, load_json(args.targets), args.output, inventory_dir=args.inventory_dir,
+        )
+        summary = artifact["summary"]
+        print(
+            f"Provenance: {summary['issues_with_merge_requests']} issues, "
+            f"{summary['merge_requests']} merge requests, "
+            f"{summary['issues_with_changed_paths']} with changed paths; "
+            f"{len(written)} target artifact(s)."
+        )
+    elif args.command == "review-packet":
+        analysis, document, evidence = load_packet_inputs(
+            args.analysis, claims_path=args.claims, evidence_paths=args.evidence
+        )
+        packet = build_packet(analysis, document, evidence)
+        write_packet(packet, args.output)
+        print(
+            f"Wrote review request for {len(packet['claims'])} claim(s) to {args.output} "
+            f"(digest {packet_digest(packet)[:12]}); no decision recorded."
+        )
+    elif args.command == "evidence-import":
+        document = load_manifest(args.input)
+        targets = targets_from_config(args.targets)
+        artifact = build_import(document, targets, source_root=args.source_root)
+        save_json(args.output, artifact)
+        summary = artifact["summary"]
+        print(
+            f"Imported {summary['records']} executed scenario(s); "
+            f"{summary['target_verified']} target-verified. Wrote {args.output}"
+        )
+    elif args.command == "evidence-check":
+        analysis = load_json(args.analysis)
+        target_id = (analysis.get("target") or {}).get("assessment_id") or (analysis.get("assessment") or {}).get("id")
+        document = load_claims_document(target_id, args.claims)
+        if args.evidence:
+            evidence_paths = args.evidence
+        else:
+            root = Path(__file__).resolve().parents[2] / "data" / "evidence-imports"
+            evidence_paths = sorted(root.glob("**/*.json")) if root.exists() else []
+        evidence = load_evidence_records(evidence_paths, artifact_type="external-behavioural-evidence-import")
+        validation = validate_claims_citations(document, analysis, evidence)
+        register = build_claims_report(document, evidence_by_id=evidence, candidates=list(evidence.values()))
+        payload = {
+            "target_id": target_id,
+            "ok": validation["ok"],
+            "validation": validation,
+            "claims": register["summary"],
+            "claim_register": register,
+        }
+        if args.output:
+            save_json(args.output, payload)
+        print(json.dumps({
+            "ok": payload["ok"],
+            "checks": validation["checks"],
+            "problems": validation["problems"],
+            "claims": register["summary"],
+        }, indent=2, ensure_ascii=False))
+        if not payload["ok"]:
+            raise SystemExit(1)
+    elif args.command == "publication-check":
+        result = check_publication_readiness(
+            args.report_dir,
+            claims_path=args.claims,
+            approval_path=args.approval,
+            require_independent=args.require_independent,
+        )
+        if args.output:
+            save_json(args.output, result)
+        print(json.dumps({
+            "ready": result["ready"],
+            "layers": {name: layer["status"] for name, layer in result["layers"].items()},
+            "blockers": result["blockers"],
+        }, indent=2, ensure_ascii=False))
+        if not result["ready"]:
+            raise SystemExit(1)
     elif args.command == "pipeline":
         manifest = load_json(args.manifest)
         output = Path(args.output)

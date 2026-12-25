@@ -69,7 +69,7 @@ class OpenACRExportTests(unittest.TestCase):
         self.assertEqual(7, len(catalog["chapters"]))
         self.assertEqual(182, sum(len(chapter["criteria"]) for chapter in catalog["chapters"]))
 
-    def test_draft_is_schema_and_catalog_valid_with_proposed_issue_queue_values(self):
+    def test_draft_is_schema_and_catalog_valid_with_surface_assessment_values(self):
         catalog = load_catalog()
         document = build_draft(analysis(), catalog)
         result = validate_document(document, catalog)
@@ -83,11 +83,21 @@ class OpenACRExportTests(unittest.TestCase):
         first = document["chapters"]["success_criteria_level_a"]["criteria"][0]
         components = {component["name"]: component for component in first["components"]}
         self.assertEqual("not-applicable", components["electronic-docs"]["adherence"]["level"])
+        self.assertIn("Not present", components["electronic-docs"]["adherence"]["notes"])
         self.assertNotIn("adherence", components["web"])
         self.assertIn("DRAFT", document["title"])
 
 
-    def test_issue_tagged_criterion_does_not_assign_adherence(self):
+    def test_no_adherence_value_is_inferred_from_reports_or_absence(self):
+        catalog = load_catalog()
+        draft = build_draft(analysis(), catalog)
+        serialized = str(draft)
+        self.assertNotIn("'partially-supports'", serialized)
+        self.assertNotIn("'supports'", serialized)
+        self.assertEqual("unassessed", draft["component_scope"]["web"]["proposed_result"])
+        self.assertEqual("unassessed", draft["component_scope"]["web"]["review_status"])
+
+    def test_issue_tagged_criterion_is_not_graded(self):
         catalog = load_catalog()
         document = analysis()
         document["findings"] = [
@@ -110,12 +120,19 @@ class OpenACRExportTests(unittest.TestCase):
         self.assertNotIn("adherence", components["web"])
         self.assertNotIn("adherence", components["authoring-tool"])
         self.assertEqual("not-applicable", components["electronic-docs"]["adherence"]["level"])
+        self.assertIn("Not present", components["electronic-docs"]["adherence"]["notes"])
         media = draft["chapters"]["success_criteria_level_a"]["criteria"][1]
         media_components = {component["name"]: component for component in media["components"]}
         self.assertEqual("not-applicable", media_components["web"]["adherence"]["level"])
+        level_a = draft["chapters"]["success_criteria_level_a"]["criteria"]
+        audio_control = next(item for item in level_a if item["num"] == "1.4.2")
+        audio_components = {component["name"]: component for component in audio_control["components"]}
+        self.assertEqual("not-applicable", audio_components["web"]["adherence"]["level"])
+        self.assertIn("native audio", audio_components["web"]["adherence"]["notes"])
         untagged = draft["chapters"]["success_criteria_level_a"]["criteria"][4]
         untagged_components = {component["name"]: component for component in untagged["components"]}
         self.assertNotIn("adherence", untagged_components["web"])
+        self.assertNotIn("does-not-support", str(draft))
 
     def test_export_writes_yaml_and_validation(self):
         with tempfile.TemporaryDirectory() as folder:

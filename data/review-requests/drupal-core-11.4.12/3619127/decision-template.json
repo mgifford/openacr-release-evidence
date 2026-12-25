@@ -1,0 +1,54 @@
+{
+  "review_decisions": [
+    {
+      "decision_id": "REPLACE-WITH-A-STABLE-ID",
+      "claim_id": "ife-sidebar-scenario-001",
+      "decision": "REPLACE-WITH-ONE-OF: reviewed, rejected, contested, insufficient-evidence",
+      "reviewer": "REPLACE-WITH-A-NAMED-HUMAN-REVIEWER",
+      "reviewed_at": "YYYY-MM-DD",
+      "rationale": "REPLACE WITH THE REVIEW RATIONALE",
+      "limitations": [],
+      "outstanding_questions": [],
+      "revalidation_triggers": [
+        "new-contradictory-evidence",
+        "browser-change",
+        "assistive-technology-change",
+        "scenario-change"
+      ],
+      "binding": {
+        "claim_digest": "2a8d364808709cd55820c022d3b33da1df34ca4a9678a801fc4bacb3814046d3",
+        "evidence_digests": {
+          "core-lab:3619127:20261125T182406:chromium:480x900": "22a7a5a5960a640db6de1842e2eec29f3a0c81b4dbf562500ad7f8757572a305"
+        },
+        "evidence_content_digests": {
+          "core-lab:3619127:20261125T182406:chromium:480x900": "e72c8e4fdbf24f47908ed74f0667e1b78d204a8cd4c2758535031bf2c691382a"
+        }
+      }
+    },
+    {
+      "decision_id": "REPLACE-WITH-A-STABLE-ID",
+      "claim_id": "ife-sidebar-target-evidence-002",
+      "decision": "REPLACE-WITH-ONE-OF: reviewed, rejected, contested, insufficient-evidence",
+      "reviewer": "REPLACE-WITH-A-NAMED-HUMAN-REVIEWER",
+      "reviewed_at": "YYYY-MM-DD",
+      "rationale": "REPLACE WITH THE REVIEW RATIONALE",
+      "limitations": [],
+      "outstanding_questions": [],
+      "revalidation_triggers": [
+        "new-contradictory-evidence",
+        "browser-change",
+        "assistive-technology-change",
+        "scenario-change"
+      ],
+      "binding": {
+        "claim_digest": "d3d516f04cc9785c4dede88c29f45b63c7efe97f23a8fb95dc73ec9dd9eb7b11",
+        "evidence_digests": {
+          "core-lab:3619127:20261125T182406:chromium:480x900": "22a7a5a5960a640db6de1842e2eec29f3a0c81b4dbf562500ad7f8757572a305"
+        },
+        "evidence_content_digests": {
+          "core-lab:3619127:20261125T182406:chromium:480x900": "e72c8e4fdbf24f47908ed74f0667e1b78d204a8cd4c2758535031bf2c691382a"
+        }
+      }
+    }
+  ]
+}
