@@ -2,19 +2,19 @@
   "schema_version": "0.2.0",
   "artifact_type": "issue-component-provenance",
   "disclaimer": "Source-code association from public merge-request file paths. This is not release applicability, a reproduction or a conformance result.",
-  "generated_at": "2026-12-21T21:30:00Z",
+  "generated_at": "2026-12-28T23:11:04Z",
   "method": "GitLab merge-request changes API; only public core/ file paths are retained. Associations ignore test-only paths so a test edit does not assign the issue to every module it touches. Raw diffs and file contents are not stored.",
   "sources": {
-    "collection_digest": "7a426f836baa69a7f4e2b0ab386d8f0191ac29138c6deb462919efe946e6d9d2",
+    "collection_digest": "0a5f424c4b64e65258b8a75e83b9445ff3b85db27828ab5ba34883736d4feed4",
     "gitlab_project": "https://git.drupalcode.org/project/drupal"
   },
   "summary": {
-    "issues_with_merge_requests": 59,
-    "merge_requests": 87,
-    "issues_with_changed_paths": 59,
+    "issues_with_merge_requests": 65,
+    "merge_requests": 95,
+    "issues_with_changed_paths": 65,
     "by_level": {
-      "strong-candidate": 5,
-      "verified-source-code": 54
+      "strong-candidate": 4,
+      "verified-source-code": 61
     },
     "errors": [],
     "levels": [
@@ -37,7 +37,7 @@
           "state": "opened",
           "title": "Issue #2279111: consolidate and expand non-labelable label handling",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16464",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormPreprocess.php",
             "core/lib/Drupal/Core/Render/Element/Item.php",
@@ -62,7 +62,7 @@
           "state": "opened",
           "title": "Do not use label elements in item render elements",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16441",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormPreprocess.php",
             "core/lib/Drupal/Core/Render/Element/Item.php",
@@ -269,7 +269,7 @@
     },
     {
       "issue_id": "drupal:2574721",
-      "source_url": "https://www.drupal.org/project/drupal/issues/2574721",
+      "source_url": "https://classic.drupal.org/project/drupal/issues/2574721",
       "title": "Provide access to action links in the modules page on small screens",
       "tracker_component": "extension system",
       "merge_requests": [
@@ -278,9 +278,8 @@
           "state": "opened",
           "title": "Issue #953034: Add render visibility resolver and pre-computed region visibility",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17049",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
-            "core/modules/system/css/system.admin.css",
             "core/modules/system/src/Form/ModulesListForm.php",
             "core/modules/system/templates/system-modules-details.html.twig",
             "core/modules/system/tests/src/Functional/Form/ModulesListFormWebTest.php",
@@ -291,7 +290,6 @@
         }
       ],
       "changed_paths": [
-        "core/modules/system/css/system.admin.css",
         "core/modules/system/src/Form/ModulesListForm.php",
         "core/modules/system/templates/system-modules-details.html.twig",
         "core/modules/system/tests/src/Functional/Form/ModulesListFormWebTest.php",
@@ -328,7 +326,6 @@
           "level": "verified-source-code",
           "basis": "changed-path",
           "evidence": [
-            "path:core/modules/system/css/system.admin.css",
             "path:core/modules/system/src/Form/ModulesListForm.php",
             "path:core/modules/system/templates/system-modules-details.html.twig"
           ],
@@ -366,7 +363,6 @@
         "level": "verified-source-code",
         "basis": "changed-path",
         "evidence": [
-          "path:core/modules/system/css/system.admin.css",
           "path:core/modules/system/src/Form/ModulesListForm.php",
           "path:core/modules/system/templates/system-modules-details.html.twig"
         ]
@@ -386,7 +382,7 @@
           "state": "opened",
           "title": "support for #states for managed_file",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/7305",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/misc/states.js",
             "core/modules/file/src/Element/ManagedFile.php",
@@ -490,7 +486,7 @@
           "state": "opened",
           "title": "Resolve #2848307 \"Table inline errors\"",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17981",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/inline_form_errors/src/FormErrorHandler.php",
             "core/modules/inline_form_errors/src/Hook/InlineFormErrorsThemeHooks.php",
@@ -513,7 +509,7 @@
           "state": "opened",
           "title": "Resolve #2848307 \"Inline errors not\"",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16355",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/inline_form_errors/src/FormErrorHandler.php",
             "core/modules/inline_form_errors/tests/src/Unit/FormErrorHandlerTest.php"
@@ -627,7 +623,7 @@
           "state": "opened",
           "title": "Issue #2921627 by duaelfr, sutharsan, vsujeetkumar, ranjith_kumar_k_u,...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/15924",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormBuilder.php",
             "core/lib/Drupal/Core/Render/Element/FormElementBase.php",
@@ -651,7 +647,7 @@
           "state": "closed",
           "title": "Issue #2921627 by duaelfr, sutharsan, vsujeetkumar, ranjith_kumar_k_u,...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/12981",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/misc/states.js",
             "core/modules/datetime/tests/src/Functional/DateTimeFieldTest.php",
@@ -890,7 +886,7 @@
           "state": "opened",
           "title": "Issue #2942404: Add a consolidated System messages landmark",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17968",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/misc/message.js",
             "core/modules/big_pipe/tests/modules/big_pipe_test/src/BigPipePlaceholderTestCases.php",
@@ -913,7 +909,7 @@
           "state": "opened",
           "title": "2942404 Messages should have role=status instead of role=contentinfo",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/6112",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/big_pipe/tests/modules/big_pipe_test/src/BigPipePlaceholderTestCases.php",
             "core/modules/big_pipe/tests/src/Functional/BigPipeTest.php",
@@ -934,7 +930,7 @@
           "state": "opened",
           "title": "Messages should have role=status instead of role=contentinfo",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/6058",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/big_pipe/tests/modules/big_pipe_test/src/BigPipePlaceholderTestCases.php",
             "core/modules/big_pipe/tests/src/FunctionalJavascript/BigPipeRegressionTest.php",
@@ -1160,8 +1156,8 @@
     },
     {
       "issue_id": "drupal:2951317",
-      "source_url": "https://www.drupal.org/project/drupal/issues/2951317",
-      "title": "Radios element missing \"required\" attribute",
+      "source_url": "https://classic.drupal.org/project/drupal/issues/2951317",
+      "title": "Radios: announce the required state on each radio input",
       "tracker_component": "render system",
       "merge_requests": [
         {
@@ -1169,7 +1165,7 @@
           "state": "opened",
           "title": "feat: #2951317 Radios element missing required attribute",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/15536",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormPreprocess.php",
             "core/lib/Drupal/Core/Render/Element/Radios.php",
@@ -1188,7 +1184,7 @@
           "state": "opened",
           "title": "Issue #2951317: Radios element missing \"required\" attribute",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/7341",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormPreprocess.php",
             "core/lib/Drupal/Core/Render/Element/Radios.php",
@@ -1206,7 +1202,7 @@
           "state": "opened",
           "title": "Issue #2951317: Radios element missing \"required\" attribute",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/3092",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Render/Element/Radios.php",
             "core/modules/system/tests/modules/form_test/form_test.routing.yml",
@@ -1237,6 +1233,17 @@
           "basis": "description-mention",
           "evidence": [
             "description:field"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "options",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:options"
           ],
           "present_in_bundled_release": true,
           "installed_by_standard_profile": true
@@ -1312,7 +1319,7 @@
           "state": "opened",
           "title": "Convey AJAX progress messages to assistive technology. - #2973140",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/4913",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/core.libraries.yml",
             "core/misc/ajax.js",
@@ -1423,7 +1430,7 @@
           "state": "closed",
           "title": "#144",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/8529",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/media/config/install/system.action.media_update_metadata.yml",
             "core/modules/media/config/schema/media.schema.yml",
@@ -1448,7 +1455,7 @@
           "state": "opened",
           "title": "Issue #2983456: Expose triggering update of media metadata + thumbnail to end users",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/3037",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/.phpstan-baseline.php",
             "core/modules/media/config/optional/system.action.media_update_metadata.yml",
@@ -1650,7 +1657,7 @@
           "state": "closed",
           "title": "Issue #3056714: Provide a FieldType and FieldWidget to represent a WebVTT file for the HTML track element",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/2443",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/misc/cspell/dictionary.txt",
             "core/modules/file/config/schema/file.schema.yml",
@@ -1668,7 +1675,7 @@
           "state": "closed",
           "title": "Issue #3056714: Provide a FieldType and FieldWidget to represent a WebVTT file for the HTML track element",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/725",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/file/file.module",
             "core/modules/file/src/Plugin/Field/FieldFormatter/FileMediaFormatterBase.php",
@@ -1799,6 +1806,365 @@
       "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
     },
     {
+      "issue_id": "drupal:3078334",
+      "source_url": "https://classic.drupal.org/project/drupal/issues/3078334",
+      "title": "Datetime and Datelist elements should render as fieldsets",
+      "tracker_component": "theme system",
+      "merge_requests": [
+        {
+          "iid": 3221,
+          "state": "opened",
+          "title": "Resolve #3078334 \"Datetime datelist d10\"",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/3221",
+          "retrieved_at": "2026-12-28T23:11:04Z",
+          "changed_paths": [
+            "core/lib/Drupal/Core/Datetime/Element/Datelist.php",
+            "core/lib/Drupal/Core/Datetime/Element/Datetime.php",
+            "core/lib/Drupal/Core/Theme/ThemeCommonElements.php",
+            "core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDatelistWidget.php",
+            "core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDefaultWidget.php",
+            "core/modules/datetime/tests/src/Functional/DateTimeFieldTest.php",
+            "core/modules/system/tests/src/Functional/Form/FormTest.php"
+          ]
+        },
+        {
+          "iid": 2731,
+          "state": "closed",
+          "title": "Issue #3078334 by JeroenT, dww, Waliur, tormi, joshk, andrewmacpherson:...",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/2731",
+          "retrieved_at": "2026-12-28T23:11:04Z",
+          "changed_paths": [
+            "core/includes/theme.inc",
+            "core/lib/Drupal/Core/Datetime/Element/Datelist.php",
+            "core/lib/Drupal/Core/Datetime/Element/Datetime.php",
+            "core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDatelistWidget.php",
+            "core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDefaultWidget.php",
+            "core/modules/inline_form_errors/inline_form_errors.module",
+            "core/modules/system/templates/datetime-wrapper.html.twig",
+            "core/modules/system/tests/src/Functional/Form/FormTest.php",
+            "core/profiles/demo_umami/themes/umami/templates/classy/form/datetime-wrapper.html.twig",
+            "core/tests/Drupal/KernelTests/Core/Theme/ConfirmClassyCopiesTest.php",
+            "core/themes/bartik/templates/classy/form/datetime-wrapper.html.twig",
+            "core/themes/claro/claro.theme",
+            "core/themes/claro/templates/datetime-wrapper.html.twig",
+            "core/themes/classy/templates/form/datetime-wrapper.html.twig",
+            "core/themes/olivero/templates/datetime-wrapper.html.twig",
+            "core/themes/seven/templates/classy/form/datetime-wrapper.html.twig",
+            "core/themes/stable/templates/form/datetime-wrapper.html.twig",
+            "core/themes/stable9/templates/form/datetime-wrapper.html.twig",
+            "core/themes/starterkit_theme/templates/form/datetime-wrapper.html.twig"
+          ]
+        },
+        {
+          "iid": 2730,
+          "state": "closed",
+          "title": "Issue #3078334 by JeroenT, dww, Waliur, tormi, joshk, andrewmacpherson:...",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/2730",
+          "retrieved_at": "2026-12-28T23:11:04Z",
+          "changed_paths": [
+            "core/includes/theme.inc",
+            "core/lib/Drupal/Core/Datetime/Element/Datelist.php",
+            "core/lib/Drupal/Core/Datetime/Element/Datetime.php",
+            "core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDatelistWidget.php",
+            "core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDefaultWidget.php",
+            "core/modules/inline_form_errors/inline_form_errors.module",
+            "core/modules/system/templates/datetime-wrapper.html.twig",
+            "core/modules/system/tests/src/Functional/Form/FormTest.php",
+            "core/profiles/demo_umami/themes/umami/templates/classy/form/datetime-wrapper.html.twig",
+            "core/tests/Drupal/KernelTests/Core/Theme/ConfirmClassyCopiesTest.php",
+            "core/themes/bartik/templates/classy/form/datetime-wrapper.html.twig",
+            "core/themes/claro/claro.theme",
+            "core/themes/claro/templates/datetime-wrapper.html.twig",
+            "core/themes/classy/templates/form/datetime-wrapper.html.twig",
+            "core/themes/olivero/templates/datetime-wrapper.html.twig",
+            "core/themes/seven/templates/classy/form/datetime-wrapper.html.twig",
+            "core/themes/stable/templates/form/datetime-wrapper.html.twig",
+            "core/themes/stable9/templates/form/datetime-wrapper.html.twig",
+            "core/themes/starterkit_theme/templates/form/datetime-wrapper.html.twig"
+          ]
+        },
+        {
+          "iid": 1413,
+          "state": "closed",
+          "title": "Issue #3078334: Datetime and Datelist elements should render as fieldsets",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/1413",
+          "retrieved_at": "2026-12-28T23:11:04Z",
+          "changed_paths": [
+            "core/includes/theme.inc",
+            "core/lib/Drupal/Core/Datetime/Element/Datelist.php",
+            "core/lib/Drupal/Core/Datetime/Element/Datetime.php",
+            "core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDatelistWidget.php",
+            "core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDefaultWidget.php",
+            "core/modules/inline_form_errors/inline_form_errors.module",
+            "core/modules/system/templates/datetime-wrapper.html.twig",
+            "core/modules/system/tests/src/Functional/Form/FormTest.php",
+            "core/profiles/demo_umami/themes/umami/templates/classy/form/datetime-wrapper.html.twig",
+            "core/tests/Drupal/KernelTests/Core/Theme/ConfirmClassyCopiesTest.php",
+            "core/themes/bartik/templates/classy/form/datetime-wrapper.html.twig",
+            "core/themes/claro/claro.theme",
+            "core/themes/claro/templates/datetime-wrapper.html.twig",
+            "core/themes/classy/templates/form/datetime-wrapper.html.twig",
+            "core/themes/olivero/templates/datetime-wrapper.html.twig",
+            "core/themes/seven/templates/classy/form/datetime-wrapper.html.twig",
+            "core/themes/stable/templates/form/datetime-wrapper.html.twig",
+            "core/themes/stable9/templates/form/datetime-wrapper.html.twig",
+            "core/themes/starterkit_theme/templates/form/datetime-wrapper.html.twig"
+          ]
+        }
+      ],
+      "changed_paths": [
+        "core/includes/theme.inc",
+        "core/lib/Drupal/Core/Datetime/Element/Datelist.php",
+        "core/lib/Drupal/Core/Datetime/Element/Datetime.php",
+        "core/lib/Drupal/Core/Theme/ThemeCommonElements.php",
+        "core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDatelistWidget.php",
+        "core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDefaultWidget.php",
+        "core/modules/datetime/tests/src/Functional/DateTimeFieldTest.php",
+        "core/modules/inline_form_errors/inline_form_errors.module",
+        "core/modules/system/templates/datetime-wrapper.html.twig",
+        "core/modules/system/tests/src/Functional/Form/FormTest.php",
+        "core/profiles/demo_umami/themes/umami/templates/classy/form/datetime-wrapper.html.twig",
+        "core/tests/Drupal/KernelTests/Core/Theme/ConfirmClassyCopiesTest.php",
+        "core/themes/bartik/templates/classy/form/datetime-wrapper.html.twig",
+        "core/themes/claro/claro.theme",
+        "core/themes/claro/templates/datetime-wrapper.html.twig",
+        "core/themes/classy/templates/form/datetime-wrapper.html.twig",
+        "core/themes/olivero/templates/datetime-wrapper.html.twig",
+        "core/themes/seven/templates/classy/form/datetime-wrapper.html.twig",
+        "core/themes/stable/templates/form/datetime-wrapper.html.twig",
+        "core/themes/stable9/templates/form/datetime-wrapper.html.twig",
+        "core/themes/starterkit_theme/templates/form/datetime-wrapper.html.twig"
+      ],
+      "associations": [
+        {
+          "type": "module",
+          "component": "datetime",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDatelistWidget.php",
+            "path:core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDefaultWidget.php",
+            "title:datetime"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "datetime_range",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:datetime_range"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "module",
+          "component": "field",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:field"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "inline_form_errors",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/modules/inline_form_errors/inline_form_errors.module"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "module",
+          "component": "node",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:node"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "system",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/modules/system/templates/datetime-wrapper.html.twig"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "update",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:update"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "module",
+          "component": "user",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:user"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "profile",
+          "component": "demo_umami",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/profiles/demo_umami/themes/umami/templates/classy/form/datetime-wrapper.html.twig"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "bartik",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/bartik/templates/classy/form/datetime-wrapper.html.twig"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "claro",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/claro/claro.theme",
+            "path:core/themes/claro/templates/datetime-wrapper.html.twig"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "classy",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/classy/templates/form/datetime-wrapper.html.twig"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "default_admin",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:default_admin"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "theme",
+          "component": "olivero",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/olivero/templates/datetime-wrapper.html.twig"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "seven",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/seven/templates/classy/form/datetime-wrapper.html.twig"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "stable",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/stable/templates/form/datetime-wrapper.html.twig"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "stable9",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/stable9/templates/form/datetime-wrapper.html.twig"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "stark",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:stark"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "starterkit_theme",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/starterkit_theme/templates/form/datetime-wrapper.html.twig"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        }
+      ],
+      "primary": {
+        "type": "module",
+        "component": "datetime",
+        "level": "verified-source-code",
+        "basis": "changed-path",
+        "evidence": [
+          "path:core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDatelistWidget.php",
+          "path:core/modules/datetime/src/Plugin/Field/FieldWidget/DateTimeDefaultWidget.php",
+          "title:datetime"
+        ]
+      },
+      "multiple": true,
+      "level": "verified-source-code",
+      "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
+    },
+    {
       "issue_id": "drupal:3218877",
       "source_url": "https://classic.drupal.org/project/drupal/issues/3218877",
       "title": "Labels do not have correct 'for' attribute if 'id' set in #attributes",
@@ -1809,7 +2175,7 @@
           "state": "opened",
           "title": "Issue #3218877: Labels do not have correct 'for' attribute if 'id' set in #attributes (11.4.x)",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18309",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormBuilder.php",
             "core/lib/Drupal/Core/Render/Element/Checkboxes.php",
@@ -1827,7 +2193,7 @@
           "state": "opened",
           "title": "Issue #3218877: Labels do not have correct 'for' attribute if 'id' set in #attributes",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18308",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormBuilder.php",
             "core/lib/Drupal/Core/Render/Element/Checkboxes.php",
@@ -1845,7 +2211,7 @@
           "state": "opened",
           "title": "Resolve #3218877 \"Incorrect labels\"",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/14538",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormBuilder.php",
             "core/lib/Drupal/Core/Render/Element/Checkboxes.php",
@@ -1863,7 +2229,7 @@
           "state": "closed",
           "title": "Resolve #3218877 \"Labels do not for 9.5.x\"",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/2679",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormBuilder.php",
             "core/modules/system/tests/modules/form_test/form_test.routing.yml",
@@ -1877,7 +2243,7 @@
           "state": "closed",
           "title": "Issue #3218877: Labels do not have correct 'for' attribute if 'id' set in #attributes",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/796",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Form/FormBuilder.php",
             "core/modules/system/tests/modules/form_test/src/Form/FormTestLabelForm.php",
@@ -1979,7 +2345,7 @@
           "state": "opened",
           "title": "Issue #3338664: Automated Axe tests in PHPUnit",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/11075",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/navigation/tests/src/FunctionalJavascript/AccessibilityTest.php",
             "core/modules/navigation/tests/src/Nightwatch/Tests/a11yTest.js",
@@ -2003,7 +2369,7 @@
           "state": "closed",
           "title": "Issue #3338664: Automated A11y tests in PHPUnit",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/3371",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/package.json",
             "core/tests/Drupal/Tests/AxeCoreTestTrait.php",
@@ -2100,7 +2466,7 @@
           "state": "opened",
           "title": "Update pager ellipsis aria attributes",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/5245",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/system/templates/pager.html.twig",
             "core/modules/system/tests/modules/pager_test/pager_test.info.yml",
@@ -2224,7 +2590,7 @@
           "state": "opened",
           "title": "#3354876: Media thumbnail formatter alt & title fix.",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16410",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/media/src/Plugin/Field/FieldFormatter/MediaThumbnailFormatter.php",
             "core/modules/media/tests/src/Kernel/MediaThumbnailFormatterTest.php"
@@ -2235,7 +2601,7 @@
           "state": "closed",
           "title": "Issue #3354876: Media Thumbnail Formatter: alt and title null after upgrade D9",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/4291",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/media/src/Plugin/Field/FieldFormatter/MediaThumbnailFormatter.php"
           ]
@@ -2340,6 +2706,94 @@
       "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
     },
     {
+      "issue_id": "drupal:3384400",
+      "source_url": "https://classic.drupal.org/project/drupal/issues/3384400",
+      "title": "[upstream] [Table] CKEditor 5 changes <thead> and keeps only a single <tbody>, which impedes screen reader accessibility of HTML tables",
+      "tracker_component": "ckeditor5.module",
+      "merge_requests": [
+        {
+          "iid": 18416,
+          "state": "opened",
+          "title": "fix: #3384400 Keep table header cells in restricted text formats, Generated...",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18416",
+          "retrieved_at": "2026-12-28T23:11:04Z",
+          "changed_paths": [
+            "core/modules/ckeditor5/ckeditor5.ckeditor5.yml",
+            "core/modules/ckeditor5/ckeditor5.libraries.yml",
+            "core/modules/ckeditor5/js/build/drupalTable.js",
+            "core/modules/ckeditor5/js/ckeditor5_plugins/drupalTable/src/drupaltablecelltype.js",
+            "core/modules/ckeditor5/js/ckeditor5_plugins/drupalTable/src/index.js",
+            "core/modules/ckeditor5/tests/src/FunctionalJavascript/TableTest.php",
+            "core/modules/ckeditor5/tests/src/Kernel/CKEditor5PluginManagerTest.php"
+          ]
+        }
+      ],
+      "changed_paths": [
+        "core/modules/ckeditor5/ckeditor5.ckeditor5.yml",
+        "core/modules/ckeditor5/ckeditor5.libraries.yml",
+        "core/modules/ckeditor5/js/build/drupalTable.js",
+        "core/modules/ckeditor5/js/ckeditor5_plugins/drupalTable/src/drupaltablecelltype.js",
+        "core/modules/ckeditor5/js/ckeditor5_plugins/drupalTable/src/index.js",
+        "core/modules/ckeditor5/tests/src/FunctionalJavascript/TableTest.php",
+        "core/modules/ckeditor5/tests/src/Kernel/CKEditor5PluginManagerTest.php"
+      ],
+      "associations": [
+        {
+          "type": "module",
+          "component": "block",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:block"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "ckeditor5",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/modules/ckeditor5/ckeditor5.ckeditor5.yml",
+            "path:core/modules/ckeditor5/ckeditor5.libraries.yml",
+            "path:core/modules/ckeditor5/js/build/drupalTable.js",
+            "path:core/modules/ckeditor5/js/ckeditor5_plugins/drupalTable/src/drupaltablecelltype.js",
+            "path:core/modules/ckeditor5/js/ckeditor5_plugins/drupalTable/src/index.js"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "user",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:user"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        }
+      ],
+      "primary": {
+        "type": "module",
+        "component": "ckeditor5",
+        "level": "verified-source-code",
+        "basis": "changed-path",
+        "evidence": [
+          "path:core/modules/ckeditor5/ckeditor5.ckeditor5.yml",
+          "path:core/modules/ckeditor5/ckeditor5.libraries.yml",
+          "path:core/modules/ckeditor5/js/build/drupalTable.js",
+          "path:core/modules/ckeditor5/js/ckeditor5_plugins/drupalTable/src/drupaltablecelltype.js",
+          "path:core/modules/ckeditor5/js/ckeditor5_plugins/drupalTable/src/index.js"
+        ]
+      },
+      "multiple": true,
+      "level": "verified-source-code",
+      "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
+    },
+    {
       "issue_id": "drupal:3415961",
       "source_url": "https://www.drupal.org/project/drupal/issues/3415961",
       "title": "[drupalMedia] Using the Insert Media button causes the window to scroll to the bottom of the page",
@@ -2350,7 +2804,7 @@
           "state": "opened",
           "title": "Issue #3415961: [drupalMedia] Using the Insert Media button causes the window...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/12348",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/ckeditor5/tests/src/FunctionalJavascript/MediaLibraryTest.php",
             "core/modules/media_library/src/Plugin/views/field/MediaLibrarySelectForm.php"
@@ -2497,7 +2951,7 @@
           "state": "opened",
           "title": "Issue #3419891: Expand alternative text field and reset height after cancel",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18019",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/ckeditor5/css/image.css",
             "core/modules/ckeditor5/js/build/drupalImage.js",
@@ -2513,7 +2967,7 @@
           "state": "opened",
           "title": "bug: #3419891 Make the CKEditor 5 image alternative text field wrap and grow",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16984",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/ckeditor5/css/image.css",
             "core/modules/ckeditor5/js/build/drupalImage.js",
@@ -2678,7 +3132,7 @@
           "state": "opened",
           "title": "Issue #3426468: Make the active menu item visually stand out more",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/8446",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/navigation/css/base/variables.css",
             "core/modules/navigation/css/base/variables.pcss.css",
@@ -2812,7 +3266,7 @@
           "state": "opened",
           "title": "Issue #3426798: CKEditor5 text area doesn't have appropriate aria-label for screen reader",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/7170",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/ckeditor5/js/ckeditor5.js",
             "core/modules/ckeditor5/tests/src/FunctionalJavascript/CKEditor5Test.php"
@@ -2823,7 +3277,7 @@
           "state": "closed",
           "title": "Issue #3426798: CKEditor5 text area doesn't have appropriate aria-label for screen reader",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/6983",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/.phpstan-baseline.php",
             "core/assets/scaffold/files/gitattributes",
@@ -3078,7 +3532,7 @@
           "state": "opened",
           "title": "Issue #3459246: Add a '#selectall' option for checkboxes element",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/8985",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/config/schema/core.entity.schema.yml",
             "core/core.libraries.yml",
@@ -3100,7 +3554,7 @@
           "state": "opened",
           "title": "Issue #3459246: Add a '#selectall' option for checkboxes element",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/8678",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/core.libraries.yml",
             "core/lib/Drupal/Core/Render/Element/Checkboxes.php",
@@ -3199,7 +3653,7 @@
           "state": "opened",
           "title": "Issue #3466040: Fix modal resizing with observer lifecycle management",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18014",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/misc/dialog/dialog.position.js",
             "core/modules/system/tests/modules/dialog_renderer_test/dialog_renderer_test.routing.yml",
@@ -3212,7 +3666,7 @@
           "state": "opened",
           "title": "Issue #3466040: Dialog button/inputs not visible when open details element",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/9088",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/misc/dialog/dialog.position.js",
             "core/modules/system/tests/modules/dialog_renderer_test/dialog_renderer_test.routing.yml",
@@ -3297,7 +3751,7 @@
           "state": "closed",
           "title": "Draft: [#3517033] feat: Add a style utility API. Style definition class. Style plugin...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17481",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/assets/schemas/v1/style.schema.json",
             "core/core.services.yml",
@@ -3365,7 +3819,7 @@
           "state": "closed",
           "title": "Draft: [#3517033] feat: Add a style utility API. Style definition class. Style plugin...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/13379",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/assets/schemas/v1/style.schema.json",
             "core/core.services.yml",
@@ -3701,7 +4155,7 @@
           "state": "opened",
           "title": "Issue #3530304: Views exposed forms should use SEARCH html element or aria role = search",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/12401",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/search/src/Form/SearchBlockForm.php",
             "core/modules/search/src/Form/SearchPageForm.php"
@@ -3775,7 +4229,7 @@
           "state": "opened",
           "title": "Resolve #3534229 \"Ckeditor config buttons\"",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18007",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/ckeditor5/css/alignment.admin.css",
             "core/modules/ckeditor5/css/basic.admin.css",
@@ -3935,7 +4389,7 @@
           "state": "opened",
           "title": "Resolve #3545814 \"Numeric filter value field missing name\"",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/13201",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/views/src/Plugin/views/filter/FilterPluginBase.php",
             "core/modules/views/src/Plugin/views/filter/NumericFilter.php",
@@ -4035,7 +4489,7 @@
           "state": "opened",
           "title": "Use Attribute ID",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16520",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/inline_form_errors/src/FormErrorHandler.php",
             "core/modules/inline_form_errors/tests/src/Unit/FormErrorHandlerTest.php"
@@ -4046,7 +4500,7 @@
           "state": "closed",
           "title": "Issue #3557245 by gease: Use $form_element['#attributes']['id] instead of...",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/13771",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/inline_form_errors/src/FormErrorHandler.php"
           ]
@@ -4161,7 +4615,7 @@
           "state": "opened",
           "title": "Issue #3566687: Add scope attributes to table headers for WCAG 1.3.1 compliance",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/14474",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Theme/ThemePreprocess.php",
             "core/modules/config_translation/tests/src/Functional/ConfigTranslationListUiTest.php",
@@ -4175,7 +4629,7 @@
           "state": "closed",
           "title": "fix: #3566687 - table scope attributes fix with tests",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/14473",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/.deprecation-ignore.txt",
             "core/.phpstan-baseline.php",
@@ -4716,7 +5170,7 @@
           "state": "closed",
           "title": "drupal-3566687: Added scope attributes to table render element header cells.",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/14451",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/lib/Drupal/Core/Theme/ThemePreprocess.php"
           ]
@@ -6018,7 +6472,7 @@
           "state": "opened",
           "title": "First work.",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17498",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/tables.css",
             "core/themes/default_admin/css/components/tables.pcss.css",
@@ -6146,7 +6600,7 @@
           "state": "opened",
           "title": "Fix NavigationUserBlockTest test",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17640",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/navigation/src/NavigationRenderer.php",
             "core/modules/navigation/src/Plugin/TopBarItem/PageActions.php",
@@ -6255,7 +6709,7 @@
           "state": "opened",
           "title": "Menu Tree UI Experimental Module",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/15975",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/.phpstan-baseline.php",
             "core/includes/common.inc",
@@ -6266,115 +6720,9 @@
             "core/modules/menu_link_content/tests/src/Functional/MenuLinkContentDeleteFormTest.php",
             "core/modules/menu_link_content/tests/src/Functional/MenuLinkContentFormTest.php",
             "core/modules/menu_link_content/tests/src/Functional/MenuLinkContentTranslationUITest.php",
-            "core/modules/menu_tree_ui/README.md",
-            "core/modules/menu_tree_ui/css/menu-tree-ui.css",
-            "core/modules/menu_tree_ui/js/jump-to.js",
-            "core/modules/menu_tree_ui/js/menu-tree.js",
-            "core/modules/menu_tree_ui/js/search.js",
-            "core/modules/menu_tree_ui/js/working-copy.js",
-            "core/modules/menu_tree_ui/menu_tree_ui.api.php",
-            "core/modules/menu_tree_ui/menu_tree_ui.info.yml",
-            "core/modules/menu_tree_ui/menu_tree_ui.install",
-            "core/modules/menu_tree_ui/menu_tree_ui.libraries.yml",
-            "core/modules/menu_tree_ui/menu_tree_ui.links.task.yml",
-            "core/modules/menu_tree_ui/menu_tree_ui.routing.yml",
-            "core/modules/menu_tree_ui/menu_tree_ui.services.yml",
-            "core/modules/menu_tree_ui/src/Controller/MenuTreeController.php",
-            "core/modules/menu_tree_ui/src/Form/MenuTreeBreakLockForm.php",
-            "core/modules/menu_tree_ui/src/Hook/MenuTreeUiHooks.php",
-            "core/modules/menu_tree_ui/src/Hook/MenuTreeUiThemeHooks.php",
-            "core/modules/menu_tree_ui/src/LevelSlice.php",
-            "core/modules/menu_tree_ui/src/MenuLinkMovability.php",
-            "core/modules/menu_tree_ui/src/MenuTreeRowContext.php",
-            "core/modules/menu_tree_ui/src/MenuTreeUiConstants.php",
-            "core/modules/menu_tree_ui/src/Plugin/TreegridColumn/EnabledColumn.php",
-            "core/modules/menu_tree_ui/src/Plugin/TreegridColumn/OperationsColumn.php",
-            "core/modules/menu_tree_ui/src/SearchProvider/MenuLinkContentSearchProvider.php",
-            "core/modules/menu_tree_ui/src/SearchProvider/MenuTreeSearchProviderInterface.php",
-            "core/modules/menu_tree_ui/src/SearchProvider/ModuleMenuLinkSearchProvider.php",
-            "core/modules/menu_tree_ui/src/Service/MenuTreeLoader.php",
-            "core/modules/menu_tree_ui/src/Service/MenuTreeMover.php",
-            "core/modules/menu_tree_ui/src/Service/MenuTreeTitleReader.php",
-            "core/modules/menu_tree_ui/templates/menu-tree-ui-page.html.twig",
-            "core/modules/menu_tree_ui/templates/menu-tree-ui-row.html.twig",
-            "core/modules/menu_tree_ui/templates/menu-tree-ui-search-results.html.twig",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/config/install/system.menu.mtu-save-test.yml",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/menu_tree_ui_save_test.info.yml",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/menu_tree_ui_save_test.links.menu.yml",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/menu_tree_ui_save_test.services.yml",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/src/EventSubscriber/RebuildRecorder.php",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/src/Hook/MenuTreeUiSaveTestHooks.php",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/src/Plugin/Menu/WeightIgnoringMenuLink.php",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/js/menu-tree-ui-test-foreign.js",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/menu_tree_ui_test.info.yml",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/menu_tree_ui_test.libraries.yml",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/menu_tree_ui_test.links.menu.yml",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/menu_tree_ui_test.services.yml",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/Drush/Commands/MenuTreeSeederCommands.php",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/EventSubscriber/MenuTreeUiTestChildrenSubscriber.php",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/EventSubscriber/MenuTreeUiTestHoldSubscriber.php",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/Hook/MenuTreeUiTestHooks.php",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/MenuTreeUiTestLazyTitle.php",
-            "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/Plugin/Menu/LockedTestMenuLink.php",
-            "core/modules/menu_tree_ui/tests/src/Functional/MenuTreeUiAccessTest.php",
-            "core/modules/menu_tree_ui/tests/src/Functional/MenuTreeUiAddLinkTest.php",
-            "core/modules/menu_tree_ui/tests/src/Functional/MenuTreeUiTabsTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiCarryWhileLoadingTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiChildPagingTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiColumnToggleTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiDiscardTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiDragDropTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiDragGestureTrait.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiDragGuardsTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiInRowKeysTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiJavascriptTestBase.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiJumpTrait.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiKeyboardMoveTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiKeyboardMoveTrait.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiKeyboardNavTrait.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiLazyLoadTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiLazyOperationTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiLoadedRowsTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiMovesWhileLoadingTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiNeedsReloadTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiRowLabelTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiSaveCancelTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiSaveRecoveryTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiSearchTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiShiftReorderTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiStaleTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiTopLevelPagingTest.php",
-            "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiTreegridFocusTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/EnabledColumnTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/GenericTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuLinkContentSearchProviderTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeControllerColumnUpdateTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeControllerLockTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeControllerPagingTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeDiscardTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeHtmxRoutesTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeLoaderSearchTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeMessageEscapingTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeMoverTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeOrderedIdsTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeOverlayTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreePendingRevisionsTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeRevisionTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeSaveResumeTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeSearchPathTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeShowEveryLinkTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeTitleOrderTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeUiUninstallTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeUiWorkspaceTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeViewsLinkTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeWorkingCopyTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/ModuleMenuLinkSearchProviderTest.php",
-            "core/modules/menu_tree_ui/tests/src/Kernel/OperationsColumnTest.php",
-            "core/modules/menu_tree_ui/tests/src/Traits/MenuTreeWorkingCopyTestTrait.php",
-            "core/modules/menu_tree_ui/tests/src/Unit/MenuLinkMovabilityTest.php",
-            "core/modules/menu_tree_ui/tests/src/Unit/MenuTreeUiConstantsTest.php",
             "core/modules/menu_ui/help_topics/menu_ui.overriding.html.twig",
             "core/modules/menu_ui/menu_ui.links.action.yml",
+            "core/modules/menu_ui/menu_ui.links.contextual.yml",
             "core/modules/menu_ui/menu_ui.links.task.yml",
             "core/modules/menu_ui/menu_ui.routing.yml",
             "core/modules/menu_ui/menu_ui.services.yml",
@@ -6388,6 +6736,114 @@
             "core/modules/menu_ui/tests/src/Functional/MenuLinkReorderTest.php",
             "core/modules/menu_ui/tests/src/Functional/MenuUiTabsTest.php",
             "core/modules/menu_ui/tests/src/Functional/MenuUiTest.php",
+            "core/modules/menu_ui/tests/src/FunctionalJavascript/MenuUiJavascriptTest.php",
+            "core/modules/menu_ui/tests/src/Kernel/MenuBlockTest.php",
+            "core/modules/menu_ui_treegrid/README.md",
+            "core/modules/menu_ui_treegrid/css/menu-ui-treegrid.css",
+            "core/modules/menu_ui_treegrid/js/jump-to.js",
+            "core/modules/menu_ui_treegrid/js/menu-tree.js",
+            "core/modules/menu_ui_treegrid/js/search.js",
+            "core/modules/menu_ui_treegrid/js/working-copy.js",
+            "core/modules/menu_ui_treegrid/menu_ui_treegrid.api.php",
+            "core/modules/menu_ui_treegrid/menu_ui_treegrid.info.yml",
+            "core/modules/menu_ui_treegrid/menu_ui_treegrid.install",
+            "core/modules/menu_ui_treegrid/menu_ui_treegrid.libraries.yml",
+            "core/modules/menu_ui_treegrid/menu_ui_treegrid.links.task.yml",
+            "core/modules/menu_ui_treegrid/menu_ui_treegrid.routing.yml",
+            "core/modules/menu_ui_treegrid/menu_ui_treegrid.services.yml",
+            "core/modules/menu_ui_treegrid/src/Controller/MenuTreeController.php",
+            "core/modules/menu_ui_treegrid/src/Form/MenuTreeBreakLockForm.php",
+            "core/modules/menu_ui_treegrid/src/Hook/MenuUiTreegridHooks.php",
+            "core/modules/menu_ui_treegrid/src/Hook/MenuUiTreegridThemeHooks.php",
+            "core/modules/menu_ui_treegrid/src/LevelSlice.php",
+            "core/modules/menu_ui_treegrid/src/MenuTreeRowContext.php",
+            "core/modules/menu_ui_treegrid/src/MenuUiTreegridConstants.php",
+            "core/modules/menu_ui_treegrid/src/Plugin/TreegridColumn/EnabledColumn.php",
+            "core/modules/menu_ui_treegrid/src/Plugin/TreegridColumn/OperationsColumn.php",
+            "core/modules/menu_ui_treegrid/src/SearchProvider/MenuLinkContentSearchProvider.php",
+            "core/modules/menu_ui_treegrid/src/SearchProvider/MenuTreeSearchProviderInterface.php",
+            "core/modules/menu_ui_treegrid/src/SearchProvider/ModuleMenuLinkSearchProvider.php",
+            "core/modules/menu_ui_treegrid/src/Service/MenuTreeLoader.php",
+            "core/modules/menu_ui_treegrid/src/Service/MenuTreeMover.php",
+            "core/modules/menu_ui_treegrid/src/Service/MenuTreeTitleReader.php",
+            "core/modules/menu_ui_treegrid/templates/menu-ui-treegrid-page.html.twig",
+            "core/modules/menu_ui_treegrid/templates/menu-ui-treegrid-row.html.twig",
+            "core/modules/menu_ui_treegrid/templates/menu-ui-treegrid-search-results.html.twig",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/config/install/system.menu.mut-save-test.yml",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/menu_ui_treegrid_save_test.info.yml",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/menu_ui_treegrid_save_test.links.menu.yml",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/menu_ui_treegrid_save_test.services.yml",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/src/EventSubscriber/RebuildRecorder.php",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/src/Hook/MenuUiTreegridSaveTestHooks.php",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/src/Plugin/Menu/WeightIgnoringMenuLink.php",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/js/menu-ui-treegrid-test-foreign.js",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/menu_ui_treegrid_test.info.yml",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/menu_ui_treegrid_test.libraries.yml",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/menu_ui_treegrid_test.links.menu.yml",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/menu_ui_treegrid_test.services.yml",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/Command/MenuTreePurgeCommand.php",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/Command/MenuTreeSeedCommand.php",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/EventSubscriber/MenuUiTreegridTestChildrenSubscriber.php",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/EventSubscriber/MenuUiTreegridTestHoldSubscriber.php",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/Hook/MenuUiTreegridTestHooks.php",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/MenuUiTreegridTestLazyTitle.php",
+            "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/Plugin/Menu/LockedTestMenuLink.php",
+            "core/modules/menu_ui_treegrid/tests/src/Functional/MenuUiTreegridAccessTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Functional/MenuUiTreegridAddLinkTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Functional/MenuUiTreegridTabsTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridCarryWhileLoadingTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridChildPagingTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridColumnToggleTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridDiscardTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridDragDropTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridDragGestureTrait.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridDragGuardsTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridFocusTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridInRowKeysTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridJavascriptTestBase.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridJumpTrait.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridKeyboardMoveTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridKeyboardMoveTrait.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridKeyboardNavTrait.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridLazyLoadTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridLazyOperationTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridLoadedRowsTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridMovesWhileLoadingTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridNeedsReloadTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridRowLabelTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridSaveCancelTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridSaveRecoveryTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridSearchTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridShiftReorderTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridStaleTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridTopLevelPagingTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/EnabledColumnTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/GenericTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuLinkContentSearchProviderTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeControllerColumnUpdateTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeControllerLockTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeControllerPagingTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeDiscardTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeHtmxRoutesTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeLoaderSearchTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeMessageEscapingTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeMoverTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeOrderedIdsTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeOverlayTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreePendingRevisionsTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeRevisionTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeSaveResumeTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeSearchPathTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeShowEveryLinkTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeTitleOrderTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeViewsLinkTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeWorkingCopyTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuUiTreegridUninstallTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuUiTreegridWorkspaceTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/ModuleMenuLinkSearchProviderTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Kernel/OperationsColumnTest.php",
+            "core/modules/menu_ui_treegrid/tests/src/Traits/MenuTreeWorkingCopyTestTrait.php",
+            "core/modules/menu_ui_treegrid/tests/src/Unit/MenuUiTreegridConstantsTest.php",
             "core/modules/system/tests/src/Functional/Menu/BreadcrumbTest.php",
             "core/modules/system/tests/src/Functional/UpdateSystem/UpdatePathTestBaseFilledTest.php",
             "core/modules/treegrid/README.md",
@@ -6491,8 +6947,7 @@
             "core/modules/treegrid_reorder/treegrid_reorder.info.yml",
             "core/modules/treegrid_reorder/treegrid_reorder.libraries.yml",
             "core/modules/treegrid_reorder/treegrid_reorder.services.yml",
-            "core/modules/user/tests/src/Functional/UserAccountLinksTest.php",
-            "core/phpstan.neon.dist"
+            "core/modules/user/tests/src/Functional/UserAccountLinksTest.php"
           ]
         }
       ],
@@ -6506,115 +6961,9 @@
         "core/modules/menu_link_content/tests/src/Functional/MenuLinkContentDeleteFormTest.php",
         "core/modules/menu_link_content/tests/src/Functional/MenuLinkContentFormTest.php",
         "core/modules/menu_link_content/tests/src/Functional/MenuLinkContentTranslationUITest.php",
-        "core/modules/menu_tree_ui/README.md",
-        "core/modules/menu_tree_ui/css/menu-tree-ui.css",
-        "core/modules/menu_tree_ui/js/jump-to.js",
-        "core/modules/menu_tree_ui/js/menu-tree.js",
-        "core/modules/menu_tree_ui/js/search.js",
-        "core/modules/menu_tree_ui/js/working-copy.js",
-        "core/modules/menu_tree_ui/menu_tree_ui.api.php",
-        "core/modules/menu_tree_ui/menu_tree_ui.info.yml",
-        "core/modules/menu_tree_ui/menu_tree_ui.install",
-        "core/modules/menu_tree_ui/menu_tree_ui.libraries.yml",
-        "core/modules/menu_tree_ui/menu_tree_ui.links.task.yml",
-        "core/modules/menu_tree_ui/menu_tree_ui.routing.yml",
-        "core/modules/menu_tree_ui/menu_tree_ui.services.yml",
-        "core/modules/menu_tree_ui/src/Controller/MenuTreeController.php",
-        "core/modules/menu_tree_ui/src/Form/MenuTreeBreakLockForm.php",
-        "core/modules/menu_tree_ui/src/Hook/MenuTreeUiHooks.php",
-        "core/modules/menu_tree_ui/src/Hook/MenuTreeUiThemeHooks.php",
-        "core/modules/menu_tree_ui/src/LevelSlice.php",
-        "core/modules/menu_tree_ui/src/MenuLinkMovability.php",
-        "core/modules/menu_tree_ui/src/MenuTreeRowContext.php",
-        "core/modules/menu_tree_ui/src/MenuTreeUiConstants.php",
-        "core/modules/menu_tree_ui/src/Plugin/TreegridColumn/EnabledColumn.php",
-        "core/modules/menu_tree_ui/src/Plugin/TreegridColumn/OperationsColumn.php",
-        "core/modules/menu_tree_ui/src/SearchProvider/MenuLinkContentSearchProvider.php",
-        "core/modules/menu_tree_ui/src/SearchProvider/MenuTreeSearchProviderInterface.php",
-        "core/modules/menu_tree_ui/src/SearchProvider/ModuleMenuLinkSearchProvider.php",
-        "core/modules/menu_tree_ui/src/Service/MenuTreeLoader.php",
-        "core/modules/menu_tree_ui/src/Service/MenuTreeMover.php",
-        "core/modules/menu_tree_ui/src/Service/MenuTreeTitleReader.php",
-        "core/modules/menu_tree_ui/templates/menu-tree-ui-page.html.twig",
-        "core/modules/menu_tree_ui/templates/menu-tree-ui-row.html.twig",
-        "core/modules/menu_tree_ui/templates/menu-tree-ui-search-results.html.twig",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/config/install/system.menu.mtu-save-test.yml",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/menu_tree_ui_save_test.info.yml",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/menu_tree_ui_save_test.links.menu.yml",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/menu_tree_ui_save_test.services.yml",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/src/EventSubscriber/RebuildRecorder.php",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/src/Hook/MenuTreeUiSaveTestHooks.php",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_save_test/src/Plugin/Menu/WeightIgnoringMenuLink.php",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/js/menu-tree-ui-test-foreign.js",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/menu_tree_ui_test.info.yml",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/menu_tree_ui_test.libraries.yml",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/menu_tree_ui_test.links.menu.yml",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/menu_tree_ui_test.services.yml",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/Drush/Commands/MenuTreeSeederCommands.php",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/EventSubscriber/MenuTreeUiTestChildrenSubscriber.php",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/EventSubscriber/MenuTreeUiTestHoldSubscriber.php",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/Hook/MenuTreeUiTestHooks.php",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/MenuTreeUiTestLazyTitle.php",
-        "core/modules/menu_tree_ui/tests/modules/menu_tree_ui_test/src/Plugin/Menu/LockedTestMenuLink.php",
-        "core/modules/menu_tree_ui/tests/src/Functional/MenuTreeUiAccessTest.php",
-        "core/modules/menu_tree_ui/tests/src/Functional/MenuTreeUiAddLinkTest.php",
-        "core/modules/menu_tree_ui/tests/src/Functional/MenuTreeUiTabsTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiCarryWhileLoadingTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiChildPagingTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiColumnToggleTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiDiscardTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiDragDropTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiDragGestureTrait.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiDragGuardsTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiInRowKeysTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiJavascriptTestBase.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiJumpTrait.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiKeyboardMoveTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiKeyboardMoveTrait.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiKeyboardNavTrait.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiLazyLoadTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiLazyOperationTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiLoadedRowsTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiMovesWhileLoadingTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiNeedsReloadTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiRowLabelTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiSaveCancelTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiSaveRecoveryTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiSearchTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiShiftReorderTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiStaleTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiTopLevelPagingTest.php",
-        "core/modules/menu_tree_ui/tests/src/FunctionalJavascript/MenuTreeUiTreegridFocusTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/EnabledColumnTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/GenericTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuLinkContentSearchProviderTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeControllerColumnUpdateTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeControllerLockTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeControllerPagingTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeDiscardTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeHtmxRoutesTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeLoaderSearchTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeMessageEscapingTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeMoverTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeOrderedIdsTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeOverlayTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreePendingRevisionsTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeRevisionTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeSaveResumeTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeSearchPathTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeShowEveryLinkTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeTitleOrderTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeUiUninstallTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeUiWorkspaceTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeViewsLinkTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/MenuTreeWorkingCopyTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/ModuleMenuLinkSearchProviderTest.php",
-        "core/modules/menu_tree_ui/tests/src/Kernel/OperationsColumnTest.php",
-        "core/modules/menu_tree_ui/tests/src/Traits/MenuTreeWorkingCopyTestTrait.php",
-        "core/modules/menu_tree_ui/tests/src/Unit/MenuLinkMovabilityTest.php",
-        "core/modules/menu_tree_ui/tests/src/Unit/MenuTreeUiConstantsTest.php",
         "core/modules/menu_ui/help_topics/menu_ui.overriding.html.twig",
         "core/modules/menu_ui/menu_ui.links.action.yml",
+        "core/modules/menu_ui/menu_ui.links.contextual.yml",
         "core/modules/menu_ui/menu_ui.links.task.yml",
         "core/modules/menu_ui/menu_ui.routing.yml",
         "core/modules/menu_ui/menu_ui.services.yml",
@@ -6628,6 +6977,114 @@
         "core/modules/menu_ui/tests/src/Functional/MenuLinkReorderTest.php",
         "core/modules/menu_ui/tests/src/Functional/MenuUiTabsTest.php",
         "core/modules/menu_ui/tests/src/Functional/MenuUiTest.php",
+        "core/modules/menu_ui/tests/src/FunctionalJavascript/MenuUiJavascriptTest.php",
+        "core/modules/menu_ui/tests/src/Kernel/MenuBlockTest.php",
+        "core/modules/menu_ui_treegrid/README.md",
+        "core/modules/menu_ui_treegrid/css/menu-ui-treegrid.css",
+        "core/modules/menu_ui_treegrid/js/jump-to.js",
+        "core/modules/menu_ui_treegrid/js/menu-tree.js",
+        "core/modules/menu_ui_treegrid/js/search.js",
+        "core/modules/menu_ui_treegrid/js/working-copy.js",
+        "core/modules/menu_ui_treegrid/menu_ui_treegrid.api.php",
+        "core/modules/menu_ui_treegrid/menu_ui_treegrid.info.yml",
+        "core/modules/menu_ui_treegrid/menu_ui_treegrid.install",
+        "core/modules/menu_ui_treegrid/menu_ui_treegrid.libraries.yml",
+        "core/modules/menu_ui_treegrid/menu_ui_treegrid.links.task.yml",
+        "core/modules/menu_ui_treegrid/menu_ui_treegrid.routing.yml",
+        "core/modules/menu_ui_treegrid/menu_ui_treegrid.services.yml",
+        "core/modules/menu_ui_treegrid/src/Controller/MenuTreeController.php",
+        "core/modules/menu_ui_treegrid/src/Form/MenuTreeBreakLockForm.php",
+        "core/modules/menu_ui_treegrid/src/Hook/MenuUiTreegridHooks.php",
+        "core/modules/menu_ui_treegrid/src/Hook/MenuUiTreegridThemeHooks.php",
+        "core/modules/menu_ui_treegrid/src/LevelSlice.php",
+        "core/modules/menu_ui_treegrid/src/MenuTreeRowContext.php",
+        "core/modules/menu_ui_treegrid/src/MenuUiTreegridConstants.php",
+        "core/modules/menu_ui_treegrid/src/Plugin/TreegridColumn/EnabledColumn.php",
+        "core/modules/menu_ui_treegrid/src/Plugin/TreegridColumn/OperationsColumn.php",
+        "core/modules/menu_ui_treegrid/src/SearchProvider/MenuLinkContentSearchProvider.php",
+        "core/modules/menu_ui_treegrid/src/SearchProvider/MenuTreeSearchProviderInterface.php",
+        "core/modules/menu_ui_treegrid/src/SearchProvider/ModuleMenuLinkSearchProvider.php",
+        "core/modules/menu_ui_treegrid/src/Service/MenuTreeLoader.php",
+        "core/modules/menu_ui_treegrid/src/Service/MenuTreeMover.php",
+        "core/modules/menu_ui_treegrid/src/Service/MenuTreeTitleReader.php",
+        "core/modules/menu_ui_treegrid/templates/menu-ui-treegrid-page.html.twig",
+        "core/modules/menu_ui_treegrid/templates/menu-ui-treegrid-row.html.twig",
+        "core/modules/menu_ui_treegrid/templates/menu-ui-treegrid-search-results.html.twig",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/config/install/system.menu.mut-save-test.yml",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/menu_ui_treegrid_save_test.info.yml",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/menu_ui_treegrid_save_test.links.menu.yml",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/menu_ui_treegrid_save_test.services.yml",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/src/EventSubscriber/RebuildRecorder.php",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/src/Hook/MenuUiTreegridSaveTestHooks.php",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_save_test/src/Plugin/Menu/WeightIgnoringMenuLink.php",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/js/menu-ui-treegrid-test-foreign.js",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/menu_ui_treegrid_test.info.yml",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/menu_ui_treegrid_test.libraries.yml",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/menu_ui_treegrid_test.links.menu.yml",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/menu_ui_treegrid_test.services.yml",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/Command/MenuTreePurgeCommand.php",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/Command/MenuTreeSeedCommand.php",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/EventSubscriber/MenuUiTreegridTestChildrenSubscriber.php",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/EventSubscriber/MenuUiTreegridTestHoldSubscriber.php",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/Hook/MenuUiTreegridTestHooks.php",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/MenuUiTreegridTestLazyTitle.php",
+        "core/modules/menu_ui_treegrid/tests/modules/menu_ui_treegrid_test/src/Plugin/Menu/LockedTestMenuLink.php",
+        "core/modules/menu_ui_treegrid/tests/src/Functional/MenuUiTreegridAccessTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Functional/MenuUiTreegridAddLinkTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Functional/MenuUiTreegridTabsTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridCarryWhileLoadingTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridChildPagingTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridColumnToggleTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridDiscardTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridDragDropTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridDragGestureTrait.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridDragGuardsTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridFocusTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridInRowKeysTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridJavascriptTestBase.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridJumpTrait.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridKeyboardMoveTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridKeyboardMoveTrait.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridKeyboardNavTrait.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridLazyLoadTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridLazyOperationTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridLoadedRowsTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridMovesWhileLoadingTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridNeedsReloadTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridRowLabelTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridSaveCancelTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridSaveRecoveryTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridSearchTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridShiftReorderTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridStaleTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/FunctionalJavascript/MenuUiTreegridTopLevelPagingTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/EnabledColumnTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/GenericTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuLinkContentSearchProviderTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeControllerColumnUpdateTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeControllerLockTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeControllerPagingTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeDiscardTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeHtmxRoutesTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeLoaderSearchTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeMessageEscapingTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeMoverTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeOrderedIdsTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeOverlayTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreePendingRevisionsTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeRevisionTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeSaveResumeTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeSearchPathTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeShowEveryLinkTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeTitleOrderTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeViewsLinkTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuTreeWorkingCopyTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuUiTreegridUninstallTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/MenuUiTreegridWorkspaceTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/ModuleMenuLinkSearchProviderTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Kernel/OperationsColumnTest.php",
+        "core/modules/menu_ui_treegrid/tests/src/Traits/MenuTreeWorkingCopyTestTrait.php",
+        "core/modules/menu_ui_treegrid/tests/src/Unit/MenuUiTreegridConstantsTest.php",
         "core/modules/system/tests/src/Functional/Menu/BreadcrumbTest.php",
         "core/modules/system/tests/src/Functional/UpdateSystem/UpdatePathTestBaseFilledTest.php",
         "core/modules/treegrid/README.md",
@@ -6731,10 +7188,20 @@
         "core/modules/treegrid_reorder/treegrid_reorder.info.yml",
         "core/modules/treegrid_reorder/treegrid_reorder.libraries.yml",
         "core/modules/treegrid_reorder/treegrid_reorder.services.yml",
-        "core/modules/user/tests/src/Functional/UserAccountLinksTest.php",
-        "core/phpstan.neon.dist"
+        "core/modules/user/tests/src/Functional/UserAccountLinksTest.php"
       ],
       "associations": [
+        {
+          "type": "module",
+          "component": "contextual",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:contextual"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
         {
           "type": "module",
           "component": "help",
@@ -6763,53 +7230,10 @@
           "level": "verified-source-code",
           "basis": "changed-path",
           "evidence": [
-            "path:core/modules/menu_link_content/src/Form/MenuLinkContentDeleteForm.php",
-            "description:menu_link_content"
+            "path:core/modules/menu_link_content/src/Form/MenuLinkContentDeleteForm.php"
           ],
           "present_in_bundled_release": true,
           "installed_by_standard_profile": true
-        },
-        {
-          "type": "module",
-          "component": "menu_tree_ui",
-          "level": "verified-source-code",
-          "basis": "changed-path",
-          "evidence": [
-            "path:core/modules/menu_tree_ui/README.md",
-            "path:core/modules/menu_tree_ui/css/menu-tree-ui.css",
-            "path:core/modules/menu_tree_ui/js/jump-to.js",
-            "path:core/modules/menu_tree_ui/js/menu-tree.js",
-            "path:core/modules/menu_tree_ui/js/search.js",
-            "path:core/modules/menu_tree_ui/js/working-copy.js",
-            "path:core/modules/menu_tree_ui/menu_tree_ui.api.php",
-            "path:core/modules/menu_tree_ui/menu_tree_ui.info.yml",
-            "path:core/modules/menu_tree_ui/menu_tree_ui.install",
-            "path:core/modules/menu_tree_ui/menu_tree_ui.libraries.yml",
-            "path:core/modules/menu_tree_ui/menu_tree_ui.links.task.yml",
-            "path:core/modules/menu_tree_ui/menu_tree_ui.routing.yml",
-            "path:core/modules/menu_tree_ui/menu_tree_ui.services.yml",
-            "path:core/modules/menu_tree_ui/src/Controller/MenuTreeController.php",
-            "path:core/modules/menu_tree_ui/src/Form/MenuTreeBreakLockForm.php",
-            "path:core/modules/menu_tree_ui/src/Hook/MenuTreeUiHooks.php",
-            "path:core/modules/menu_tree_ui/src/Hook/MenuTreeUiThemeHooks.php",
-            "path:core/modules/menu_tree_ui/src/LevelSlice.php",
-            "path:core/modules/menu_tree_ui/src/MenuLinkMovability.php",
-            "path:core/modules/menu_tree_ui/src/MenuTreeRowContext.php",
-            "path:core/modules/menu_tree_ui/src/MenuTreeUiConstants.php",
-            "path:core/modules/menu_tree_ui/src/Plugin/TreegridColumn/EnabledColumn.php",
-            "path:core/modules/menu_tree_ui/src/Plugin/TreegridColumn/OperationsColumn.php",
-            "path:core/modules/menu_tree_ui/src/SearchProvider/MenuLinkContentSearchProvider.php",
-            "path:core/modules/menu_tree_ui/src/SearchProvider/MenuTreeSearchProviderInterface.php",
-            "path:core/modules/menu_tree_ui/src/SearchProvider/ModuleMenuLinkSearchProvider.php",
-            "path:core/modules/menu_tree_ui/src/Service/MenuTreeLoader.php",
-            "path:core/modules/menu_tree_ui/src/Service/MenuTreeMover.php",
-            "path:core/modules/menu_tree_ui/src/Service/MenuTreeTitleReader.php",
-            "path:core/modules/menu_tree_ui/templates/menu-tree-ui-page.html.twig",
-            "path:core/modules/menu_tree_ui/templates/menu-tree-ui-row.html.twig",
-            "path:core/modules/menu_tree_ui/templates/menu-tree-ui-search-results.html.twig"
-          ],
-          "present_in_bundled_release": false,
-          "installed_by_standard_profile": false
         },
         {
           "type": "module",
@@ -6819,6 +7243,7 @@
           "evidence": [
             "path:core/modules/menu_ui/help_topics/menu_ui.overriding.html.twig",
             "path:core/modules/menu_ui/menu_ui.links.action.yml",
+            "path:core/modules/menu_ui/menu_ui.links.contextual.yml",
             "path:core/modules/menu_ui/menu_ui.links.task.yml",
             "path:core/modules/menu_ui/menu_ui.routing.yml",
             "path:core/modules/menu_ui/menu_ui.services.yml",
@@ -6833,6 +7258,47 @@
           ],
           "present_in_bundled_release": true,
           "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "menu_ui_treegrid",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/modules/menu_ui_treegrid/README.md",
+            "path:core/modules/menu_ui_treegrid/css/menu-ui-treegrid.css",
+            "path:core/modules/menu_ui_treegrid/js/jump-to.js",
+            "path:core/modules/menu_ui_treegrid/js/menu-tree.js",
+            "path:core/modules/menu_ui_treegrid/js/search.js",
+            "path:core/modules/menu_ui_treegrid/js/working-copy.js",
+            "path:core/modules/menu_ui_treegrid/menu_ui_treegrid.api.php",
+            "path:core/modules/menu_ui_treegrid/menu_ui_treegrid.info.yml",
+            "path:core/modules/menu_ui_treegrid/menu_ui_treegrid.install",
+            "path:core/modules/menu_ui_treegrid/menu_ui_treegrid.libraries.yml",
+            "path:core/modules/menu_ui_treegrid/menu_ui_treegrid.links.task.yml",
+            "path:core/modules/menu_ui_treegrid/menu_ui_treegrid.routing.yml",
+            "path:core/modules/menu_ui_treegrid/menu_ui_treegrid.services.yml",
+            "path:core/modules/menu_ui_treegrid/src/Controller/MenuTreeController.php",
+            "path:core/modules/menu_ui_treegrid/src/Form/MenuTreeBreakLockForm.php",
+            "path:core/modules/menu_ui_treegrid/src/Hook/MenuUiTreegridHooks.php",
+            "path:core/modules/menu_ui_treegrid/src/Hook/MenuUiTreegridThemeHooks.php",
+            "path:core/modules/menu_ui_treegrid/src/LevelSlice.php",
+            "path:core/modules/menu_ui_treegrid/src/MenuTreeRowContext.php",
+            "path:core/modules/menu_ui_treegrid/src/MenuUiTreegridConstants.php",
+            "path:core/modules/menu_ui_treegrid/src/Plugin/TreegridColumn/EnabledColumn.php",
+            "path:core/modules/menu_ui_treegrid/src/Plugin/TreegridColumn/OperationsColumn.php",
+            "path:core/modules/menu_ui_treegrid/src/SearchProvider/MenuLinkContentSearchProvider.php",
+            "path:core/modules/menu_ui_treegrid/src/SearchProvider/MenuTreeSearchProviderInterface.php",
+            "path:core/modules/menu_ui_treegrid/src/SearchProvider/ModuleMenuLinkSearchProvider.php",
+            "path:core/modules/menu_ui_treegrid/src/Service/MenuTreeLoader.php",
+            "path:core/modules/menu_ui_treegrid/src/Service/MenuTreeMover.php",
+            "path:core/modules/menu_ui_treegrid/src/Service/MenuTreeTitleReader.php",
+            "path:core/modules/menu_ui_treegrid/templates/menu-ui-treegrid-page.html.twig",
+            "path:core/modules/menu_ui_treegrid/templates/menu-ui-treegrid-row.html.twig",
+            "path:core/modules/menu_ui_treegrid/templates/menu-ui-treegrid-search-results.html.twig"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
         },
         {
           "type": "module",
@@ -6866,6 +7332,17 @@
           ],
           "present_in_bundled_release": true,
           "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "rest",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:rest"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
         },
         {
           "type": "module",
@@ -7003,8 +7480,7 @@
         "level": "verified-source-code",
         "basis": "changed-path",
         "evidence": [
-          "path:core/modules/menu_link_content/src/Form/MenuLinkContentDeleteForm.php",
-          "description:menu_link_content"
+          "path:core/modules/menu_link_content/src/Form/MenuLinkContentDeleteForm.php"
         ]
       },
       "multiple": true,
@@ -7022,7 +7498,7 @@
           "state": "opened",
           "title": "Issue #3594809: Use standard checkboxes in Default Admin",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17995",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/profiles/demo_umami/tests/src/FunctionalJavascript/MultipleRequestsPerformanceTestAssertions/umamiNodeAddEditor.yml",
             "core/profiles/standard/tests/src/FunctionalJavascript/StandardPerformanceTestAssertions/testAdmin.yml",
@@ -7036,7 +7512,7 @@
           "state": "opened",
           "title": "removing checkbox toggle",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16770",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/form--checkbox-toggle.css",
             "core/themes/default_admin/css/components/form--checkbox-toggle.pcss.css",
@@ -7136,7 +7612,7 @@
           "state": "opened",
           "title": "Implement dark-mode (color-scheme) settings per user",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16432",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/core.services.yml",
             "core/lib/Drupal/Core/EventSubscriber/ColorSchemeCookieSubscriber.php",
@@ -7376,7 +7852,7 @@
           "state": "opened",
           "title": "Issue #3611419: Start the accessible name of Media Library tabs with the visible label",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17996",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/ckeditor5/tests/src/FunctionalJavascript/MediaLibraryTest.php",
             "core/modules/media_library/js/media_library.ui.js",
@@ -7498,7 +7974,7 @@
           "state": "opened",
           "title": "fix: #3611425 Navigation admin \"Extend\" button has hidden text before menu title",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17335",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/navigation/components/toolbar-button/toolbar-button.twig",
             "core/modules/navigation/templates/navigation-menu.html.twig",
@@ -7586,6 +8062,111 @@
       "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
     },
     {
+      "issue_id": "drupal:3611426",
+      "source_url": "https://classic.drupal.org/project/drupal/issues/3611426",
+      "title": "WorkflowEditForm repeated Edit/Delete without disambiguation",
+      "tracker_component": "workflows.module",
+      "merge_requests": [
+        {
+          "iid": 18403,
+          "state": "opened",
+          "title": "fix: #3611426 WorkflowEditForm repeated Edit/Delete without disambiguation",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18403",
+          "retrieved_at": "2026-12-28T23:11:04Z",
+          "changed_paths": [
+            "core/modules/workflows/src/Form/WorkflowEditForm.php",
+            "core/modules/workflows/tests/src/Functional/WorkflowUiTest.php"
+          ]
+        }
+      ],
+      "changed_paths": [
+        "core/modules/workflows/src/Form/WorkflowEditForm.php",
+        "core/modules/workflows/tests/src/Functional/WorkflowUiTest.php"
+      ],
+      "associations": [
+        {
+          "type": "module",
+          "component": "action",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:action"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "module",
+          "component": "file",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:file"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "help",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:help"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "text",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:text"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "user",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:user"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "workflows",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/modules/workflows/src/Form/WorkflowEditForm.php",
+            "description:workflows"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        }
+      ],
+      "primary": {
+        "type": "module",
+        "component": "workflows",
+        "level": "verified-source-code",
+        "basis": "changed-path",
+        "evidence": [
+          "path:core/modules/workflows/src/Form/WorkflowEditForm.php",
+          "description:workflows"
+        ]
+      },
+      "multiple": true,
+      "level": "verified-source-code",
+      "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
+    },
+    {
       "issue_id": "drupal:3611428",
       "source_url": "https://www.drupal.org/project/drupal/issues/3611428",
       "title": "Comment admin repeated Edit links without disambiguation",
@@ -7596,7 +8177,7 @@
           "state": "opened",
           "title": "fix: #3611428 Add distinguishable aria-labels to Edit links on the comment admin page",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17989",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/comment/src/Form/CommentAdminOverview.php",
             "core/modules/comment/tests/src/Functional/CommentAdminTest.php"
@@ -7723,7 +8304,7 @@
           "state": "opened",
           "title": "Issue #3614747: Attach item list styles when the inline form errors summary is shown",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17931",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/inline_form_errors/templates/inline-form-errors-summary.html.twig",
             "core/modules/inline_form_errors/tests/src/Functional/FormErrorHandlerFileUploadTest.php"
@@ -7784,7 +8365,7 @@
     },
     {
       "issue_id": "drupal:3619127",
-      "source_url": "https://www.drupal.org/project/drupal/issues/3619127",
+      "source_url": "https://classic.drupal.org/project/drupal/issues/3619127",
       "title": "Forms sidebar doesn't open with error links from Inline Form Errors module",
       "tracker_component": "Admin theme",
       "merge_requests": [
@@ -7793,7 +8374,7 @@
           "state": "opened",
           "title": "Issue #3619127: Open sidebar for error links using native JavaScript",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18016",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/migration/js/sidebar.js",
             "core/themes/default_admin/tests/src/FunctionalJavascript/AdminInlineFormErrorsTest.php"
@@ -7804,7 +8385,7 @@
           "state": "opened",
           "title": "Open sidebar when URL fragment changes",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16895",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/default_admin.libraries.yml",
             "core/themes/default_admin/migration/js/sidebar.js",
@@ -7933,7 +8514,7 @@
           "state": "opened",
           "title": "Sidebar toggle fixes",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16911",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/profiles/demo_umami/tests/src/FunctionalJavascript/MultipleRequestsPerformanceTestAssertions/umamiNodeAddEditor.yml",
             "core/themes/default_admin/components/sidebar-toggle/sidebar-toggle.component.yml",
@@ -8141,7 +8722,7 @@
           "state": "opened",
           "title": "Add error indicator to sidebar toggle",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17013",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/profiles/demo_umami/tests/src/FunctionalJavascript/MultipleRequestsPerformanceTestAssertions/umamiNodeAddEditor.yml",
             "core/themes/default_admin/css/components/sidebar.css",
@@ -8274,6 +8855,232 @@
       "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
     },
     {
+      "issue_id": "drupal:3619933",
+      "source_url": "https://classic.drupal.org/project/drupal/issues/3619933",
+      "title": "Improve the Drupal Admin Theme Colors",
+      "tracker_component": "Admin theme",
+      "merge_requests": [
+        {
+          "iid": 16922,
+          "state": "opened",
+          "title": "fix: #3619933 Default admin high contrast mode and focus ring meet WCAG",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/16922",
+          "retrieved_at": "2026-12-28T23:11:04Z",
+          "changed_paths": [
+            "core/themes/default_admin/config/install/default_admin.settings.yml",
+            "core/themes/default_admin/css/_variables/variables-color-primitive.css",
+            "core/themes/default_admin/css/_variables/variables-color-primitive.pcss.css",
+            "core/themes/default_admin/css/_variables/variables-color-semantic.css",
+            "core/themes/default_admin/css/_variables/variables-color-semantic.pcss.css",
+            "core/themes/default_admin/css/components/button.css",
+            "core/themes/default_admin/css/components/button.pcss.css",
+            "core/themes/default_admin/css/components/details.css",
+            "core/themes/default_admin/css/components/details.pcss.css",
+            "core/themes/default_admin/css/components/form--checkbox-radio.css",
+            "core/themes/default_admin/css/components/form--checkbox-radio.pcss.css",
+            "core/themes/default_admin/css/components/icon-link.css",
+            "core/themes/default_admin/css/components/icon-link.pcss.css",
+            "core/themes/default_admin/css/components/settings.css",
+            "core/themes/default_admin/css/components/settings.pcss.css",
+            "core/themes/default_admin/css/theme/accent.css",
+            "core/themes/default_admin/css/theme/accent.pcss.css",
+            "core/themes/default_admin/src/Helper.php",
+            "core/themes/default_admin/src/Hook/PreprocessHooks.php",
+            "core/themes/default_admin/src/Hook/ThemeHooks.php",
+            "core/themes/default_admin/src/Settings.php",
+            "core/themes/default_admin/tests/fixtures/implementation-name-allowlist.json",
+            "core/themes/default_admin/tests/fixtures/issue-3631335-color-review.html",
+            "core/themes/default_admin/tests/src/Functional/AccentColorContrastTest.php",
+            "core/themes/default_admin/tests/src/Functional/AdminTest.php",
+            "core/themes/default_admin/tests/src/FunctionalJavascript/AccentColorContrastJavascriptTest.php"
+          ]
+        }
+      ],
+      "changed_paths": [
+        "core/themes/default_admin/config/install/default_admin.settings.yml",
+        "core/themes/default_admin/css/_variables/variables-color-primitive.css",
+        "core/themes/default_admin/css/_variables/variables-color-primitive.pcss.css",
+        "core/themes/default_admin/css/_variables/variables-color-semantic.css",
+        "core/themes/default_admin/css/_variables/variables-color-semantic.pcss.css",
+        "core/themes/default_admin/css/components/button.css",
+        "core/themes/default_admin/css/components/button.pcss.css",
+        "core/themes/default_admin/css/components/details.css",
+        "core/themes/default_admin/css/components/details.pcss.css",
+        "core/themes/default_admin/css/components/form--checkbox-radio.css",
+        "core/themes/default_admin/css/components/form--checkbox-radio.pcss.css",
+        "core/themes/default_admin/css/components/icon-link.css",
+        "core/themes/default_admin/css/components/icon-link.pcss.css",
+        "core/themes/default_admin/css/components/settings.css",
+        "core/themes/default_admin/css/components/settings.pcss.css",
+        "core/themes/default_admin/css/theme/accent.css",
+        "core/themes/default_admin/css/theme/accent.pcss.css",
+        "core/themes/default_admin/src/Helper.php",
+        "core/themes/default_admin/src/Hook/PreprocessHooks.php",
+        "core/themes/default_admin/src/Hook/ThemeHooks.php",
+        "core/themes/default_admin/src/Settings.php",
+        "core/themes/default_admin/tests/fixtures/implementation-name-allowlist.json",
+        "core/themes/default_admin/tests/fixtures/issue-3631335-color-review.html",
+        "core/themes/default_admin/tests/src/Functional/AccentColorContrastTest.php",
+        "core/themes/default_admin/tests/src/Functional/AdminTest.php",
+        "core/themes/default_admin/tests/src/FunctionalJavascript/AccentColorContrastJavascriptTest.php"
+      ],
+      "associations": [
+        {
+          "type": "module",
+          "component": "action",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:action"
+          ],
+          "present_in_bundled_release": false,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "module",
+          "component": "help",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:help"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "link",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:link"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "options",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:options"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "system",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:system"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "text",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:text"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "update",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:update"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "module",
+          "component": "user",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:user"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "theme",
+          "component": "default_admin",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/default_admin/config/install/default_admin.settings.yml",
+            "path:core/themes/default_admin/css/_variables/variables-color-primitive.css",
+            "path:core/themes/default_admin/css/_variables/variables-color-primitive.pcss.css",
+            "path:core/themes/default_admin/css/_variables/variables-color-semantic.css",
+            "path:core/themes/default_admin/css/_variables/variables-color-semantic.pcss.css",
+            "path:core/themes/default_admin/css/components/button.css",
+            "path:core/themes/default_admin/css/components/button.pcss.css",
+            "path:core/themes/default_admin/css/components/details.css",
+            "path:core/themes/default_admin/css/components/details.pcss.css",
+            "path:core/themes/default_admin/css/components/form--checkbox-radio.css",
+            "path:core/themes/default_admin/css/components/form--checkbox-radio.pcss.css",
+            "path:core/themes/default_admin/css/components/icon-link.css",
+            "path:core/themes/default_admin/css/components/icon-link.pcss.css",
+            "path:core/themes/default_admin/css/components/settings.css",
+            "path:core/themes/default_admin/css/components/settings.pcss.css",
+            "path:core/themes/default_admin/css/theme/accent.css",
+            "path:core/themes/default_admin/css/theme/accent.pcss.css",
+            "path:core/themes/default_admin/src/Helper.php",
+            "path:core/themes/default_admin/src/Hook/PreprocessHooks.php",
+            "path:core/themes/default_admin/src/Hook/ThemeHooks.php",
+            "path:core/themes/default_admin/src/Settings.php",
+            "description:default_admin"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        }
+      ],
+      "primary": {
+        "type": "theme",
+        "component": "default_admin",
+        "level": "verified-source-code",
+        "basis": "changed-path",
+        "evidence": [
+          "path:core/themes/default_admin/config/install/default_admin.settings.yml",
+          "path:core/themes/default_admin/css/_variables/variables-color-primitive.css",
+          "path:core/themes/default_admin/css/_variables/variables-color-primitive.pcss.css",
+          "path:core/themes/default_admin/css/_variables/variables-color-semantic.css",
+          "path:core/themes/default_admin/css/_variables/variables-color-semantic.pcss.css",
+          "path:core/themes/default_admin/css/components/button.css",
+          "path:core/themes/default_admin/css/components/button.pcss.css",
+          "path:core/themes/default_admin/css/components/details.css",
+          "path:core/themes/default_admin/css/components/details.pcss.css",
+          "path:core/themes/default_admin/css/components/form--checkbox-radio.css",
+          "path:core/themes/default_admin/css/components/form--checkbox-radio.pcss.css",
+          "path:core/themes/default_admin/css/components/icon-link.css",
+          "path:core/themes/default_admin/css/components/icon-link.pcss.css",
+          "path:core/themes/default_admin/css/components/settings.css",
+          "path:core/themes/default_admin/css/components/settings.pcss.css",
+          "path:core/themes/default_admin/css/theme/accent.css",
+          "path:core/themes/default_admin/css/theme/accent.pcss.css",
+          "path:core/themes/default_admin/src/Helper.php",
+          "path:core/themes/default_admin/src/Hook/PreprocessHooks.php",
+          "path:core/themes/default_admin/src/Hook/ThemeHooks.php",
+          "path:core/themes/default_admin/src/Settings.php",
+          "description:default_admin"
+        ]
+      },
+      "multiple": true,
+      "level": "verified-source-code",
+      "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
+    },
+    {
       "issue_id": "drupal:3624663",
       "source_url": "https://classic.drupal.org/project/drupal/issues/3624663",
       "title": "Indicate in form error messages when error is sidebar",
@@ -8284,7 +9091,7 @@
           "state": "opened",
           "title": "fix: #3624663 Indicate in form error messages when error is sidebar",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17331",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/profiles/demo_umami/tests/src/FunctionalJavascript/MultipleRequestsPerformanceTestAssertions/umamiNodeAddEditor.yml",
             "core/themes/default_admin/css/components/sidebar.css",
@@ -8447,15 +9254,17 @@
           "state": "opened",
           "title": "feat: #3630208 Add a theme setting for sticky action buttons to Default Admin",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17628",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/config/install/default_admin.settings.yml",
             "core/themes/default_admin/config/schema/default_admin.schema.yml",
             "core/themes/default_admin/default_admin.post_update.php",
             "core/themes/default_admin/src/Hook/FormHooks.php",
+            "core/themes/default_admin/src/Hook/PreprocessHooks.php",
             "core/themes/default_admin/src/Settings.php",
             "core/themes/default_admin/tests/src/Functional/AdminNodeTest.php",
             "core/themes/default_admin/tests/src/Functional/AdminTest.php",
+            "core/themes/default_admin/tests/src/Functional/ViewsEditStickyActionButtonsTest.php",
             "core/themes/default_admin/tests/src/Kernel/StickyActionButtonsUpdateTest.php"
           ]
         }
@@ -8465,9 +9274,11 @@
         "core/themes/default_admin/config/schema/default_admin.schema.yml",
         "core/themes/default_admin/default_admin.post_update.php",
         "core/themes/default_admin/src/Hook/FormHooks.php",
+        "core/themes/default_admin/src/Hook/PreprocessHooks.php",
         "core/themes/default_admin/src/Settings.php",
         "core/themes/default_admin/tests/src/Functional/AdminNodeTest.php",
         "core/themes/default_admin/tests/src/Functional/AdminTest.php",
+        "core/themes/default_admin/tests/src/Functional/ViewsEditStickyActionButtonsTest.php",
         "core/themes/default_admin/tests/src/Kernel/StickyActionButtonsUpdateTest.php"
       ],
       "associations": [
@@ -8503,6 +9314,7 @@
             "path:core/themes/default_admin/config/schema/default_admin.schema.yml",
             "path:core/themes/default_admin/default_admin.post_update.php",
             "path:core/themes/default_admin/src/Hook/FormHooks.php",
+            "path:core/themes/default_admin/src/Hook/PreprocessHooks.php",
             "path:core/themes/default_admin/src/Settings.php"
           ],
           "present_in_bundled_release": true,
@@ -8519,113 +9331,12 @@
           "path:core/themes/default_admin/config/schema/default_admin.schema.yml",
           "path:core/themes/default_admin/default_admin.post_update.php",
           "path:core/themes/default_admin/src/Hook/FormHooks.php",
+          "path:core/themes/default_admin/src/Hook/PreprocessHooks.php",
           "path:core/themes/default_admin/src/Settings.php"
         ]
       },
       "multiple": true,
       "level": "verified-source-code",
-      "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
-    },
-    {
-      "issue_id": "drupal:3630425",
-      "source_url": "https://www.drupal.org/project/drupal/issues/3630425",
-      "title": "Multi-value field widget table renders an empty <th> for the actions (Remove) column",
-      "tracker_component": "field system",
-      "merge_requests": [
-        {
-          "iid": 17622,
-          "state": "opened",
-          "title": "test: #3630425 Add test coverage for the operations column header",
-          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17622",
-          "retrieved_at": "2026-12-21T21:30:00Z",
-          "changed_paths": [
-            "core/lib/Drupal/Core/Field/FieldPreprocess.php",
-            "core/modules/field/tests/src/Functional/FormTest.php"
-          ]
-        },
-        {
-          "iid": 17421,
-          "state": "opened",
-          "title": "fix: #3630425 Multi-value field widget table renders an empty th for the actions column",
-          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17421",
-          "retrieved_at": "2026-12-21T21:30:00Z",
-          "changed_paths": [
-            "core/lib/Drupal/Core/Field/FieldPreprocess.php"
-          ]
-        }
-      ],
-      "changed_paths": [
-        "core/lib/Drupal/Core/Field/FieldPreprocess.php",
-        "core/modules/field/tests/src/Functional/FormTest.php"
-      ],
-      "associations": [
-        {
-          "type": "module",
-          "component": "action",
-          "level": "strong-candidate",
-          "basis": "description-mention",
-          "evidence": [
-            "description:action"
-          ],
-          "present_in_bundled_release": false,
-          "installed_by_standard_profile": false
-        },
-        {
-          "type": "module",
-          "component": "field",
-          "level": "strong-candidate",
-          "basis": "title-mention",
-          "evidence": [
-            "title:field"
-          ],
-          "present_in_bundled_release": true,
-          "installed_by_standard_profile": true
-        },
-        {
-          "type": "module",
-          "component": "node",
-          "level": "strong-candidate",
-          "basis": "description-mention",
-          "evidence": [
-            "description:node"
-          ],
-          "present_in_bundled_release": true,
-          "installed_by_standard_profile": true
-        },
-        {
-          "type": "module",
-          "component": "user",
-          "level": "strong-candidate",
-          "basis": "description-mention",
-          "evidence": [
-            "description:user"
-          ],
-          "present_in_bundled_release": true,
-          "installed_by_standard_profile": true
-        },
-        {
-          "type": "theme",
-          "component": "claro",
-          "level": "strong-candidate",
-          "basis": "description-mention",
-          "evidence": [
-            "description:claro"
-          ],
-          "present_in_bundled_release": false,
-          "installed_by_standard_profile": false
-        }
-      ],
-      "primary": {
-        "type": "module",
-        "component": "action",
-        "level": "strong-candidate",
-        "basis": "description-mention",
-        "evidence": [
-          "description:action"
-        ]
-      },
-      "multiple": true,
-      "level": "strong-candidate",
       "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
     },
     {
@@ -8639,7 +9350,7 @@
           "state": "opened",
           "title": "fix: #3633792 Prevent AJAX dialogs from jumping after opening",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17617",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/core.libraries.yml",
             "core/lib/Drupal/Core/Ajax/OpenDialogCommand.php",
@@ -8750,7 +9461,7 @@
           "state": "opened",
           "title": "Issue #3634270: Empty h1 heading from the 'Promoted Content' view",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18198",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/node/config/optional/views.view.promoted_content.yml"
           ]
@@ -8865,6 +9576,91 @@
       "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
     },
     {
+      "issue_id": "drupal:3634547",
+      "source_url": "https://classic.drupal.org/project/drupal/issues/3634547",
+      "title": "Make CKEditor balloon tooltips respect Admin light or dark mode",
+      "tracker_component": "Admin theme",
+      "merge_requests": [
+        {
+          "iid": 18428,
+          "state": "opened",
+          "title": "Issue #3634547: Add a border to CKEditor tooltips",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18428",
+          "retrieved_at": "2026-12-28T23:11:04Z",
+          "changed_paths": [
+            "core/themes/default_admin/css/components/ckeditor5.css",
+            "core/themes/default_admin/css/components/ckeditor5.pcss.css"
+          ]
+        }
+      ],
+      "changed_paths": [
+        "core/themes/default_admin/css/components/ckeditor5.css",
+        "core/themes/default_admin/css/components/ckeditor5.pcss.css"
+      ],
+      "associations": [
+        {
+          "type": "module",
+          "component": "ckeditor5",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:ckeditor5"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "update",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:update"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "module",
+          "component": "user",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:user"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "theme",
+          "component": "default_admin",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/default_admin/css/components/ckeditor5.css",
+            "path:core/themes/default_admin/css/components/ckeditor5.pcss.css",
+            "description:default_admin"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        }
+      ],
+      "primary": {
+        "type": "theme",
+        "component": "default_admin",
+        "level": "verified-source-code",
+        "basis": "changed-path",
+        "evidence": [
+          "path:core/themes/default_admin/css/components/ckeditor5.css",
+          "path:core/themes/default_admin/css/components/ckeditor5.pcss.css",
+          "description:default_admin"
+        ]
+      },
+      "multiple": true,
+      "level": "verified-source-code",
+      "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
+    },
+    {
       "issue_id": "drupal:3635418",
       "source_url": "https://www.drupal.org/project/drupal/issues/3635418",
       "title": "Inline form error summary link is broken on textarea/textfield widgets",
@@ -8875,7 +9671,7 @@
           "state": "opened",
           "title": "fix: #3635418 Inline form error summary link is broken on textarea/textfield widgets",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17698",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/text/src/Plugin/Field/FieldWidget/TextareaWidget.php",
             "core/modules/text/src/Plugin/Field/FieldWidget/TextfieldWidget.php",
@@ -8995,7 +9791,7 @@
           "state": "opened",
           "title": "Local task contrast",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17726",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/tabs.css",
             "core/themes/default_admin/css/components/tabs.pcss.css"
@@ -9058,7 +9854,7 @@
           "state": "opened",
           "title": "Lets try a ✅",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17873",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/settings.css",
             "core/themes/default_admin/css/components/settings.pcss.css"
@@ -9069,7 +9865,7 @@
           "state": "opened",
           "title": "Issue #3636028: Indicate selected accent color",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17724",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/settings.css",
             "core/themes/default_admin/css/components/settings.pcss.css"
@@ -9132,7 +9928,7 @@
           "state": "opened",
           "title": "Issue #3636128: Ensure switch component styling and color contrast meet SC 1.4.11 in Default Admin theme",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17739",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/_variables/variables-color-semantic.css",
             "core/themes/default_admin/css/_variables/variables-color-semantic.pcss.css",
@@ -9203,7 +9999,7 @@
           "state": "opened",
           "title": "Issue #3636640: Fix low contrast pager link text on hover in Default Admin",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17754",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/pager.css",
             "core/themes/default_admin/css/components/pager.pcss.css"
@@ -9286,7 +10082,7 @@
           "state": "opened",
           "title": "fix: #3636986 Details caret is invisible on hover and expansion in forced color mode",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18062",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/details.css",
             "core/themes/default_admin/css/components/details.pcss.css"
@@ -9358,7 +10154,7 @@
           "state": "opened",
           "title": "Issue #3636987: Prevent duplicate select carets in forced-colors mode",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18015",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/form--select.css",
             "core/themes/default_admin/css/components/form--select.pcss.css"
@@ -9419,7 +10215,7 @@
           "state": "opened",
           "title": "Issue #3637163: Validate custom accent and focus colors",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17965",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/migration/js/accent.js",
             "core/themes/default_admin/migration/js/settings.js",
@@ -9520,7 +10316,7 @@
           "state": "opened",
           "title": "Using loud color settings for navigation block title to maintain contrast specifications",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17774",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/navigation/css/components/toolbar-block.css",
             "core/modules/navigation/css/components/toolbar-block.pcss.css"
@@ -9531,7 +10327,7 @@
           "state": "closed",
           "title": "changes dark theme text color for contrast specifications",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17773",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/navigation/css/components/toolbar-block.css",
             "core/modules/navigation/css/components/toolbar-block.pcss.css"
@@ -9638,7 +10434,7 @@
           "state": "opened",
           "title": "fix: #3637246 Update the CKEditor 5 toolbar configuration colors to match light and dark modes",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17909",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/ckeditor5/css/toolbar.admin.css"
           ]
@@ -9751,6 +10547,110 @@
       "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
     },
     {
+      "issue_id": "drupal:3637434",
+      "source_url": "https://classic.drupal.org/project/drupal/issues/3637434",
+      "title": "The workspaces navigation block button has several color contrast related issues in light mode",
+      "tracker_component": "workspaces.module",
+      "merge_requests": [
+        {
+          "iid": 18402,
+          "state": "opened",
+          "title": "Issue #3637434: Improve workspace navigation button contrast.",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18402",
+          "retrieved_at": "2026-12-28T23:11:04Z",
+          "changed_paths": [
+            "core/themes/default_admin/css/_variables/variables-color-semantic.css",
+            "core/themes/default_admin/css/_variables/variables-color-semantic.pcss.css",
+            "core/themes/default_admin/css/components/navigation.css",
+            "core/themes/default_admin/css/components/navigation.pcss.css"
+          ]
+        }
+      ],
+      "changed_paths": [
+        "core/themes/default_admin/css/_variables/variables-color-semantic.css",
+        "core/themes/default_admin/css/_variables/variables-color-semantic.pcss.css",
+        "core/themes/default_admin/css/components/navigation.css",
+        "core/themes/default_admin/css/components/navigation.pcss.css"
+      ],
+      "associations": [
+        {
+          "type": "module",
+          "component": "block",
+          "level": "strong-candidate",
+          "basis": "title-mention",
+          "evidence": [
+            "title:block"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "navigation",
+          "level": "strong-candidate",
+          "basis": "title-mention",
+          "evidence": [
+            "title:navigation"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "user",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:user"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "workspaces",
+          "level": "strong-candidate",
+          "basis": "title-mention",
+          "evidence": [
+            "title:workspaces"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "theme",
+          "component": "default_admin",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/default_admin/css/_variables/variables-color-semantic.css",
+            "path:core/themes/default_admin/css/_variables/variables-color-semantic.pcss.css",
+            "path:core/themes/default_admin/css/components/navigation.css",
+            "path:core/themes/default_admin/css/components/navigation.pcss.css",
+            "description:default_admin"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        }
+      ],
+      "primary": {
+        "type": "theme",
+        "component": "default_admin",
+        "level": "verified-source-code",
+        "basis": "changed-path",
+        "evidence": [
+          "path:core/themes/default_admin/css/_variables/variables-color-semantic.css",
+          "path:core/themes/default_admin/css/_variables/variables-color-semantic.pcss.css",
+          "path:core/themes/default_admin/css/components/navigation.css",
+          "path:core/themes/default_admin/css/components/navigation.pcss.css",
+          "description:default_admin"
+        ]
+      },
+      "multiple": true,
+      "level": "verified-source-code",
+      "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
+    },
+    {
       "issue_id": "drupal:3642290",
       "source_url": "https://www.drupal.org/project/drupal/issues/3642290",
       "title": "The toggle button on the navigation sidebar has barely visible on hover",
@@ -9761,7 +10661,7 @@
           "state": "opened",
           "title": "add the hover style from the top level menu items to the expand/collapse toggle",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18008",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/navigation/css/components/admin-toolbar.css",
             "core/modules/navigation/css/components/admin-toolbar.pcss.css"
@@ -9846,7 +10746,7 @@
           "state": "opened",
           "title": "Issue #3642292: Improve sticky action progress indicators",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18010",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/more-actions.css",
             "core/themes/default_admin/css/components/more-actions.pcss.css",
@@ -9949,6 +10849,96 @@
       "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
     },
     {
+      "issue_id": "drupal:3642293",
+      "source_url": "https://classic.drupal.org/project/drupal/issues/3642293",
+      "title": "Ensure system status report icons remain visible in forced-colors mode",
+      "tracker_component": "Admin theme",
+      "merge_requests": [
+        {
+          "iid": 18011,
+          "state": "opened",
+          "title": "Issue #3642293: Preserve status report icons in forced-colors mode",
+          "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18011",
+          "retrieved_at": "2026-12-28T23:11:04Z",
+          "changed_paths": [
+            "core/themes/default_admin/css/components/system-status-report-general-info.pcss.css"
+          ]
+        }
+      ],
+      "changed_paths": [
+        "core/themes/default_admin/css/components/system-status-report-general-info.pcss.css"
+      ],
+      "associations": [
+        {
+          "type": "module",
+          "component": "help",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:help"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "media",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:media"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": false
+        },
+        {
+          "type": "module",
+          "component": "system",
+          "level": "strong-candidate",
+          "basis": "title-mention",
+          "evidence": [
+            "title:system"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "module",
+          "component": "user",
+          "level": "strong-candidate",
+          "basis": "description-mention",
+          "evidence": [
+            "description:user"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        },
+        {
+          "type": "theme",
+          "component": "default_admin",
+          "level": "verified-source-code",
+          "basis": "changed-path",
+          "evidence": [
+            "path:core/themes/default_admin/css/components/system-status-report-general-info.pcss.css"
+          ],
+          "present_in_bundled_release": true,
+          "installed_by_standard_profile": true
+        }
+      ],
+      "primary": {
+        "type": "theme",
+        "component": "default_admin",
+        "level": "verified-source-code",
+        "basis": "changed-path",
+        "evidence": [
+          "path:core/themes/default_admin/css/components/system-status-report-general-info.pcss.css"
+        ]
+      },
+      "multiple": true,
+      "level": "verified-source-code",
+      "note": "Association is not release applicability. Verified source-code association requires a changed path from the issue's merge request or commit."
+    },
+    {
       "issue_id": "drupal:3642584",
       "source_url": "https://classic.drupal.org/project/drupal/issues/3642584",
       "title": "Contextual links button shows HTML entities like &#39; in its label when the title has an apostrophe or ampersand",
@@ -9959,7 +10949,7 @@
           "state": "opened",
           "title": "Issue #3642584: Contextual links button shows HTML entities in its label",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18033",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/modules/contextual/js/contextual.js",
             "core/modules/contextual/tests/src/FunctionalJavascript/ContextualLinksTest.php"
@@ -10097,7 +11087,7 @@
           "state": "opened",
           "title": "Issue #3643847: Improve field selection contrast in Default Admin",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18192",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/_variables/variables-color-semantic.css",
             "core/themes/default_admin/css/_variables/variables-color-semantic.pcss.css",
@@ -10190,7 +11180,7 @@
           "state": "opened",
           "title": "Increasing help icon size to 24x24 to support SC2.5.8 specifications",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/18358",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/themes/default_admin/css/components/description-toggle.css",
             "core/themes/default_admin/css/components/description-toggle.pcss.css"
@@ -10297,7 +11287,7 @@
           "state": "opened",
           "title": "Issue #953034: Add render visibility resolver and pre-computed region visibility",
           "web_url": "https://git.drupalcode.org/project/drupal/-/merge_requests/17047",
-          "retrieved_at": "2026-12-21T21:30:00Z",
+          "retrieved_at": "2026-12-28T23:11:04Z",
           "changed_paths": [
             "core/core.services.yml",
             "core/lib/Drupal/Core/Render/RenderVisibilityResolver.php",
@@ -10418,7 +11408,7 @@
     }
   ],
   "digest_scope": "sha256 over this artifact excluding generated_at and evidence_digest",
-  "evidence_digest": "dcaec78d868fc084e9c5c3ac8e32a9ba0eecfbd385dfd051ee228b595a2e77fd",
+  "evidence_digest": "22547a6a8f205c21332dfa4b7082d974964d51e48db6e08a33a9e8434b4f182f",
   "target": {
     "assessment_id": "drupal-core-12.0.0-beta2",
     "product": "Drupal Core",

@@ -59,7 +59,7 @@
       "detail_limit": 100
     }
   },
-  "generated_at": "2026-12-21T21:26:16Z",
+  "generated_at": "2026-12-28T23:09:10Z",
   "collection": {
     "query": {
       "project": "drupal",
@@ -550,10 +550,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:29Z",
+        "retrieved_at": "2026-12-28T23:10:50Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/1291262",
         "content_hash": "c17ff02cdba55eb88ceadc3160b606e046697a53401904e5b4a3803af16dc3cc",
-        "raw_ref": "private-evidence/raw/1291262-20261221T212929Z.json"
+        "raw_ref": "private-evidence/raw/1291262-20261228T231050Z.json"
       }
     },
     {
@@ -912,10 +912,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:19Z",
+        "retrieved_at": "2026-12-28T23:10:45Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/1323338",
         "content_hash": "79ab0647abc6527a54ea7101374581b903b6bc29294318aab73e46456ca14101",
-        "raw_ref": "private-evidence/raw/1323338-20261221T212919Z.json"
+        "raw_ref": "private-evidence/raw/1323338-20261228T231045Z.json"
       }
     },
     {
@@ -3123,10 +3123,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:06Z",
+        "retrieved_at": "2026-12-28T23:10:39Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/1899236",
         "content_hash": "8195e0da4ba42db946102480a8d53eba03d1b89cd5dd8863ae4a343548907cf7",
-        "raw_ref": "private-evidence/raw/1899236-20261221T212906Z.json"
+        "raw_ref": "private-evidence/raw/1899236-20261228T231039Z.json"
       }
     },
     {
@@ -3460,10 +3460,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:27:43Z",
+        "retrieved_at": "2026-12-28T23:09:58Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2034909",
         "content_hash": "3bc4628350224c2760e64ab92ccb9665e4053f0c6d05b6f84c4a0d1345937630",
-        "raw_ref": "private-evidence/raw/2034909-20261221T212743Z.json"
+        "raw_ref": "private-evidence/raw/2034909-20261228T230958Z.json"
       }
     },
     {
@@ -3628,10 +3628,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:34Z",
+        "retrieved_at": "2026-12-28T23:10:52Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2135341",
         "content_hash": "451e0086719f3957ae47131207163a364da7c4aa4c16b8b3f05ce097b5ab3654",
-        "raw_ref": "private-evidence/raw/2135341-20261221T212934Z.json"
+        "raw_ref": "private-evidence/raw/2135341-20261228T231052Z.json"
       }
     },
     {
@@ -3927,10 +3927,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:12Z",
+        "retrieved_at": "2026-12-28T23:10:42Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2145035",
         "content_hash": "748c3b0308226e85f53634d4a5909cfd4dbd3a05b276dc5b78d3ae0038c24ef3",
-        "raw_ref": "private-evidence/raw/2145035-20261221T212912Z.json"
+        "raw_ref": "private-evidence/raw/2145035-20261228T231042Z.json"
       }
     },
     {
@@ -4146,10 +4146,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:28:44Z",
+        "retrieved_at": "2026-12-28T23:10:28Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2305109",
         "content_hash": "c9b61d40ee4a828469ca6a5090f87e7ee6b2410f5dd7186bc33937c42db3d041",
-        "raw_ref": "private-evidence/raw/2305109-20261221T212844Z.json"
+        "raw_ref": "private-evidence/raw/2305109-20261228T231028Z.json"
       }
     },
     {
@@ -4276,10 +4276,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:40Z",
+        "retrieved_at": "2026-12-28T23:10:55Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2307279",
         "content_hash": "3a1804a4383bae6626cf9f7255386f26212e4e71304b4c5a994d439f46c93c2c",
-        "raw_ref": "private-evidence/raw/2307279-20261221T212940Z.json"
+        "raw_ref": "private-evidence/raw/2307279-20261228T231055Z.json"
       }
     },
     {
@@ -4394,10 +4394,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:37Z",
+        "retrieved_at": "2026-12-28T23:10:54Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2307541",
         "content_hash": "0e7410c64da8ecca8e63d1b60facbcdaf11058b06178b7e4f81d48efd2d57531",
-        "raw_ref": "private-evidence/raw/2307541-20261221T212937Z.json"
+        "raw_ref": "private-evidence/raw/2307541-20261228T231054Z.json"
       }
     },
     {
@@ -4709,10 +4709,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:28:39Z",
+        "retrieved_at": "2026-12-28T23:10:26Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2467827",
         "content_hash": "2f9f6282118eebb4ca1cb25c998694922508aac5e7594996874aa417b218f63e",
-        "raw_ref": "private-evidence/raw/2467827-20261221T212839Z.json"
+        "raw_ref": "private-evidence/raw/2467827-20261228T231026Z.json"
       }
     },
     {
@@ -4863,10 +4863,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:58Z",
+        "retrieved_at": "2026-12-28T23:11:03Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2474687",
         "content_hash": "73968f646ef7e6a23aadfdfccdc6f78cff3d2021856741bfc1b101aab2546fbe",
-        "raw_ref": "private-evidence/raw/2474687-20261221T212958Z.json"
+        "raw_ref": "private-evidence/raw/2474687-20261228T231103Z.json"
       }
     },
     {
@@ -6228,10 +6228,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:27:16Z",
+        "retrieved_at": "2026-12-28T23:09:47Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2614950",
         "content_hash": "9147eb07125bcf102132d6b5a3c57b93fb688f2c3df7446c2850a5241262ae1c",
-        "raw_ref": "private-evidence/raw/2614950-20261221T212716Z.json"
+        "raw_ref": "private-evidence/raw/2614950-20261228T230947Z.json"
       }
     },
     {
@@ -8208,10 +8208,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:28:34Z",
+        "retrieved_at": "2026-12-28T23:10:23Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2698127",
         "content_hash": "483bf38cef4e94e999207a0195019aaf9541e75b430820a50c205ada10c3f4bb",
-        "raw_ref": "private-evidence/raw/2698127-20261221T212834Z.json"
+        "raw_ref": "private-evidence/raw/2698127-20261228T231023Z.json"
       }
     },
     {
@@ -9111,10 +9111,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:27:57Z",
+        "retrieved_at": "2026-12-28T23:10:05Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2731373",
         "content_hash": "4dc0f0f95cd0a56cbaad1d48add127f8b493c606296bb24d1828e328b1776077",
-        "raw_ref": "private-evidence/raw/2731373-20261221T212757Z.json"
+        "raw_ref": "private-evidence/raw/2731373-20261228T231005Z.json"
       }
     },
     {
@@ -9581,10 +9581,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:28:03Z",
+        "retrieved_at": "2026-12-28T23:10:08Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2893640",
         "content_hash": "40a2203a35a4023484d50dd2b0046897332565bcc1f8ba924d3c55ec628a9935",
-        "raw_ref": "private-evidence/raw/2893640-20261221T212803Z.json"
+        "raw_ref": "private-evidence/raw/2893640-20261228T231008Z.json"
       }
     },
     {
@@ -9791,10 +9791,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:26:56Z",
+        "retrieved_at": "2026-12-28T23:09:39Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2910102",
         "content_hash": "8a121352ec24d3f189ecde70342265405a4ae42c5527b6bd4ade0276ecf9a559",
-        "raw_ref": "private-evidence/raw/2910102-20261221T212656Z.json"
+        "raw_ref": "private-evidence/raw/2910102-20261228T230939Z.json"
       }
     },
     {
@@ -10260,10 +10260,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:27:37Z",
+        "retrieved_at": "2026-12-28T23:09:56Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/2934405",
         "content_hash": "b67827d9e028235c58c045053d3e4f8789665199f6ee3f72c35748961ead8501",
-        "raw_ref": "private-evidence/raw/2934405-20261221T212737Z.json"
+        "raw_ref": "private-evidence/raw/2934405-20261228T230956Z.json"
       }
     },
     {
@@ -10795,10 +10795,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:54Z",
+        "retrieved_at": "2026-12-28T23:11:01Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3002770",
         "content_hash": "1e7c7f8ee9fccdd14aeaca01c1945bf1041b47dbdd8460a8fa04656ebb0b3ca9",
-        "raw_ref": "private-evidence/raw/3002770-20261221T212954Z.json"
+        "raw_ref": "private-evidence/raw/3002770-20261228T231101Z.json"
       }
     },
     {
@@ -11062,10 +11062,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:23Z",
+        "retrieved_at": "2026-12-28T23:10:47Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3037742",
         "content_hash": "9fd2d9fbe3b9f365e9527cc7ceabd827dfd37dc16802c483df8af8498d42d139",
-        "raw_ref": "private-evidence/raw/3037742-20261221T212923Z.json"
+        "raw_ref": "private-evidence/raw/3037742-20261228T231047Z.json"
       }
     },
     {
@@ -11233,10 +11233,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:45Z",
+        "retrieved_at": "2026-12-28T23:10:58Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3050928",
         "content_hash": "80bb2b08cf22e1278c2185ca8b7b18ec12158c6d4a7e6ea43f0ef12c9e7e09c7",
-        "raw_ref": "private-evidence/raw/3050928-20261221T212945Z.json"
+        "raw_ref": "private-evidence/raw/3050928-20261228T231058Z.json"
       }
     },
     {
@@ -11720,10 +11720,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:26:42Z",
+        "retrieved_at": "2026-12-28T23:09:33Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3056714",
         "content_hash": "62dde1ea19775b1cbc5d80f34c3e2205efda8bb5d4bdc749af9201ab7da67d53",
-        "raw_ref": "private-evidence/raw/3056714-20261221T212642Z.json"
+        "raw_ref": "private-evidence/raw/3056714-20261228T230933Z.json"
       }
     },
     {
@@ -11997,10 +11997,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:27:47Z",
+        "retrieved_at": "2026-12-28T23:10:00Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3083583",
         "content_hash": "e781d532f116f4d30ebadc48fd4b03ed4414face0561f4c984c415524fb300ee",
-        "raw_ref": "private-evidence/raw/3083583-20261221T212747Z.json"
+        "raw_ref": "private-evidence/raw/3083583-20261228T231000Z.json"
       }
     },
     {
@@ -12287,10 +12287,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:28:10Z",
+        "retrieved_at": "2026-12-28T23:10:11Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3084011",
         "content_hash": "1a4717c313b3dad98795932e86e9a6eaddd957fd4690946abb12b6b37605a5ef",
-        "raw_ref": "private-evidence/raw/3084011-20261221T212810Z.json"
+        "raw_ref": "private-evidence/raw/3084011-20261228T231011Z.json"
       }
     },
     {
@@ -12433,10 +12433,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:27:20Z",
+        "retrieved_at": "2026-12-28T23:09:49Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3171916",
         "content_hash": "3bfab8cd1b4ebeed2070d27bd8c3f8637e354896710b602e3fb5613da5e8c0ac",
-        "raw_ref": "private-evidence/raw/3171916-20261221T212720Z.json"
+        "raw_ref": "private-evidence/raw/3171916-20261228T230949Z.json"
       }
     },
     {
@@ -12530,10 +12530,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:30:00Z",
+        "retrieved_at": "2026-12-28T23:11:04Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3174111",
         "content_hash": "f034968ceb642942a029a7a2f7130fa4b3121de0a7a094124e25f71d81ce1898",
-        "raw_ref": "private-evidence/raw/3174111-20261221T213000Z.json"
+        "raw_ref": "private-evidence/raw/3174111-20261228T231104Z.json"
       }
     },
     {
@@ -12638,10 +12638,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:42Z",
+        "retrieved_at": "2026-12-28T23:10:56Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3216307",
         "content_hash": "969105ffa382bb446e3545ba7f4238842da0c74e40a031e03ae14990df63bdfb",
-        "raw_ref": "private-evidence/raw/3216307-20261221T212942Z.json"
+        "raw_ref": "private-evidence/raw/3216307-20261228T231056Z.json"
       }
     },
     {
@@ -12841,10 +12841,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:28:06Z",
+        "retrieved_at": "2026-12-28T23:10:09Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3217241",
         "content_hash": "32b35c6be579d6f68444e18d50497317aaf1d3e014b8585a69cf90837d54de19",
-        "raw_ref": "private-evidence/raw/3217241-20261221T212806Z.json"
+        "raw_ref": "private-evidence/raw/3217241-20261228T231009Z.json"
       }
     },
     {
@@ -13640,10 +13640,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:26:52Z",
+        "retrieved_at": "2026-12-28T23:09:37Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3232414",
-        "content_hash": "df4a4c532c290e7e4e6dc8d93f75a0277ac7d7fcbf4169914f28e726db307fe1",
-        "raw_ref": "private-evidence/raw/3232414-20261221T212652Z.json"
+        "content_hash": "4c2c65482fc38072e14cdcebbdad9a60e5c37f64efc5ef1957754efe0e6cd401",
+        "raw_ref": "private-evidence/raw/3232414-20261228T230937Z.json"
       }
     },
     {
@@ -13762,10 +13762,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:48Z",
+        "retrieved_at": "2026-12-28T23:10:59Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3293673",
         "content_hash": "cb80abb929c5e520193c9d4e8781e781b125a1cf4db7e7759e9b3c0ad4e653ba",
-        "raw_ref": "private-evidence/raw/3293673-20261221T212948Z.json"
+        "raw_ref": "private-evidence/raw/3293673-20261228T231059Z.json"
       }
     },
     {
@@ -13881,10 +13881,10 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:29:14Z",
+        "retrieved_at": "2026-12-28T23:10:43Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/3393367",
         "content_hash": "86f0ceb266bcc86ea7d011f69d83e30fa6afdcadf1c4c1a2e6ed7927db5e2ad2",
-        "raw_ref": "private-evidence/raw/3393367-20261221T212914Z.json"
+        "raw_ref": "private-evidence/raw/3393367-20261228T231043Z.json"
       }
     },
     {
@@ -14778,16 +14778,16 @@
         "source_project": "drupal",
         "adapter": "drupalorg-cli",
         "adapter_version": "Drupal.org CLI 0.17.0",
-        "retrieved_at": "2026-12-21T21:27:31Z",
+        "retrieved_at": "2026-12-28T23:09:54Z",
         "source_url": "https://classic.drupal.org/project/drupal/issues/893530",
-        "content_hash": "af2217d505d081dd11029498823e077d870c4434e8d743388cbc1cad4e22bf20",
-        "raw_ref": "private-evidence/raw/893530-20261221T212731Z.json"
+        "content_hash": "30d4ba47b9155be43748ed7ef97da26ac4ac19becc2ce5b699a18eceb6fc7635",
+        "raw_ref": "private-evidence/raw/893530-20261228T230954Z.json"
       }
     }
   ],
   "summary": {
     "requested": 31,
-    "retrieved_at": "2026-12-21T21:30:00Z",
+    "retrieved_at": "2026-12-28T23:11:04Z",
     "collected": 31,
     "cached": 0,
     "reused": 0,
@@ -14818,5 +14818,5 @@
   },
   "manifest_digest": "e8f54003ff784f82760215d2b40e9b7d462c9012e9dacf7558e913395b8bdae0",
   "digest_scope": "sha256 over this artifact excluding generated_at and evidence_digest",
-  "evidence_digest": "2ce28521605dd9a7234ddb9d27f85baa9e6ed54e732458ad02e6565dd86d9958"
+  "evidence_digest": "7792e14a94bedb5545b7c9f80032eab8abed58eeb0a228355d1f21cd9c43f7d3"
 }

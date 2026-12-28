@@ -1,0 +1,910 @@
+{
+  "schema_version": "0.2.0",
+  "artifact_type": "weekly-evidence-facts",
+  "generated_at": "2026-12-28",
+  "previous_generated_at": "2026-12-21T21:26:15Z",
+  "baseline": false,
+  "scope": {
+    "product": "Drupal Core",
+    "standards": [
+      "WCAG 2.2 AA",
+      "Section 508 (revised, 2017)"
+    ],
+    "acr_format": "OpenACR 0.1.0",
+    "active_statuses": [
+      1,
+      8,
+      13,
+      14,
+      15
+    ],
+    "fixed_and_closed_excluded": true
+  },
+  "counts": {
+    "active": 439,
+    "detailed": 82,
+    "inventory": 357,
+    "statuses": {
+      "Active": 230,
+      "Needs work": 179,
+      "Needs review": 19,
+      "Reviewed & tested by the community": 11
+    },
+    "previous_active": 440,
+    "previous_statuses": {
+      "Active": 236,
+      "Needs work": 178,
+      "Needs review": 17,
+      "Reviewed & tested by the community": 9
+    },
+    "changed": 22,
+    "unchanged": 417
+  },
+  "activity": {
+    "baseline": false,
+    "changed": [
+      {
+        "id": "drupal:3384400",
+        "title": "[upstream] [Table] CKEditor 5 changes <thead> and keeps only a single <tbody>, which impedes screen reader accessibility of HTML tables",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "ckeditor5.module",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 24,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3611426",
+        "title": "WorkflowEditForm repeated Edit/Delete without disambiguation",
+        "status": "Reviewed & tested by the community",
+        "status_code": 14,
+        "component": "workflows.module",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "2.5.3"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Active",
+        "new_comments": 7,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3619933",
+        "title": "Improve the Drupal Admin Theme Colors",
+        "status": "Active",
+        "status_code": 1,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "metadata-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Active",
+        "new_comments": 18,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3642293",
+        "title": "Ensure system status report icons remain visible in forced-colors mode",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Active",
+        "new_comments": 5,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:2951317",
+        "title": "Radios: announce the required state on each radio input",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "render system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.3.1"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "metadata-changed"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 5,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3078334",
+        "title": "Datetime and Datelist elements should render as fieldsets",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "theme system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.3.1"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed",
+          "evidence-detail-changed"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 85,
+        "new_merge_requests": 4
+      },
+      {
+        "id": "drupal:3593502",
+        "title": "Introduce a new Menu UI to resolve memory issues and improve user experience",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "menu_ui.module",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 4,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3619127",
+        "title": "Forms sidebar doesn't open with error links from Inline Form Errors module",
+        "status": "Reviewed & tested by the community",
+        "status_code": 14,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "3.3.3"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity",
+          "description-changed"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 1,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3634547",
+        "title": "Make CKEditor balloon tooltips respect Admin light or dark mode",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity",
+          "criterion-tag-changed"
+        ],
+        "previous_status": "Active",
+        "new_comments": 3,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3630208",
+        "title": "Preserve sticky actions feature to avoid regression when moving from Gin",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity"
+        ],
+        "previous_status": "Reviewed & tested by the community",
+        "new_comments": 1,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3637434",
+        "title": "The workspaces navigation block button has several color contrast related issues in light mode",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "workspaces.module",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.11",
+          "1.4.3"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity"
+        ],
+        "previous_status": "Active",
+        "new_comments": 2,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3643847",
+        "title": "Some border colors and text colors are either too low and inconsistent between step one and two of adding a field",
+        "status": "Reviewed & tested by the community",
+        "status_code": 14,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.3"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments",
+          "merge-request-activity"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 3,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:2574721",
+        "title": "Provide access to action links in the modules page on small screens",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "extension system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.10"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments",
+          "merge-request-activity"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 1,
+        "new_merge_requests": 1
+      },
+      {
+        "id": "drupal:3218877",
+        "title": "Labels do not have correct 'for' attribute if 'id' set in #attributes",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "forms system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "4.1.2"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 1,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3606655",
+        "title": "Allow user-configurable UI settings - starting with dark mode",
+        "status": "Reviewed & tested by the community",
+        "status_code": 14,
+        "component": "theme system",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 2,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3624663",
+        "title": "Indicate in form error messages when error is sidebar",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments"
+        ],
+        "previous_status": "Needs review",
+        "new_comments": 1,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3636027",
+        "title": "The active primary local task has a too low color contrast and shapeshifting compared to the active secondary local task",
+        "status": "Needs review",
+        "status_code": 8,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.11"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments"
+        ],
+        "previous_status": "Active",
+        "new_comments": 1,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3636987",
+        "title": "The position of the caret on select elements is shifted in forced color mode",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "status-changed",
+          "new-comments"
+        ],
+        "previous_status": "Active",
+        "new_comments": 1,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3631335",
+        "title": "The red accent color is too close to the error color",
+        "status": "Active",
+        "status_code": 1,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.11"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments"
+        ],
+        "previous_status": "Active",
+        "new_comments": 2,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3636028",
+        "title": "The active accent color is not communicated",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.11"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 1,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3636990",
+        "title": "The settings for the default admin theme in forced color mode are either broken or unnecessary",
+        "status": "Active",
+        "status_code": 1,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments"
+        ],
+        "previous_status": "Active",
+        "new_comments": 1,
+        "new_merge_requests": 0
+      },
+      {
+        "id": "drupal:3637233",
+        "title": "The navigation block title has a too low color contrast in dark mode",
+        "status": "Needs work",
+        "status_code": 13,
+        "component": "Admin theme",
+        "version": "main",
+        "evidence_status": "full",
+        "wcag_candidates": [
+          "1.4.3"
+        ],
+        "change_reasons": [
+          "issue-updated",
+          "new-comments"
+        ],
+        "previous_status": "Needs work",
+        "new_comments": 1,
+        "new_merge_requests": 0
+      }
+    ],
+    "changed_count": 22,
+    "unchanged_count": 417,
+    "truncated": false
+  },
+  "new_active": [],
+  "new_active_count": 0,
+  "no_longer_active": [
+    {
+      "id": "drupal:3630425",
+      "title": "Multi-value field widget table renders an empty <th> for the actions (Remove) column",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "field system",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    }
+  ],
+  "no_longer_active_count": 1,
+  "status_changes": [
+    {
+      "id": "drupal:3218877",
+      "title": "Labels do not have correct 'for' attribute if 'id' set in #attributes",
+      "from": "Needs review",
+      "to": "Needs work",
+      "from_code": 8,
+      "to_code": 13
+    },
+    {
+      "id": "drupal:3384400",
+      "title": "[upstream] [Table] CKEditor 5 changes <thead> and keeps only a single <tbody>, which impedes screen reader accessibility of HTML tables",
+      "from": "Needs work",
+      "to": "Needs review",
+      "from_code": 13,
+      "to_code": 8
+    },
+    {
+      "id": "drupal:3593502",
+      "title": "Introduce a new Menu UI to resolve memory issues and improve user experience",
+      "from": "Needs work",
+      "to": "Needs review",
+      "from_code": 13,
+      "to_code": 8
+    },
+    {
+      "id": "drupal:3606655",
+      "title": "Allow user-configurable UI settings - starting with dark mode",
+      "from": "Needs review",
+      "to": "Reviewed & tested by the community",
+      "from_code": 8,
+      "to_code": 14
+    },
+    {
+      "id": "drupal:3611426",
+      "title": "WorkflowEditForm repeated Edit/Delete without disambiguation",
+      "from": "Active",
+      "to": "Reviewed & tested by the community",
+      "from_code": 1,
+      "to_code": 14
+    },
+    {
+      "id": "drupal:3619127",
+      "title": "Forms sidebar doesn't open with error links from Inline Form Errors module",
+      "from": "Needs review",
+      "to": "Reviewed & tested by the community",
+      "from_code": 8,
+      "to_code": 14
+    },
+    {
+      "id": "drupal:3624663",
+      "title": "Indicate in form error messages when error is sidebar",
+      "from": "Needs review",
+      "to": "Needs work",
+      "from_code": 8,
+      "to_code": 13
+    },
+    {
+      "id": "drupal:3630208",
+      "title": "Preserve sticky actions feature to avoid regression when moving from Gin",
+      "from": "Reviewed & tested by the community",
+      "to": "Needs review",
+      "from_code": 14,
+      "to_code": 8
+    },
+    {
+      "id": "drupal:3634547",
+      "title": "Make CKEditor balloon tooltips respect Admin light or dark mode",
+      "from": "Active",
+      "to": "Needs review",
+      "from_code": 1,
+      "to_code": 8
+    },
+    {
+      "id": "drupal:3636027",
+      "title": "The active primary local task has a too low color contrast and shapeshifting compared to the active secondary local task",
+      "from": "Active",
+      "to": "Needs review",
+      "from_code": 1,
+      "to_code": 8
+    },
+    {
+      "id": "drupal:3636987",
+      "title": "The position of the caret on select elements is shifted in forced color mode",
+      "from": "Active",
+      "to": "Needs work",
+      "from_code": 1,
+      "to_code": 13
+    },
+    {
+      "id": "drupal:3637434",
+      "title": "The workspaces navigation block button has several color contrast related issues in light mode",
+      "from": "Active",
+      "to": "Needs review",
+      "from_code": 1,
+      "to_code": 8
+    }
+  ],
+  "status_change_count": 14,
+  "rtbc": [
+    {
+      "id": "drupal:3348552",
+      "title": "Pager template fails accessibility tests for Ellipsis (\"...\") ",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "theme system",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "1.3.1",
+        "4.1.2"
+      ]
+    },
+    {
+      "id": "drupal:3545814",
+      "title": "Exposed filters with exposed operators are missing accessible names",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "views.module",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "4.1.2"
+      ]
+    },
+    {
+      "id": "drupal:3606655",
+      "title": "Allow user-configurable UI settings - starting with dark mode",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "theme system",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    },
+    {
+      "id": "drupal:3611426",
+      "title": "WorkflowEditForm repeated Edit/Delete without disambiguation",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "workflows.module",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "2.5.3"
+      ]
+    },
+    {
+      "id": "drupal:3619127",
+      "title": "Forms sidebar doesn't open with error links from Inline Form Errors module",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "3.3.3"
+      ]
+    },
+    {
+      "id": "drupal:3619154",
+      "title": "Accessibility fixes for Admin theme's node add/edit sidebar toggle control",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    },
+    {
+      "id": "drupal:3619387",
+      "title": "Indicate on forms sidebar toggle button that sidebar has child element errors",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    },
+    {
+      "id": "drupal:3634270",
+      "title": "Empty h1 heading from the 'Promoted Content' view when there is no content",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "base system",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    },
+    {
+      "id": "drupal:3636986",
+      "title": "The caret on details elements is invisible on hover and expansion in forced color mode",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    },
+    {
+      "id": "drupal:3642290",
+      "title": "The toggle button on the navigation sidebar has barely visible on hover",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "navigation.module",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    },
+    {
+      "id": "drupal:3643847",
+      "title": "Some border colors and text colors are either too low and inconsistent between step one and two of adding a field",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "1.4.3"
+      ]
+    }
+  ],
+  "rtbc_count": 11,
+  "new_rtbc": [
+    {
+      "id": "drupal:3619127",
+      "title": "Forms sidebar doesn't open with error links from Inline Form Errors module",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "3.3.3"
+      ]
+    },
+    {
+      "id": "drupal:3606655",
+      "title": "Allow user-configurable UI settings - starting with dark mode",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "theme system",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": []
+    },
+    {
+      "id": "drupal:3643847",
+      "title": "Some border colors and text colors are either too low and inconsistent between step one and two of adding a field",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "Admin theme",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "1.4.3"
+      ]
+    },
+    {
+      "id": "drupal:3611426",
+      "title": "WorkflowEditForm repeated Edit/Delete without disambiguation",
+      "status": "Reviewed & tested by the community",
+      "status_code": 14,
+      "component": "workflows.module",
+      "version": "main",
+      "evidence_status": "full",
+      "wcag_candidates": [
+        "2.5.3"
+      ]
+    }
+  ],
+  "new_rtbc_count": 4,
+  "criteria": [
+    {
+      "criterion": "1.4.11",
+      "current": 18,
+      "previous": 19,
+      "delta": -1
+    }
+  ],
+  "criteria_changed_count": 1,
+  "targets": {
+    "drupal-core-10.6.21": {
+      "release": "10.6.21",
+      "findings": 439,
+      "by_applicability": {
+        "likely-affected": 63,
+        "unknown": 376
+      },
+      "by_evidence_status": {
+        "full": 82,
+        "inventory": 357
+      },
+      "fix_included_in_target": 0
+    },
+    "drupal-core-11.4.12": {
+      "release": "11.4.12",
+      "findings": 439,
+      "by_applicability": {
+        "likely-affected": 63,
+        "unknown": 376
+      },
+      "by_evidence_status": {
+        "full": 82,
+        "inventory": 357
+      },
+      "fix_included_in_target": 0
+    },
+    "drupal-core-12.0.0-alpha1": {
+      "release": "12.0.0-alpha1",
+      "findings": 439,
+      "by_applicability": {
+        "likely-affected": 55,
+        "unknown": 384
+      },
+      "by_evidence_status": {
+        "full": 82,
+        "inventory": 357
+      },
+      "fix_included_in_target": 0
+    },
+    "drupal-core-12.0.0-beta2": {
+      "release": "12.0.0-beta2",
+      "findings": 439,
+      "by_applicability": {
+        "likely-affected": 57,
+        "unknown": 382
+      },
+      "by_evidence_status": {
+        "full": 82,
+        "inventory": 357
+      },
+      "fix_included_in_target": 0
+    },
+    "drupal-core-main": {
+      "release": "12.0.x-dev",
+      "findings": 439,
+      "by_applicability": {
+        "likely-affected": 82,
+        "unknown": 357
+      },
+      "by_evidence_status": {
+        "full": 82,
+        "inventory": 357
+      },
+      "fix_included_in_target": 0
+    }
+  },
+  "target_finding_deltas": {
+    "drupal-core-10.6.21": {
+      "from": 440,
+      "to": 439
+    },
+    "drupal-core-11.4.12": {
+      "from": 440,
+      "to": 439
+    },
+    "drupal-core-12.0.0-alpha1": {
+      "from": 440,
+      "to": 439
+    },
+    "drupal-core-12.0.0-beta2": {
+      "from": 440,
+      "to": 439
+    },
+    "drupal-core-main": {
+      "from": 440,
+      "to": 439
+    }
+  },
+  "atag": {
+    "issues": 31,
+    "explicit_part_a": 0,
+    "explicit_part_b": 0,
+    "candidate_part_a": 0,
+    "candidate_part_b": 0,
+    "unspecified": 26,
+    "meta_issues": 5,
+    "missing_accessibility_tag": 0
+  },
+  "atag_deltas": {},
+  "artifacts": {
+    "changed": [
+      "drupal-core-10.6.21/acr.md",
+      "drupal-core-10.6.21/openacr.yaml",
+      "drupal-core-11.4.12/acr.md",
+      "drupal-core-11.4.12/openacr.yaml",
+      "drupal-core-12.0.0-alpha1/acr.md",
+      "drupal-core-12.0.0-alpha1/openacr.yaml",
+      "drupal-core-12.0.0-beta2/acr.md",
+      "drupal-core-12.0.0-beta2/openacr.yaml",
+      "drupal-core-main/acr.md",
+      "drupal-core-main/openacr.yaml"
+    ],
+    "changed_count": 10
+  },
+  "notes": [
+    "Active issues only; fixed, closed and postponed issues are excluded.",
+    "An issue missing from the active list is 'no longer active', not proof of a fix.",
+    "Inventory issues have no comments, merge requests or commit analysis.",
+    "The weekly digest is not an ACR and must not be used as a conformance result."
+  ]
+}

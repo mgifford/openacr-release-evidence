@@ -8,9 +8,9 @@
     "ref_label": "branch main",
     "tag": null,
     "branch": "main",
-    "tag_commit": "5387fbc6a99a4023e682da2d261865a3a69d6359",
-    "tag_commit_short": "5387fbc6",
-    "tag_date": "2026-12-21T10:11:30.000-05:00",
+    "tag_commit": "1dcb7e44552c1ec7a357d9afdc393daec9a9e1e7",
+    "tag_commit_short": "1dcb7e44",
+    "tag_date": "2026-12-23T16:47:36.000+00:00",
     "support_status": "development",
     "release_line": "main",
     "parent_project": null,
@@ -106,33 +106,33 @@
     }
   },
   "summary": {
-    "findings": 440,
+    "findings": 439,
     "by_applicability": {
-      "likely-affected": 78,
-      "unknown": 362
+      "likely-affected": 82,
+      "unknown": 357
     },
     "by_workflow": {
-      "needs-review": 17,
-      "needs-work": 178,
-      "open": 236,
-      "rtbc": 9
+      "needs-review": 19,
+      "needs-work": 179,
+      "open": 230,
+      "rtbc": 11
     },
     "by_evidence_status": {
-      "full": 78,
-      "inventory": 362
+      "full": 82,
+      "inventory": 357
     },
     "fix_included_in_target": 0,
     "fix_included_in_release": 0,
-    "needs_verification": 440,
+    "needs_verification": 439,
     "behavioural_verification": {
-      "not-verified": 440,
+      "not-verified": 439,
       "reproduced": 0,
       "observed-not-reproduced": 0
     },
     "installation_applicability": {
       "enabled": 0,
       "feature-not-enabled": 0,
-      "not-assessed": 440
+      "not-assessed": 439
     },
     "unmapped_criteria": 242,
     "criteria": [
@@ -181,12 +181,12 @@
       "branches": [
         "main"
       ],
-      "since": "2026-06-24T10:11:30-05:00",
-      "commits": 861,
-      "retrieved_at": "2026-12-21T21:32:30Z"
+      "since": "2026-06-26T16:47:36Z",
+      "commits": 871,
+      "retrieved_at": "2026-12-28T23:13:32Z"
     }
   },
-  "generated_at": "2026-12-21T21:32:30Z",
-  "evidence_digest": "c7e907f5b47575750a0c360551cf1a8276c8f09dccce33268b9eccb5f4332bff",
+  "generated_at": "2026-12-28T23:13:32Z",
+  "evidence_digest": "b733c94fb9d8990feefdcf898b36787bf6e84ca14788e932566e54c107c6b823",
   "manifest_digest": "8b29349cd220d8aef660f667fade5a117e90f398386f114e3f52ddcc01818d05"
 }
